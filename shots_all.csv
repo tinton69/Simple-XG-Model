@@ -1,0 +1,1757 @@
+match_id,minute,x,y,body,stype,tech,play,outcome,sb_xg,first_time,under_pressure,season
+3895292,2,107.0,53.4,Right Foot,Open Play,Half Volley,Regular Play,Off T,0.084877156,False,False,9/281
+3895292,5,96.5,39.9,Right Foot,Open Play,Normal,From Throw In,Blocked,0.0423987,True,False,9/281
+3895292,6,88.2,45.5,Right Foot,Open Play,Normal,From Corner,Blocked,0.017574478,False,False,9/281
+3895292,10,98.5,49.2,Left Foot,Free Kick,Normal,From Free Kick,Saved,0.075614184,False,False,9/281
+3895292,14,111.2,37.8,Head,Open Play,Normal,Regular Play,Saved,0.11838936,False,True,9/281
+3895292,27,107.5,39.1,Right Foot,Open Play,Normal,Regular Play,Off T,0.11909147,True,False,9/281
+3895292,30,96.5,33.7,Left Foot,Open Play,Normal,Regular Play,Blocked,0.048803795,True,False,9/281
+3895292,35,112.4,31.4,Head,Open Play,Normal,From Corner,Off T,0.061352093,False,False,9/281
+3895292,37,109.3,36.4,Head,Open Play,Normal,From Free Kick,Blocked,0.047790155,False,True,9/281
+3895292,38,105.8,35.8,Right Foot,Open Play,Normal,From Keeper,Off T,0.08249883,False,False,9/281
+3895292,42,94.2,28.2,Right Foot,Open Play,Normal,From Throw In,Saved,0.024627369,False,False,9/281
+3895292,48,101.5,44.6,Right Foot,Open Play,Normal,From Free Kick,Blocked,0.058214318,True,False,9/281
+3895292,48,107.4,42.0,Left Foot,Open Play,Half Volley,From Free Kick,Blocked,0.07385045,False,False,9/281
+3895292,48,110.4,39.3,Left Foot,Open Play,Half Volley,From Free Kick,Blocked,0.11288635,False,True,9/281
+3895292,52,108.0,40.0,Right Foot,Penalty,Normal,Other,Goal,0.7835,False,False,9/281
+3895292,51,110.1,55.2,Left Foot,Open Play,Normal,Regular Play,Blocked,0.04973654,True,False,9/281
+3895292,53,96.3,33.9,Right Foot,Open Play,Half Volley,From Corner,Blocked,0.02534401,True,False,9/281
+3895292,58,113.4,28.8,Left Foot,Open Play,Normal,Regular Play,Saved,0.15474533,True,True,9/281
+3895292,59,113.8,33.8,Head,Open Play,Normal,From Corner,Wayward,0.066974714,False,True,9/281
+3895292,65,92.9,48.5,Left Foot,Open Play,Half Volley,From Free Kick,Off T,0.03212382,False,True,9/281
+3895292,74,104.3,55.1,Head,Open Play,Normal,From Free Kick,Wayward,0.0149242785,False,True,9/281
+3895292,76,102.7,45.4,Left Foot,Open Play,Normal,Regular Play,Saved,0.16930944,False,False,9/281
+3895292,80,111.8,35.8,Head,Open Play,Normal,From Corner,Off T,0.07846915,False,True,9/281
+3895292,81,112.9,44.3,Head,Open Play,Normal,From Goal Kick,Wayward,0.12810047,False,False,9/281
+3895292,90,86.9,41.1,Left Foot,Open Play,Normal,From Throw In,Saved,0.028277397,False,False,9/281
+3895292,93,104.0,49.0,Left Foot,Open Play,Normal,Regular Play,Blocked,0.055857755,False,False,9/281
+3895292,94,109.4,32.0,Left Foot,Open Play,Normal,From Corner,Saved,0.35172737,True,False,9/281
+3895292,96,114.1,37.7,Head,Open Play,Normal,From Corner,Blocked,0.14906467,False,True,9/281
+3895292,96,112.2,34.3,Head,Open Play,Normal,From Corner,Wayward,0.05250199,False,True,9/281
+3895320,5,89.1,40.0,Left Foot,Open Play,Normal,Regular Play,Off T,0.027028669,False,False,9/281
+3895320,7,109.4,50.5,Right Foot,Open Play,Normal,Regular Play,Off T,0.22501284,True,False,9/281
+3895320,8,93.0,47.4,Right Foot,Open Play,Normal,From Throw In,Blocked,0.01957796,False,False,9/281
+3895320,13,110.8,40.2,Head,Open Play,Normal,Regular Play,Off T,0.13983458,False,False,9/281
+3895320,19,98.9,38.1,Left Foot,Open Play,Normal,From Free Kick,Blocked,0.07205808,True,True,9/281
+3895320,23,95.3,49.4,Left Foot,Open Play,Normal,From Corner,Wayward,0.027360361,False,True,9/281
+3895320,28,110.0,30.5,Left Foot,Open Play,Normal,From Free Kick,Saved,0.29306918,False,False,9/281
+3895320,28,108.0,37.0,Right Foot,Open Play,Volley,From Free Kick,Off T,0.31083485,True,False,9/281
+3895320,44,91.8,55.3,Right Foot,Open Play,Normal,From Throw In,Saved,0.011808117,False,False,9/281
+3895320,46,96.1,29.1,Right Foot,Free Kick,Normal,From Free Kick,Off T,0.06304603,False,False,9/281
+3895320,46,108.7,53.5,Right Foot,Open Play,Normal,Regular Play,Saved to Post,0.111039735,False,True,9/281
+3895320,46,108.2,26.4,Left Foot,Open Play,Half Volley,Regular Play,Goal,0.08203193,True,False,9/281
+3895320,48,97.0,57.2,Right Foot,Open Play,Normal,Regular Play,Blocked,0.017944433,False,False,9/281
+3895320,55,91.3,49.0,Right Foot,Open Play,Half Volley,From Throw In,Off T,0.020028373,False,False,9/281
+3895320,56,104.6,44.6,Right Foot,Open Play,Half Volley,From Goal Kick,Goal,0.0791097,False,False,9/281
+3895320,58,104.0,42.6,Right Foot,Open Play,Normal,From Throw In,Off T,0.20463334,True,False,9/281
+3895320,60,103.4,27.9,Left Foot,Open Play,Normal,From Throw In,Goal,0.060058244,False,False,9/281
+3895320,64,102.2,44.7,Left Foot,Open Play,Half Volley,Regular Play,Saved,0.056869425,False,False,9/281
+3895320,64,110.8,45.7,Left Foot,Open Play,Volley,Regular Play,Saved,0.19331166,True,False,9/281
+3895320,66,101.1,51.1,Right Foot,Open Play,Normal,Regular Play,Off T,0.034692705,True,False,9/281
+3895320,70,94.2,47.0,Left Foot,Free Kick,Normal,From Free Kick,Off T,0.06547359,False,False,9/281
+3895320,71,114.1,40.4,Right Foot,Open Play,Normal,From Goal Kick,Off T,0.6227633,True,False,9/281
+3895320,72,110.9,27.3,Right Foot,Open Play,Normal,From Keeper,Off T,0.07298914,False,False,9/281
+3895320,86,113.1,44.2,Left Foot,Open Play,Normal,From Keeper,Saved,0.42948982,True,False,9/281
+3895320,95,110.4,39.9,Left Foot,Open Play,Half Volley,From Free Kick,Goal,0.2119004,True,True,9/281
+3895158,4,111.3,33.9,Left Foot,Open Play,Normal,From Free Kick,Goal,0.37884635,False,True,9/281
+3895158,6,99.6,38.1,Left Foot,Open Play,Normal,From Throw In,Saved,0.05545624,False,False,9/281
+3895158,13,95.5,52.8,Left Foot,Open Play,Normal,From Free Kick,Saved,0.021554975,False,False,9/281
+3895158,18,98.6,34.3,Right Foot,Open Play,Half Volley,From Corner,Off T,0.03811005,True,False,9/281
+3895158,20,95.8,48.2,Left Foot,Open Play,Half Volley,Regular Play,Off T,0.022244284,False,False,9/281
+3895158,25,114.7,48.5,Right Foot,Open Play,Volley,From Corner,Wayward,0.11983944,True,True,9/281
+3895158,30,92.9,33.0,Left Foot,Free Kick,Normal,From Free Kick,Saved,0.053796235,False,False,9/281
+3895158,35,103.4,34.6,Right Foot,Open Play,Normal,Regular Play,Blocked,0.068964936,False,True,9/281
+3895158,37,108.3,44.3,Head,Open Play,Normal,From Corner,Off T,0.063403934,False,True,9/281
+3895158,42,94.0,36.0,Right Foot,Open Play,Normal,From Throw In,Off T,0.030914899,False,False,9/281
+3895158,48,102.8,40.3,Left Foot,Open Play,Normal,Regular Play,Off T,0.08714992,True,False,9/281
+3895158,46,88.7,50.3,Left Foot,Open Play,Normal,Regular Play,Blocked,0.018029742,False,False,9/281
+3895158,47,94.9,42.3,Right Foot,Open Play,Normal,From Corner,Blocked,0.03686006,True,False,9/281
+3895158,47,97.0,35.3,Right Foot,Open Play,Normal,From Corner,Wayward,0.03995831,True,True,9/281
+3895158,49,85.6,35.9,Left Foot,Open Play,Normal,Regular Play,Off T,0.018200042,False,False,9/281
+3895158,51,116.0,48.4,Right Foot,Open Play,Volley,From Corner,Wayward,0.104334064,True,False,9/281
+3895158,53,104.7,40.3,Right Foot,Open Play,Half Volley,Regular Play,Blocked,0.057089705,False,True,9/281
+3895158,53,93.0,57.8,Right Foot,Open Play,Normal,Regular Play,Saved,0.0077010966,False,False,9/281
+3895158,60,99.8,49.5,Right Foot,Open Play,Half Volley,Regular Play,Blocked,0.028571086,False,False,9/281
+3895158,61,111.0,44.4,Right Foot,Open Play,Normal,From Corner,Blocked,0.11298785,False,True,9/281
+3895158,61,100.3,53.8,Left Foot,Open Play,Normal,From Corner,Saved,0.029681489,True,False,9/281
+3895158,62,94.3,54.9,Left Foot,Open Play,Normal,From Corner,Off T,0.020517882,False,False,9/281
+3895158,67,113.8,27.1,Left Foot,Open Play,Normal,From Corner,Off T,0.05908229,False,False,9/281
+3895158,72,95.1,30.0,Left Foot,Open Play,Normal,Regular Play,Off T,0.029913954,False,False,9/281
+3895158,72,99.3,43.5,Left Foot,Open Play,Normal,Regular Play,Off T,0.08205067,True,False,9/281
+3895158,77,102.9,50.2,Right Foot,Open Play,Half Volley,From Free Kick,Off T,0.041199785,True,True,9/281
+3895158,78,116.7,38.6,Right Foot,Open Play,Normal,From Counter,Goal,0.94032604,True,False,9/281
+3895158,86,104.7,34.7,Left Foot,Open Play,Half Volley,From Throw In,Saved,0.08122539,True,False,9/281
+3895158,87,115.4,48.7,Head,Open Play,Normal,From Corner,Off T,0.06840045,False,False,9/281
+3895158,94,112.0,40.9,Head,Open Play,Normal,From Free Kick,Off T,0.23604602,False,True,9/281
+3895107,0,96.5,47.5,Right Foot,Open Play,Normal,Regular Play,Saved,0.043692373,False,False,9/281
+3895107,9,114.1,38.5,Head,Open Play,Normal,From Corner,Off T,0.12117475,False,True,9/281
+3895107,11,102.9,37.7,Right Foot,Open Play,Normal,Regular Play,Blocked,0.061079353,True,False,9/281
+3895107,11,115.7,29.5,Right Foot,Open Play,Normal,Regular Play,Saved,0.13403521,False,False,9/281
+3895107,12,105.0,38.0,Right Foot,Open Play,Normal,Regular Play,Blocked,0.064727865,False,False,9/281
+3895107,14,100.0,46.8,Right Foot,Open Play,Normal,Regular Play,Blocked,0.055555455,False,True,9/281
+3895107,15,113.9,45.0,Head,Open Play,Normal,From Free Kick,Off T,0.110566854,False,True,9/281
+3895107,18,93.5,50.5,Right Foot,Open Play,Normal,From Throw In,Saved,0.021526279,False,False,9/281
+3895107,21,110.6,38.0,Left Foot,Open Play,Normal,From Throw In,Goal,0.19221357,True,False,9/281
+3895107,26,105.9,36.7,Left Foot,Open Play,Normal,From Goal Kick,Blocked,0.10844014,True,True,9/281
+3895107,31,115.2,47.8,Right Foot,Open Play,Normal,From Free Kick,Goal,0.3447506,True,False,9/281
+3895107,34,106.3,65.9,Left Foot,Open Play,Normal,From Corner,Saved,0.0076719634,True,False,9/281
+3895107,35,102.9,40.3,Head,Open Play,Normal,From Corner,Off T,0.03361518,False,True,9/281
+3895107,37,109.7,51.8,Left Foot,Open Play,Normal,From Free Kick,Blocked,0.06705256,False,True,9/281
+3895107,45,106.7,33.3,Right Foot,Open Play,Normal,From Throw In,Blocked,0.09981244,False,False,9/281
+3895107,46,115.0,39.9,Head,Open Play,Normal,From Corner,Saved,0.18803596,False,True,9/281
+3895107,46,115.9,39.3,Left Foot,Open Play,Half Volley,From Corner,Saved,0.5475934,True,False,9/281
+3895107,46,96.6,40.7,Right Foot,Open Play,Normal,From Counter,Saved,0.051511027,False,True,9/281
+3895107,53,107.3,45.1,Right Foot,Open Play,Normal,Regular Play,Saved,0.38250083,True,False,9/281
+3895107,59,97.2,48.2,Right Foot,Open Play,Normal,From Corner,Off T,0.054658294,False,False,9/281
+3895107,66,114.9,34.2,Left Foot,Open Play,Normal,From Throw In,Goal,0.37799448,True,False,9/281
+3895107,67,107.0,45.3,Right Foot,Open Play,Normal,From Counter,Saved,0.28238183,False,True,9/281
+3895107,70,114.7,43.9,Head,Open Play,Normal,From Corner,Off T,0.11766579,False,True,9/281
+3895107,71,101.0,48.5,Left Foot,Open Play,Volley,From Corner,Blocked,0.04141494,True,False,9/281
+3895107,76,85.7,25.6,Right Foot,Open Play,Normal,Regular Play,Off T,0.005871595,False,False,9/281
+3895107,77,105.9,31.6,Right Foot,Open Play,Normal,From Counter,Off T,0.4318183,False,False,9/281
+3895107,81,112.5,29.6,Head,Open Play,Normal,From Free Kick,Wayward,0.023003938,False,True,9/281
+3895107,83,98.6,54.7,Left Foot,Open Play,Normal,Regular Play,Blocked,0.026818357,False,False,9/281
+3895107,85,111.1,35.7,Head,Open Play,Normal,Regular Play,Saved,0.1103103,False,False,9/281
+3895107,92,105.2,26.1,Left Foot,Open Play,Normal,From Free Kick,Blocked,0.025139155,False,False,9/281
+3895340,10,114.7,44.5,Head,Open Play,Normal,From Corner,Off T,0.12386223,False,True,9/281
+3895340,15,94.9,35.3,Right Foot,Free Kick,Normal,From Free Kick,Blocked,0.07194631,False,False,9/281
+3895340,22,112.8,47.0,Head,Open Play,Normal,Regular Play,Off T,0.041582808,False,True,9/281
+3895340,28,94.9,37.5,Left Foot,Open Play,Normal,Regular Play,Blocked,0.03004243,False,False,9/281
+3895340,29,98.4,56.0,Left Foot,Open Play,Normal,From Corner,Post,0.025478274,False,False,9/281
+3895340,35,110.4,39.5,Head,Open Play,Normal,Regular Play,Off T,0.06597038,False,True,9/281
+3895340,37,112.0,31.0,Head,Open Play,Normal,From Throw In,Wayward,0.053766534,False,False,9/281
+3895340,39,93.3,49.6,Right Foot,Open Play,Normal,From Throw In,Off T,0.023349753,False,False,9/281
+3895340,40,107.5,41.4,Left Foot,Open Play,Volley,Regular Play,Goal,0.043790568,True,True,9/281
+3895340,46,108.0,40.0,Right Foot,Penalty,Normal,Other,Goal,0.7835,False,False,9/281
+3895340,48,99.5,29.5,Left Foot,Open Play,Half Volley,From Corner,Blocked,0.0272795,True,False,9/281
+3895340,49,107.5,27.9,Left Foot,Open Play,Normal,From Counter,Saved,0.118455246,False,False,9/281
+3895340,57,94.5,40.5,Left Foot,Open Play,Normal,From Throw In,Blocked,0.03879495,False,False,9/281
+3895340,58,101.5,33.8,Left Foot,Open Play,Normal,Regular Play,Post,0.1731522,False,False,9/281
+3895340,60,97.9,44.2,Right Foot,Open Play,Half Volley,From Free Kick,Off T,0.038659126,True,False,9/281
+3895340,63,94.5,45.5,Right Foot,Open Play,Volley,From Free Kick,Off T,0.02513808,True,False,9/281
+3895340,66,104.8,42.1,Right Foot,Open Play,Normal,Regular Play,Off T,0.13727601,False,False,9/281
+3895340,70,101.2,35.2,Left Foot,Open Play,Normal,Regular Play,Saved,0.09135022,True,False,9/281
+3895340,70,110.8,44.6,Left Foot,Open Play,Half Volley,Regular Play,Blocked,0.17022909,True,False,9/281
+3895340,72,117.0,45.1,Head,Open Play,Normal,Regular Play,Blocked,0.15157913,False,True,9/281
+3895340,74,112.7,31.0,Left Foot,Open Play,Normal,From Counter,Saved,0.17184962,False,False,9/281
+3895340,75,114.7,44.2,Head,Open Play,Normal,From Corner,Goal,0.17732605,False,True,9/281
+3895340,77,101.5,42.7,Left Foot,Open Play,Normal,Regular Play,Blocked,0.106995605,False,False,9/281
+3895340,77,113.0,44.2,Left Foot,Open Play,Volley,From Corner,Blocked,0.146875,True,False,9/281
+3895340,82,114.7,36.3,Right Foot,Open Play,Normal,Regular Play,Saved,0.5318175,True,False,9/281
+3895340,84,108.8,59.5,Right Foot,Open Play,Normal,From Goal Kick,Off T,0.010973065,True,False,9/281
+3895340,85,103.3,53.1,Right Foot,Open Play,Normal,Regular Play,Goal,0.043656476,False,False,9/281
+3895340,87,108.6,49.3,Left Foot,Open Play,Normal,From Throw In,Saved,0.25447637,True,True,9/281
+3895340,88,90.6,31.4,Right Foot,Open Play,Normal,From Corner,Off T,0.020731112,False,False,9/281
+3895340,90,91.9,44.5,Right Foot,Open Play,Normal,From Throw In,Off T,0.025919521,False,False,9/281
+3895340,92,111.2,37.5,Right Foot,Open Play,Normal,From Counter,Goal,0.86161053,True,False,9/281
+3895340,93,87.6,29.0,Left Foot,Open Play,Lob,From Counter,Off T,0.028328221,False,False,9/281
+3895286,5,93.5,38.9,Right Foot,Open Play,Normal,Regular Play,Blocked,0.040825125,False,False,9/281
+3895286,10,100.4,37.0,Left Foot,Open Play,Normal,From Throw In,Saved,0.12005351,True,False,9/281
+3895286,16,90.7,39.2,Left Foot,Open Play,Normal,Regular Play,Blocked,0.026810719,True,False,9/281
+3895286,17,98.0,30.3,Right Foot,Open Play,Normal,Regular Play,Off T,0.038797267,False,False,9/281
+3895286,19,109.4,58.6,Right Foot,Open Play,Normal,From Free Kick,Blocked,0.009383234,True,False,9/281
+3895286,32,112.5,29.5,Right Foot,Open Play,Normal,Regular Play,Goal,0.32207248,False,False,9/281
+3895286,35,95.9,52.0,Left Foot,Open Play,Normal,From Kick Off,Blocked,0.018815912,False,False,9/281
+3895286,39,101.4,32.9,Left Foot,Open Play,Normal,From Goal Kick,Saved,0.12478229,False,False,9/281
+3895286,40,109.1,55.8,Right Foot,Open Play,Normal,From Keeper,Blocked,0.03323577,False,False,9/281
+3895286,41,98.2,16.5,Left Foot,Open Play,Lob,From Corner,Saved,0.008555494,False,False,9/281
+3895286,42,101.7,45.9,Left Foot,Open Play,Normal,From Goal Kick,Off T,0.05932622,False,False,9/281
+3895286,43,110.2,52.9,Right Foot,Open Play,Normal,From Goal Kick,Saved,0.12434759,True,False,9/281
+3895286,46,107.5,47.2,Right Foot,Open Play,Normal,From Throw In,Blocked,0.21259329,True,False,9/281
+3895286,46,117.1,31.7,Head,Open Play,Normal,From Corner,Off T,0.094437055,False,False,9/281
+3895286,47,95.9,26.5,Right Foot,Open Play,Normal,From Counter,Blocked,0.023318673,False,True,9/281
+3895286,49,97.5,52.8,Right Foot,Open Play,Normal,Regular Play,Blocked,0.026392784,False,False,9/281
+3895286,51,106.2,36.9,Head,Open Play,Normal,From Free Kick,Saved,0.057205044,False,False,9/281
+3895286,53,112.3,52.8,Right Foot,Open Play,Normal,Regular Play,Saved,0.036589272,False,False,9/281
+3895286,54,111.4,45.8,Head,Open Play,Normal,From Corner,Off T,0.06923281,False,True,9/281
+3895286,57,94.0,26.1,Left Foot,Open Play,Normal,From Free Kick,Saved,0.022225993,False,False,9/281
+3895286,62,102.7,45.8,Left Foot,Open Play,Normal,Regular Play,Blocked,0.0627306,False,False,9/281
+3895286,63,104.6,53.5,Left Foot,Open Play,Normal,From Corner,Blocked,0.033214908,False,False,9/281
+3895286,64,93.4,28.8,Left Foot,Free Kick,Normal,From Free Kick,Blocked,0.044617523,False,False,9/281
+3895286,66,93.9,34.5,Right Foot,Open Play,Normal,Regular Play,Blocked,0.030083178,False,False,9/281
+3895286,69,91.5,27.6,Left Foot,Open Play,Normal,From Throw In,Saved,0.020587955,False,False,9/281
+3895286,70,114.7,50.8,Left Foot,Open Play,Normal,Regular Play,Blocked,0.14081118,False,False,9/281
+3895286,73,107.5,43.9,Left Foot,Open Play,Half Volley,From Throw In,Off T,0.14845592,True,False,9/281
+3895286,75,110.8,35.1,Left Foot,Open Play,Normal,From Throw In,Saved,0.06357389,True,False,9/281
+3895286,75,115.4,30.1,Left Foot,Open Play,Half Volley,From Throw In,Saved,0.09254166,True,False,9/281
+3895286,75,103.8,45.6,Right Foot,Open Play,Normal,From Corner,Off T,0.060281254,True,True,9/281
+3895286,78,109.4,47.4,Left Foot,Open Play,Normal,From Throw In,Blocked,0.05691846,True,False,9/281
+3895286,78,94.0,48.2,Right Foot,Open Play,Normal,From Throw In,Blocked,0.02269635,False,False,9/281
+3895286,80,105.8,44.2,Left Foot,Open Play,Normal,Regular Play,Blocked,0.08963502,False,False,9/281
+3895286,81,113.9,26.9,Left Foot,Open Play,Normal,From Free Kick,Off T,0.047049444,True,False,9/281
+3895286,82,110.4,35.5,Left Foot,Open Play,Volley,Regular Play,Wayward,0.08243443,True,False,9/281
+3895286,86,105.4,37.7,Right Foot,Open Play,Normal,Regular Play,Post,0.13514416,True,False,9/281
+3895286,87,106.7,25.4,Right Foot,Open Play,Normal,Regular Play,Blocked,0.053672522,False,False,9/281
+3895286,87,108.5,36.3,Right Foot,Open Play,Volley,From Corner,Goal,0.1300591,True,False,9/281
+3895286,88,98.9,31.9,Left Foot,Open Play,Normal,Regular Play,Off T,0.041741293,True,False,9/281
+3895286,90,115.5,39.5,Left Foot,Open Play,Volley,From Throw In,Goal,0.5939515,True,False,9/281
+3895302,6,100.4,35.1,Right Foot,Open Play,Normal,From Free Kick,Blocked,0.056644168,True,False,9/281
+3895302,7,114.6,33.5,Left Foot,Open Play,Normal,Regular Play,Saved,0.14338115,True,True,9/281
+3895302,11,106.2,55.8,Left Foot,Open Play,Normal,From Free Kick,Blocked,0.038188405,True,False,9/281
+3895302,13,113.9,47.4,Head,Open Play,Normal,From Corner,Blocked,0.052781336,False,False,9/281
+3895302,16,89.2,42.5,Left Foot,Open Play,Normal,Regular Play,Blocked,0.021271583,False,True,9/281
+3895302,16,110.2,32.6,Head,Open Play,Normal,From Corner,Wayward,0.029664174,False,True,9/281
+3895302,18,105.4,45.1,Right Foot,Open Play,Normal,Regular Play,Blocked,0.082292914,False,True,9/281
+3895302,24,108.0,40.0,Right Foot,Penalty,Normal,Other,Goal,0.7835,False,False,9/281
+3895302,27,101.5,47.5,Left Foot,Open Play,Normal,From Corner,Blocked,0.05010965,True,False,9/281
+3895302,28,116.3,46.0,Head,Open Play,Normal,From Corner,Saved,0.10991712,False,True,9/281
+3895302,28,116.3,43.3,Right Foot,Open Play,Volley,From Corner,Saved,0.323069,True,False,9/281
+3895302,34,109.4,44.9,Right Foot,Open Play,Normal,From Free Kick,Blocked,0.09542403,False,False,9/281
+3895302,37,113.1,27.5,Left Foot,Open Play,Normal,Regular Play,Post,0.07415738,False,True,9/281
+3895302,43,110.1,41.6,Head,Open Play,Normal,From Corner,Blocked,0.06755266,False,False,9/281
+3895302,45,115.9,40.1,Head,Open Play,Normal,From Keeper,Saved,0.3757361,False,False,9/281
+3895302,50,97.5,40.8,Left Foot,Open Play,Normal,Regular Play,Saved,0.048408102,False,True,9/281
+3895302,58,93.8,34.8,Right Foot,Open Play,Normal,From Corner,Off T,0.02420186,False,True,9/281
+3895302,59,93.0,39.1,Left Foot,Open Play,Normal,Regular Play,Goal,0.031472735,True,False,9/281
+3895302,64,106.3,29.6,Right Foot,Open Play,Normal,Regular Play,Blocked,0.07621976,False,False,9/281
+3895302,67,93.5,40.1,Right Foot,Open Play,Normal,From Throw In,Goal,0.042012483,False,False,9/281
+3895302,70,112.5,29.6,Left Foot,Open Play,Half Volley,From Goal Kick,Saved,0.109270036,True,False,9/281
+3895302,71,108.0,51.1,Right Foot,Open Play,Normal,From Throw In,Saved,0.17347074,False,False,9/281
+3895302,74,108.1,27.2,Left Foot,Open Play,Half Volley,From Throw In,Saved,0.047987003,False,False,9/281
+3895302,74,98.2,42.1,Right Foot,Open Play,Half Volley,From Throw In,Off T,0.03447609,True,False,9/281
+3895302,80,101.6,43.3,Right Foot,Open Play,Normal,Regular Play,Off T,0.06844198,True,False,9/281
+3895302,82,103.6,35.0,Right Foot,Open Play,Normal,From Counter,Goal,0.43832713,False,False,9/281
+3895302,89,106.4,48.8,Right Foot,Open Play,Normal,From Counter,Goal,0.28999847,False,False,9/281
+3895333,9,96.7,49.8,Left Foot,Open Play,Half Volley,From Throw In,Blocked,0.024850486,False,False,9/281
+3895333,11,96.6,33.6,Left Foot,Open Play,Normal,From Throw In,Goal,0.032375105,True,False,9/281
+3895333,20,107.3,40.4,Right Foot,Open Play,Normal,From Free Kick,Blocked,0.19429411,False,False,9/281
+3895333,29,94.9,37.7,Right Foot,Open Play,Normal,Regular Play,Saved,0.040702738,False,False,9/281
+3895333,31,111.3,45.2,Head,Open Play,Normal,From Corner,Goal,0.13593885,False,False,9/281
+3895333,39,113.9,24.9,Right Foot,Open Play,Normal,Regular Play,Saved,0.017500963,False,True,9/281
+3895333,40,92.4,31.0,Left Foot,Open Play,Normal,Regular Play,Off T,0.02228884,False,False,9/281
+3895333,41,101.3,50.9,Right Foot,Open Play,Normal,From Goal Kick,Blocked,0.05227081,False,False,9/281
+3895333,41,105.3,43.4,Right Foot,Open Play,Normal,Regular Play,Off T,0.36661395,False,True,9/281
+3895333,43,113.7,43.2,Head,Open Play,Normal,From Throw In,Goal,0.19578177,False,True,9/281
+3895333,45,92.9,40.8,Right Foot,Open Play,Normal,From Kick Off,Off T,0.021870451,False,False,9/281
+3895333,46,102.9,49.0,Left Foot,Open Play,Normal,From Counter,Wayward,0.0918847,False,True,9/281
+3895333,46,105.3,33.3,Right Foot,Open Play,Normal,From Counter,Off T,0.13472325,False,False,9/281
+3895333,57,108.2,40.1,Right Foot,Penalty,Normal,Other,Goal,0.7835,False,False,9/281
+3895333,59,105.5,48.4,Right Foot,Open Play,Half Volley,From Corner,Blocked,0.055923518,False,False,9/281
+3895333,59,108.2,43.8,Head,Open Play,Normal,From Corner,Off T,0.051184546,False,True,9/281
+3895333,61,95.5,34.9,Left Foot,Open Play,Normal,Regular Play,Blocked,0.038133413,False,False,9/281
+3895333,68,108.9,55.4,Right Foot,Open Play,Normal,Regular Play,Wayward,0.04776066,False,False,9/281
+3895333,70,94.9,22.7,Right Foot,Open Play,Normal,Regular Play,Saved,0.009964063,False,False,9/281
+3895333,74,89.5,44.0,Right Foot,Free Kick,Normal,From Free Kick,Saved,0.039118815,False,False,9/281
+3895333,76,111.9,45.8,Right Foot,Open Play,Normal,Regular Play,Goal,0.47853372,True,False,9/281
+3895333,81,101.3,46.5,Right Foot,Open Play,Half Volley,From Corner,Blocked,0.039151978,False,False,9/281
+3895333,82,109.5,30.0,Right Foot,Open Play,Normal,Regular Play,Blocked,0.105557114,False,True,9/281
+3895333,84,100.9,31.1,Right Foot,Open Play,Normal,From Corner,Blocked,0.047907706,False,True,9/281
+3895333,88,108.1,40.1,Right Foot,Penalty,Normal,Other,Goal,0.7835,False,False,9/281
+3895333,92,108.8,37.8,Right Foot,Open Play,Half Volley,Regular Play,Saved,0.21601155,False,True,9/281
+3895348,11,111.9,43.2,Right Foot,Open Play,Normal,Regular Play,Goal,0.74691355,True,False,9/281
+3895348,15,106.4,41.0,Left Foot,Open Play,Half Volley,Regular Play,Wayward,0.060549814,False,True,9/281
+3895348,24,101.9,55.4,Right Foot,Open Play,Normal,Regular Play,Saved,0.029768612,False,False,9/281
+3895348,26,108.1,53.2,Right Foot,Open Play,Half Volley,From Corner,Wayward,0.05129539,False,False,9/281
+3895348,26,114.6,40.2,Right Foot,Open Play,Backheel,From Corner,Goal,0.3140029,True,False,9/281
+3895348,31,111.1,33.1,Left Foot,Open Play,Normal,From Free Kick,Blocked,0.089570336,True,True,9/281
+3895348,41,110.8,54.7,Right Foot,Open Play,Half Volley,Regular Play,Off T,0.029972166,True,True,9/281
+3895348,42,93.2,41.3,Left Foot,Open Play,Normal,From Goal Kick,Off T,0.030300789,False,False,9/281
+3895348,43,112.3,43.7,Right Foot,Open Play,Half Volley,From Goal Kick,Wayward,0.09740256,True,True,9/281
+3895348,46,102.9,45.2,Left Foot,Open Play,Normal,From Throw In,Blocked,0.081525005,False,False,9/281
+3895348,47,103.4,44.9,Right Foot,Open Play,Normal,Regular Play,Saved,0.07502105,True,False,9/281
+3895348,52,89.2,40.0,Right Foot,Open Play,Normal,From Corner,Off T,0.024325714,False,False,9/281
+3895348,54,114.1,52.8,Left Foot,Open Play,Normal,Regular Play,Saved,0.058906764,True,False,9/281
+3895348,56,98.4,44.7,Right Foot,Free Kick,Normal,From Free Kick,Blocked,0.082670294,False,False,9/281
+3895348,57,95.5,37.5,Right Foot,Open Play,Normal,From Throw In,Off T,0.034268443,False,False,9/281
+3895348,60,105.5,59.8,Right Foot,Open Play,Volley,From Corner,Off T,0.009191809,True,False,9/281
+3895348,61,102.7,34.3,Right Foot,Open Play,Normal,From Counter,Goal,0.10435216,False,False,9/281
+3895348,64,114.6,32.6,Left Foot,Open Play,Normal,Regular Play,Blocked,0.061452772,True,False,9/281
+3895348,65,111.5,44.3,Left Foot,Open Play,Half Volley,Regular Play,Off T,0.16914494,True,True,9/281
+3895348,68,106.0,29.1,Right Foot,Open Play,Normal,From Goal Kick,Blocked,0.0637409,False,False,9/281
+3895348,71,99.8,33.9,Left Foot,Open Play,Normal,From Corner,Saved,0.05477327,False,False,9/281
+3895348,71,104.1,48.6,Right Foot,Open Play,Normal,From Corner,Blocked,0.061963774,False,False,9/281
+3895348,72,104.4,45.2,Right Foot,Open Play,Half Volley,Regular Play,Saved,0.060702946,False,False,9/281
+3895348,78,101.2,38.9,Right Foot,Open Play,Normal,Regular Play,Blocked,0.046394035,True,False,9/281
+3895348,79,113.7,47.7,Left Foot,Open Play,Half Volley,Regular Play,Saved,0.1950215,True,False,9/281
+3895348,83,93.5,30.0,Right Foot,Open Play,Normal,From Free Kick,Off T,0.030079998,False,False,9/281
+3895348,86,107.2,35.0,Left Foot,Open Play,Volley,From Free Kick,Off T,0.091488466,True,False,9/281
+3895348,87,107.9,43.0,Right Foot,Open Play,Normal,From Goal Kick,Saved,0.107969604,False,True,9/281
+3895348,88,96.6,43.1,Right Foot,Open Play,Normal,From Throw In,Blocked,0.05046559,True,False,9/281
+3895348,89,95.5,44.1,Right Foot,Open Play,Normal,From Corner,Blocked,0.032017022,True,False,9/281
+3895220,0,107.6,18.8,Left Foot,Open Play,Normal,Regular Play,Off T,0.008671612,False,False,9/281
+3895220,15,104.1,33.1,Left Foot,Open Play,Normal,From Free Kick,Off T,0.10161012,False,False,9/281
+3895220,17,108.1,56.8,Right Foot,Open Play,Normal,Regular Play,Blocked,0.027469864,False,False,9/281
+3895220,19,108.0,40.1,Head,Open Play,Normal,From Corner,Saved,0.0377309,False,False,9/281
+3895220,23,102.0,37.4,Right Foot,Open Play,Normal,Regular Play,Saved,0.09451387,False,False,9/281
+3895220,24,101.3,55.5,Right Foot,Open Play,Normal,From Keeper,Blocked,0.02738129,False,False,9/281
+3895220,27,104.9,51.1,Right Foot,Open Play,Half Volley,Regular Play,Wayward,0.059958536,False,True,9/281
+3895220,27,109.9,43.0,Right Foot,Open Play,Normal,Regular Play,Saved,0.36120272,True,True,9/281
+3895220,31,95.4,32.9,Left Foot,Open Play,Normal,From Throw In,Saved,0.043250825,False,False,9/281
+3895220,32,112.8,45.2,Head,Open Play,Normal,Regular Play,Goal,0.11852788,False,True,9/281
+3895220,38,112.9,42.0,Head,Open Play,Normal,From Corner,Saved,0.12253083,False,True,9/281
+3895220,40,111.9,43.4,Right Foot,Open Play,Lob,Regular Play,Saved,0.5136909,False,False,9/281
+3895220,41,98.6,35.4,Right Foot,Open Play,Normal,Regular Play,Saved,0.119595446,False,False,9/281
+3895220,42,113.0,30.6,Head,Open Play,Normal,From Corner,Blocked,0.052361153,False,False,9/281
+3895220,42,103.4,34.5,Left Foot,Open Play,Half Volley,From Corner,Off T,0.0524147,True,False,9/281
+3895220,44,100.2,45.5,Right Foot,Open Play,Normal,From Goal Kick,Saved,0.1190427,False,True,9/281
+3895220,45,105.0,31.6,Right Foot,Open Play,Normal,From Throw In,Saved,0.07312955,True,False,9/281
+3895220,49,112.1,41.4,Head,Open Play,Normal,From Free Kick,Blocked,0.08595843,False,True,9/281
+3895220,51,109.1,52.0,Right Foot,Open Play,Normal,From Throw In,Goal,0.10756206,True,True,9/281
+3895220,58,106.0,51.7,Left Foot,Open Play,Normal,Regular Play,Blocked,0.052544177,False,False,9/281
+3895220,62,96.9,39.8,Right Foot,Open Play,Normal,Regular Play,Blocked,0.04449064,True,True,9/281
+3895220,64,97.0,49.8,Right Foot,Open Play,Normal,From Throw In,Blocked,0.030646805,False,False,9/281
+3895220,65,81.5,49.6,Right Foot,Open Play,Half Volley,From Corner,Off T,0.005163977,True,True,9/281
+3895220,72,108.0,34.8,Right Foot,Open Play,Normal,From Throw In,Blocked,0.10973638,False,True,9/281
+3895220,74,100.1,48.5,Right Foot,Open Play,Normal,Regular Play,Post,0.065652676,True,False,9/281
+3895220,75,95.5,22.7,Right Foot,Open Play,Normal,From Throw In,Saved,0.013157294,False,False,9/281
+3895220,75,103.3,35.0,Right Foot,Open Play,Normal,From Keeper,Blocked,0.098569624,False,True,9/281
+3895220,92,107.7,49.5,Right Foot,Open Play,Half Volley,From Free Kick,Saved,0.17624736,True,True,9/281
+3895250,2,98.6,22.3,Left Foot,Open Play,Normal,From Free Kick,Goal,0.018621445,True,False,9/281
+3895250,6,110.7,39.5,Head,Open Play,Normal,From Free Kick,Goal,0.16129196,False,False,9/281
+3895250,9,87.1,37.2,Right Foot,Open Play,Normal,Regular Play,Saved,0.028864658,False,False,9/281
+3895250,14,96.9,55.0,Right Foot,Open Play,Half Volley,From Free Kick,Blocked,0.014087476,True,False,9/281
+3895250,15,95.6,46.4,Right Foot,Open Play,Half Volley,From Free Kick,Saved,0.025662301,True,False,9/281
+3895250,15,114.3,51.6,Right Foot,Open Play,Normal,From Keeper,Saved,0.101310536,True,False,9/281
+3895250,19,95.6,32.6,Left Foot,Open Play,Normal,Regular Play,Saved,0.033113256,True,False,9/281
+3895250,21,108.3,41.5,Left Foot,Open Play,Volley,Regular Play,Wayward,0.14916393,True,False,9/281
+3895250,22,100.3,29.8,Left Foot,Open Play,Normal,From Counter,Off T,0.04142683,False,False,9/281
+3895250,27,112.8,39.0,Head,Open Play,Normal,From Corner,Saved,0.097921975,False,True,9/281
+3895250,27,101.1,44.8,Right Foot,Open Play,Normal,From Keeper,Blocked,0.07782621,True,False,9/281
+3895250,29,101.2,32.9,Right Foot,Open Play,Normal,From Free Kick,Blocked,0.043493688,False,False,9/281
+3895250,35,102.2,30.8,Left Foot,Open Play,Normal,Regular Play,Blocked,0.037617594,False,False,9/281
+3895250,36,104.3,23.6,Right Foot,Open Play,Normal,From Corner,Blocked,0.029902568,False,False,9/281
+3895250,39,113.0,49.4,Right Foot,Open Play,Normal,Regular Play,Saved,0.34426537,True,False,9/281
+3895250,40,110.3,32.6,Head,Open Play,Normal,From Corner,Off T,0.045675185,False,False,9/281
+3895250,42,92.0,45.2,Left Foot,Free Kick,Normal,From Free Kick,Saved Off Target,0.04672569,False,False,9/281
+3895250,43,88.5,29.8,Right Foot,Open Play,Normal,From Throw In,Off T,0.016781375,False,False,9/281
+3895250,47,113.4,37.8,Head,Open Play,Normal,From Throw In,Off T,0.1299605,False,True,9/281
+3895250,49,115.4,47.4,Right Foot,Open Play,Volley,From Free Kick,Blocked,0.12057706,True,False,9/281
+3895250,52,105.9,24.1,Right Foot,Open Play,Normal,From Throw In,Blocked,0.035352517,False,False,9/281
+3895250,54,101.4,35.5,Left Foot,Open Play,Normal,Regular Play,Off T,0.40074953,True,False,9/281
+3895250,61,113.5,32.0,Head,Open Play,Normal,From Corner,Off T,0.04576154,False,True,9/281
+3895250,62,100.5,28.0,Right Foot,Open Play,Normal,Regular Play,Off T,0.051675532,False,False,9/281
+3895250,64,100.3,48.9,Right Foot,Open Play,Half Volley,From Free Kick,Blocked,0.039315462,False,False,9/281
+3895250,67,87.1,28.2,Right Foot,Open Play,Normal,From Free Kick,Goal,0.0062867645,False,False,9/281
+3895250,88,100.2,25.8,Left Foot,Open Play,Normal,Regular Play,Blocked,0.02914501,False,False,9/281
+3895250,93,102.6,25.5,Left Foot,Open Play,Half Volley,From Free Kick,Off T,0.025439186,True,False,9/281
+3895250,94,96.5,37.5,Right Foot,Open Play,Normal,Regular Play,Blocked,0.031515323,True,False,9/281
+3895250,94,93.7,32.9,Left Foot,Open Play,Normal,Regular Play,Off T,0.024359915,False,True,9/281
+3895266,13,115.4,32.9,Head,Open Play,Normal,From Throw In,Wayward,0.089785635,False,True,9/281
+3895266,16,99.3,55.5,Right Foot,Open Play,Normal,From Free Kick,Saved,0.026901074,False,False,9/281
+3895266,21,114.7,31.0,Right Foot,Open Play,Half Volley,From Throw In,Saved to Post,0.14104629,True,False,9/281
+3895266,22,93.7,38.0,Left Foot,Open Play,Half Volley,From Throw In,Off T,0.021627331,True,False,9/281
+3895266,24,94.9,38.3,Left Foot,Open Play,Half Volley,From Free Kick,Saved,0.0319329,True,False,9/281
+3895266,26,110.9,52.4,Right Foot,Open Play,Normal,From Corner,Blocked,0.105068766,False,False,9/281
+3895266,36,116.8,40.9,Head,Open Play,Normal,Regular Play,Goal,0.69061685,False,False,9/281
+3895266,39,112.7,41.1,Head,Open Play,Normal,From Corner,Saved,0.2274368,False,False,9/281
+3895266,40,90.4,48.4,Right Foot,Open Play,Normal,From Corner,Off T,0.021381944,False,False,9/281
+3895266,42,88.6,36.6,Right Foot,Open Play,Normal,Regular Play,Off T,0.020283904,False,False,9/281
+3895266,50,89.3,30.0,Right Foot,Free Kick,Normal,From Free Kick,Blocked,0.02511887,False,False,9/281
+3895266,61,113.9,30.4,Head,Open Play,Normal,Regular Play,Off T,0.055427536,False,True,9/281
+3895266,63,103.0,56.0,Right Foot,Open Play,Normal,Regular Play,Blocked,0.026826069,True,False,9/281
+3895266,69,93.8,51.8,Left Foot,Open Play,Normal,Regular Play,Saved,0.021693934,False,False,9/281
+3895266,70,95.4,59.6,Left Foot,Open Play,Normal,From Corner,Off T,0.008269166,False,False,9/281
+3895266,73,97.5,43.5,Left Foot,Open Play,Normal,From Free Kick,Blocked,0.046031747,True,False,9/281
+3895266,77,108.4,48.8,Head,Open Play,Normal,From Corner,Saved,0.034758765,False,False,9/281
+3895266,81,105.6,30.9,Right Foot,Open Play,Normal,From Free Kick,Blocked,0.09381463,False,False,9/281
+3895266,81,88.6,53.9,Right Foot,Open Play,Normal,From Corner,Saved,0.0060533835,False,False,9/281
+3895266,82,110.5,47.7,Head,Open Play,Normal,From Corner,Wayward,0.076869525,False,True,9/281
+3895266,84,99.1,44.1,Right Foot,Open Play,Normal,From Corner,Off T,0.07046236,False,True,9/281
+3895266,85,110.5,35.0,Right Foot,Open Play,Volley,From Throw In,Goal,0.17132688,True,False,9/281
+3895275,1,104.0,29.3,Right Foot,Open Play,Normal,From Throw In,Goal,0.085923634,False,False,9/281
+3895275,7,90.5,46.3,Right Foot,Open Play,Normal,Regular Play,Off T,0.025179192,False,True,9/281
+3895275,9,105.3,48.0,Left Foot,Open Play,Normal,From Throw In,Goal,0.076960765,False,True,9/281
+3895275,19,92.3,26.6,Left Foot,Open Play,Normal,From Throw In,Off T,0.022134773,False,False,9/281
+3895275,23,99.7,51.2,Right Foot,Open Play,Half Volley,From Throw In,Off T,0.05166588,True,False,9/281
+3895275,24,101.6,46.3,Right Foot,Open Play,Normal,Regular Play,Off T,0.15504521,False,True,9/281
+3895275,27,105.6,43.1,Head,Open Play,Normal,From Free Kick,Wayward,0.032508153,False,True,9/281
+3895275,27,112.1,45.7,Right Foot,Open Play,Volley,From Free Kick,Wayward,0.13077787,True,False,9/281
+3895275,29,93.6,22.6,Left Foot,Open Play,Normal,From Free Kick,Off T,0.008700319,False,False,9/281
+3895275,36,97.5,38.0,Right Foot,Open Play,Normal,Regular Play,Blocked,0.029738823,False,False,9/281
+3895275,36,105.7,43.8,Other,Open Play,Normal,From Counter,Off T,0.0877793,False,False,9/281
+3895275,39,110.8,29.9,Left Foot,Open Play,Normal,Regular Play,Saved,0.34640375,True,False,9/281
+3895275,39,111.4,36.5,Right Foot,Open Play,Normal,Regular Play,Goal,0.6657846,True,False,9/281
+3895275,44,109.7,24.9,Right Foot,Open Play,Normal,From Free Kick,Saved,0.10960264,True,False,9/281
+3895275,46,115.2,35.4,Head,Open Play,Normal,From Corner,Saved,0.12180603,False,True,9/281
+3895275,50,99.0,39.8,Right Foot,Open Play,Half Volley,Regular Play,Blocked,0.047047477,False,True,9/281
+3895275,51,95.5,43.0,Left Foot,Open Play,Normal,From Corner,Blocked,0.03578879,False,False,9/281
+3895275,52,108.1,45.9,Left Foot,Open Play,Half Volley,From Goal Kick,Goal,0.064399794,True,False,9/281
+3895275,56,109.5,37.4,Head,Open Play,Normal,Regular Play,Off T,0.092075124,False,False,9/281
+3895275,57,108.3,27.2,Left Foot,Open Play,Normal,From Goal Kick,Off T,0.05587428,False,False,9/281
+3895275,72,96.7,45.2,Left Foot,Free Kick,Normal,From Free Kick,Blocked,0.076487154,False,False,9/281
+3895275,72,107.4,47.4,Right Foot,Open Play,Normal,From Free Kick,Blocked,0.06286146,True,True,9/281
+3895275,74,109.9,43.6,Right Foot,Open Play,Normal,From Corner,Wayward,0.2216173,True,False,9/281
+3895275,78,109.6,29.3,Left Foot,Open Play,Normal,From Throw In,Saved,0.1314997,False,True,9/281
+3895275,78,115.0,31.0,Right Foot,Open Play,Normal,From Throw In,Goal,0.09991422,True,True,9/281
+3895275,81,114.0,39.1,Right Foot,Open Play,Volley,From Corner,Post,0.43475327,True,False,9/281
+3895275,86,100.3,28.5,Left Foot,Open Play,Normal,From Throw In,Saved,0.03647135,True,False,9/281
+3895275,87,102.1,39.9,Left Foot,Open Play,Half Volley,From Corner,Wayward,0.050891858,True,False,9/281
+3895275,89,109.6,44.0,Left Foot,Open Play,Normal,Regular Play,Blocked,0.05880406,True,True,9/281
+3895275,93,114.6,34.3,Head,Open Play,Normal,From Corner,Off T,0.10829955,False,False,9/281
+3895180,4,102.7,41.2,Left Foot,Open Play,Normal,From Corner,Saved,0.05442568,True,False,9/281
+3895180,13,103.4,28.9,Right Foot,Open Play,Normal,From Throw In,Goal,0.052349553,False,False,9/281
+3895180,26,102.7,33.3,Right Foot,Open Play,Volley,From Throw In,Blocked,0.045849387,False,True,9/281
+3895180,33,95.5,44.2,Left Foot,Free Kick,Normal,From Free Kick,Post,0.07529922,False,False,9/281
+3895180,49,108.0,33.9,Right Foot,Open Play,Half Volley,Regular Play,Off T,0.081502266,False,False,9/281
+3895180,50,105.4,30.7,Right Foot,Open Play,Normal,Regular Play,Saved,0.14189132,False,False,9/281
+3895180,50,114.6,41.7,Left Foot,Open Play,Normal,Regular Play,Goal,0.9111029,True,False,9/281
+3895180,56,104.4,30.2,Right Foot,Open Play,Lob,Regular Play,Goal,0.3293735,False,False,9/281
+3895180,69,101.4,31.4,Right Foot,Open Play,Normal,Regular Play,Saved,0.06903119,False,True,9/281
+3895180,69,106.3,27.0,Right Foot,Open Play,Normal,From Keeper,Saved,0.052682277,False,False,9/281
+3895180,72,109.3,46.1,Head,Open Play,Normal,From Free Kick,Saved,0.08704005,False,False,9/281
+3895180,74,99.6,33.5,Right Foot,Open Play,Normal,From Throw In,Blocked,0.046395227,False,True,9/281
+3895180,80,103.0,27.8,Right Foot,Open Play,Normal,Regular Play,Post,0.08699181,False,False,9/281
+3895180,81,99.7,43.7,Left Foot,Open Play,Normal,Regular Play,Off T,0.10714567,False,False,9/281
+3895180,83,115.7,34.1,Left Foot,Open Play,Normal,From Free Kick,Post,0.5211891,True,False,9/281
+3895180,83,94.5,48.9,Left Foot,Open Play,Normal,From Free Kick,Off T,0.024108738,False,False,9/281
+3895180,89,115.7,34.7,Left Foot,Open Play,Volley,From Free Kick,Off T,0.21981987,True,False,9/281
+3895180,93,95.9,33.4,Right Foot,Open Play,Normal,From Corner,Blocked,0.031955447,True,False,9/281
+3895134,8,112.9,34.8,Right Foot,Open Play,Normal,Regular Play,Goal,0.4335934,True,False,9/281
+3895134,9,98.4,40.3,Left Foot,Open Play,Normal,Regular Play,Saved,0.07854628,True,True,9/281
+3895134,11,80.7,40.4,Right Foot,Open Play,Normal,Regular Play,Saved,0.006225055,False,False,9/281
+3895134,13,100.3,59.2,Left Foot,Open Play,Normal,From Throw In,Saved,0.013017672,False,False,9/281
+3895134,24,100.8,45.0,Left Foot,Open Play,Normal,From Throw In,Off T,0.08007127,True,False,9/281
+3895134,30,101.3,33.3,Left Foot,Open Play,Normal,From Free Kick,Off T,0.0745104,False,False,9/281
+3895134,35,114.8,51.5,Left Foot,Open Play,Normal,From Counter,Off T,0.10737679,False,False,9/281
+3895134,44,102.0,47.8,Right Foot,Open Play,Normal,From Goal Kick,Blocked,0.041514,True,True,9/281
+3895134,45,104.5,33.1,Left Foot,Open Play,Normal,From Corner,Goal,0.062151197,True,True,9/281
+3895134,49,112.0,25.2,Left Foot,Open Play,Normal,From Goal Kick,Saved,0.056721255,False,True,9/281
+3895134,49,115.0,32.0,Right Foot,Open Play,Volley,From Goal Kick,Off T,0.08159193,True,False,9/281
+3895134,53,105.3,52.0,Left Foot,Open Play,Normal,From Counter,Saved,0.061765596,False,False,9/281
+3895134,55,79.4,59.9,Right Foot,Open Play,Lob,From Throw In,Goal,0.021272723,False,True,9/281
+3895134,57,90.7,41.3,Right Foot,Open Play,Normal,Regular Play,Saved to Post,0.023005191,False,False,9/281
+3895134,57,112.7,41.2,Right Foot,Open Play,Half Volley,Regular Play,Goal,0.79331625,True,False,9/281
+3895134,63,113.0,40.2,Head,Open Play,Normal,From Corner,Off T,0.24730963,False,False,9/281
+3895134,66,89.2,31.0,Left Foot,Open Play,Normal,From Throw In,Saved,0.022710646,False,False,9/281
+3895134,69,115.0,36.0,Head,Open Play,Normal,From Goal Kick,Wayward,0.29677752,False,False,9/281
+3895134,69,103.0,33.4,Left Foot,Open Play,Normal,From Goal Kick,Goal,0.067309774,False,False,9/281
+3895134,72,106.2,27.9,Right Foot,Open Play,Normal,From Free Kick,Blocked,0.05701001,False,True,9/281
+3895134,86,105.7,27.3,Left Foot,Open Play,Normal,From Counter,Off T,0.08442526,False,True,9/281
+3895134,91,101.7,30.2,Left Foot,Open Play,Half Volley,From Free Kick,Blocked,0.04776482,False,False,9/281
+3895121,0,91.6,45.2,Left Foot,Open Play,Normal,From Throw In,Off T,0.032057807,False,False,9/281
+3895121,6,113.1,28.1,Left Foot,Open Play,Normal,Regular Play,Blocked,0.05218258,False,False,9/281
+3895121,14,116.6,63.4,Left Foot,Free Kick,Normal,From Free Kick,Off T,0.007893321,False,False,9/281
+3895121,15,92.0,26.5,Left Foot,Open Play,Half Volley,Regular Play,Off T,0.015882464,False,False,9/281
+3895121,18,100.3,29.2,Right Foot,Open Play,Normal,Regular Play,Off T,0.039436143,False,False,9/281
+3895121,20,113.9,42.5,Head,Open Play,Normal,From Corner,Off T,0.14380059,False,True,9/281
+3895121,24,91.6,46.2,Right Foot,Open Play,Normal,Regular Play,Blocked,0.02354686,False,False,9/281
+3895121,26,107.0,29.9,Right Foot,Open Play,Normal,From Throw In,Saved,0.10256993,False,False,9/281
+3895121,26,102.9,35.5,Left Foot,Open Play,Normal,From Keeper,Blocked,0.12416381,False,False,9/281
+3895121,34,108.4,45.1,Right Foot,Open Play,Normal,Regular Play,Blocked,0.107531756,False,False,9/281
+3895121,35,112.1,51.7,Left Foot,Open Play,Normal,Regular Play,Goal,0.07542497,False,False,9/281
+3895121,39,107.4,57.0,Right Foot,Open Play,Normal,From Throw In,Blocked,0.023462128,False,False,9/281
+3895121,44,116.2,37.3,Head,Open Play,Normal,From Corner,Off T,0.1891779,False,True,9/281
+3895121,45,104.9,54.8,Right Foot,Open Play,Normal,From Goal Kick,Saved,0.06367173,False,True,9/281
+3895121,49,103.3,29.2,Right Foot,Open Play,Normal,From Keeper,Saved,0.09521932,False,False,9/281
+3895121,58,57.7,33.2,Right Foot,Open Play,Lob,Regular Play,Off T,0.0049094576,True,False,9/281
+3895121,59,99.1,44.9,Right Foot,Open Play,Normal,From Goal Kick,Post,0.08828274,False,False,9/281
+3895121,65,94.0,39.0,Right Foot,Open Play,Half Volley,From Corner,Blocked,0.021455169,False,False,9/281
+3895121,65,110.3,32.9,Right Foot,Open Play,Normal,From Counter,Post,0.2986823,False,False,9/281
+3895121,69,116.8,37.3,Head,Open Play,Normal,From Free Kick,Goal,0.23913546,False,False,9/281
+3895121,72,97.2,39.3,Right Foot,Open Play,Half Volley,From Corner,Blocked,0.033053584,True,True,9/281
+3895121,72,110.4,51.7,Right Foot,Open Play,Half Volley,From Corner,Saved,0.052247137,True,True,9/281
+3895121,73,96.5,36.0,Right Foot,Open Play,Normal,Regular Play,Saved to Post,0.048938446,False,False,9/281
+3895121,79,108.1,29.2,Left Foot,Open Play,Normal,From Free Kick,Off T,0.05474969,False,False,9/281
+3895121,79,106.6,38.5,Right Foot,Open Play,Half Volley,From Goal Kick,Off T,0.07124694,True,False,9/281
+3895121,83,111.9,34.7,Head,Open Play,Normal,From Corner,Off T,0.053001095,False,True,9/281
+3895121,90,102.4,42.4,Right Foot,Open Play,Volley,From Throw In,Off T,0.05566017,False,True,9/281
+3895121,94,110.4,40.7,Head,Open Play,Normal,From Free Kick,Off T,0.07623301,False,True,9/281
+3895074,1,116.7,30.1,Left Foot,Open Play,Volley,Regular Play,Off T,0.063358195,True,False,9/281
+3895074,2,108.7,51.0,Left Foot,Open Play,Normal,Regular Play,Saved,0.10947095,True,False,9/281
+3895074,6,116.5,35.6,Head,Open Play,Normal,From Corner,Goal,0.3693536,False,False,9/281
+3895074,10,101.8,38.3,Left Foot,Open Play,Normal,Regular Play,Off T,0.06417249,False,True,9/281
+3895074,22,104.2,34.5,Right Foot,Open Play,Normal,From Throw In,Blocked,0.07310649,False,True,9/281
+3895074,23,94.6,42.2,Left Foot,Free Kick,Normal,From Free Kick,Goal,0.06606824,False,False,9/281
+3895074,30,118.8,31.7,Right Foot,Open Play,Normal,From Counter,Saved,0.024618072,False,False,9/281
+3895074,31,87.5,27.4,Left Foot,Open Play,Normal,Regular Play,Saved,0.006139515,False,False,9/281
+3895074,31,111.0,28.8,Left Foot,Open Play,Normal,Regular Play,Off T,0.12689573,False,True,9/281
+3895074,34,110.3,43.8,Head,Open Play,Normal,From Free Kick,Saved,0.101909965,False,False,9/281
+3895074,34,113.1,51.3,Right Foot,Open Play,Half Volley,From Free Kick,Blocked,0.09369614,True,False,9/281
+3895074,39,107.7,34.0,Right Foot,Open Play,Normal,Regular Play,Blocked,0.11530868,False,True,9/281
+3895074,41,97.1,41.6,Left Foot,Open Play,Normal,Regular Play,Saved,0.054536756,False,True,9/281
+3895074,42,105.5,37.6,Right Foot,Open Play,Normal,From Corner,Blocked,0.07818774,False,False,9/281
+3895074,43,111.0,34.8,Head,Open Play,Normal,From Throw In,Saved,0.06734137,False,False,9/281
+3895074,44,112.9,26.4,Right Foot,Open Play,Normal,From Throw In,Saved,0.05397133,False,True,9/281
+3895074,45,96.2,39.4,Left Foot,Open Play,Half Volley,From Corner,Blocked,0.027416596,True,False,9/281
+3895074,45,113.0,44.4,Head,Open Play,Normal,From Corner,Off T,0.2851616,False,False,9/281
+3895074,50,60.0,53.7,Right Foot,Open Play,Lob,From Throw In,Off T,0.003449392,True,False,9/281
+3895074,51,91.7,50.7,Left Foot,Open Play,Normal,Regular Play,Saved,0.020028673,False,True,9/281
+3895074,56,110.6,37.7,Right Foot,Open Play,Normal,From Free Kick,Saved,0.48798564,True,True,9/281
+3895074,64,111.8,45.8,Head,Open Play,Normal,From Corner,Off T,0.0514962,False,False,9/281
+3895074,77,112.7,32.8,Left Foot,Open Play,Normal,Regular Play,Post,0.36008543,False,False,9/281
+3895074,79,114.0,29.5,Right Foot,Open Play,Normal,From Throw In,Saved,0.26171917,False,False,9/281
+3895074,80,101.6,29.0,Left Foot,Open Play,Half Volley,From Throw In,Blocked,0.03284856,False,False,9/281
+3895074,84,103.5,34.6,Right Foot,Open Play,Normal,Regular Play,Off T,0.117368564,False,True,9/281
+3895074,85,110.9,39.9,Left Foot,Open Play,Normal,From Goal Kick,Goal,0.28143716,True,False,9/281
+3895074,87,108.8,35.2,Left Foot,Open Play,Normal,From Kick Off,Off T,0.24694893,True,False,9/281
+3895074,93,108.1,40.1,Right Foot,Penalty,Normal,Other,Goal,0.7835,False,False,9/281
+3895139,8,93.9,35.2,Left Foot,Open Play,Normal,From Keeper,Wayward,0.038663615,False,False,9/281
+3895139,10,101.7,40.9,Right Foot,Open Play,Normal,From Counter,Off T,0.12989874,True,False,9/281
+3895139,15,113.5,47.7,Head,Open Play,Normal,From Corner,Blocked,0.054101896,False,False,9/281
+3895139,22,101.9,22.7,Left Foot,Open Play,Normal,Regular Play,Goal,0.02085993,False,False,9/281
+3895139,25,112.5,45.8,Right Foot,Open Play,Normal,Regular Play,Saved,0.36149883,True,False,9/281
+3895139,29,112.8,37.1,Head,Open Play,Normal,Regular Play,Saved,0.1880658,False,False,9/281
+3895139,42,114.2,52.7,Head,Open Play,Normal,Regular Play,Saved,0.02171633,False,True,9/281
+3895139,44,103.9,37.4,Left Foot,Open Play,Normal,From Counter,Saved,0.15075712,False,False,9/281
+3895139,49,92.6,46.9,Left Foot,Open Play,Normal,From Throw In,Blocked,0.025693294,True,False,9/281
+3895139,52,93.1,24.9,Right Foot,Open Play,Normal,Regular Play,Saved,0.017184673,False,False,9/281
+3895139,56,114.7,44.8,Head,Open Play,Normal,From Corner,Goal,0.12228728,False,True,9/281
+3895139,57,113.3,47.8,Right Foot,Open Play,Normal,From Counter,Saved,0.18264069,True,False,9/281
+3895139,61,108.1,39.1,Head,Open Play,Normal,From Throw In,Blocked,0.042420026,False,True,9/281
+3895139,63,94.0,23.7,Left Foot,Free Kick,Normal,From Free Kick,Off T,0.015618878,False,False,9/281
+3895139,65,97.3,30.9,Right Foot,Open Play,Normal,From Goal Kick,Saved,0.028427424,False,False,9/281
+3895139,70,96.7,50.5,Right Foot,Open Play,Normal,Regular Play,Blocked,0.02942759,True,False,9/281
+3895139,70,111.3,40.4,Head,Open Play,Normal,Regular Play,Off T,0.34232774,False,False,9/281
+3895139,72,117.4,30.7,Right Foot,Open Play,Half Volley,From Corner,Goal,0.035101973,False,False,9/281
+3895139,82,108.4,54.8,Right Foot,Open Play,Normal,From Counter,Goal,0.06197454,True,False,9/281
+3895139,84,108.0,56.0,Left Foot,Open Play,Normal,Regular Play,Saved,0.053452987,False,False,9/281
+3895086,4,104.1,28.5,Right Foot,Open Play,Normal,Regular Play,Blocked,0.05826242,False,False,9/281
+3895086,5,110.0,39.7,Right Foot,Open Play,Half Volley,From Corner,Blocked,0.0978509,False,True,9/281
+3895086,5,91.0,40.7,Right Foot,Open Play,Normal,From Throw In,Off T,0.026264055,False,False,9/281
+3895086,8,107.2,41.6,Right Foot,Open Play,Normal,From Throw In,Goal,0.42268023,False,True,9/281
+3895086,24,110.4,55.0,Right Foot,Open Play,Normal,Other,Saved,0.06051533,False,False,9/281
+3895086,25,103.1,54.8,Right Foot,Open Play,Half Volley,From Corner,Off T,0.03106978,False,False,9/281
+3895086,29,108.2,51.7,Right Foot,Open Play,Normal,Regular Play,Off T,0.11351574,True,False,9/281
+3895086,34,98.3,48.8,Right Foot,Open Play,Normal,From Counter,Blocked,0.073264666,False,False,9/281
+3895086,34,104.4,59.9,Right Foot,Open Play,Volley,From Counter,Saved,0.008728461,True,False,9/281
+3895086,38,104.7,37.6,Right Foot,Open Play,Normal,Regular Play,Blocked,0.16586962,True,False,9/281
+3895086,43,106.9,33.8,Left Foot,Open Play,Normal,Regular Play,Saved,0.24645855,True,False,9/281
+3895086,44,109.5,32.0,Right Foot,Open Play,Normal,From Throw In,Saved,0.34251815,False,False,9/281
+3895086,44,110.3,42.7,Head,Open Play,Normal,From Throw In,Wayward,0.11592275,False,True,9/281
+3895086,44,116.3,36.9,Right Foot,Open Play,Volley,From Throw In,Saved,0.57920086,True,False,9/281
+3895086,44,108.1,53.0,Right Foot,Open Play,Normal,From Throw In,Blocked,0.078303285,True,False,9/281
+3895086,56,95.7,37.1,Right Foot,Open Play,Normal,Regular Play,Saved,0.034799267,False,False,9/281
+3895086,56,106.3,30.0,Right Foot,Open Play,Half Volley,From Counter,Off T,0.09087387,True,False,9/281
+3895086,57,103.6,40.7,Right Foot,Open Play,Normal,Regular Play,Goal,0.08032984,False,True,9/281
+3895086,62,103.8,37.8,Right Foot,Open Play,Normal,Regular Play,Goal,0.40078562,True,False,9/281
+3895086,72,107.5,37.9,Right Foot,Open Play,Half Volley,From Throw In,Saved,0.10766188,True,False,9/281
+3895086,73,108.1,40.1,Right Foot,Penalty,Normal,Other,Goal,0.7835,False,False,9/281
+3895086,76,99.0,42.1,Right Foot,Open Play,Normal,Regular Play,Post,0.0521231,False,False,9/281
+3895086,81,107.6,25.1,Left Foot,Open Play,Lob,From Throw In,Goal,0.06466207,True,True,9/281
+3895309,0,113.9,58.3,Right Foot,Open Play,Half Volley,From Kick Off,Off T,0.0075281602,False,False,9/281
+3895309,7,113.5,40.7,Head,Open Play,Normal,From Throw In,Off T,0.27050674,False,False,9/281
+3895309,13,93.9,51.0,Right Foot,Open Play,Normal,Regular Play,Off T,0.017508581,False,False,9/281
+3895309,15,94.6,46.2,Right Foot,Open Play,Normal,Regular Play,Off T,0.028324867,False,False,9/281
+3895309,16,94.0,28.4,Right Foot,Open Play,Normal,From Throw In,Blocked,0.026290877,False,False,9/281
+3895309,20,112.1,34.3,Head,Open Play,Normal,From Corner,Wayward,0.06545268,False,False,9/281
+3895309,35,94.2,31.1,Left Foot,Open Play,Normal,Regular Play,Off T,0.026485367,False,False,9/281
+3895309,37,95.6,48.6,Left Foot,Free Kick,Normal,From Free Kick,Off T,0.067027844,False,False,9/281
+3895309,41,109.1,50.5,Right Foot,Open Play,Normal,From Free Kick,Saved,0.07954783,True,True,9/281
+3895309,42,105.1,28.9,Left Foot,Open Play,Normal,From Throw In,Wayward,0.037061095,True,False,9/281
+3895309,46,112.3,41.6,Head,Open Play,Normal,From Corner,Wayward,0.14243458,False,False,9/281
+3895309,50,94.6,43.4,Right Foot,Open Play,Normal,Regular Play,Blocked,0.038273443,True,False,9/281
+3895309,50,103.0,49.0,Right Foot,Open Play,Normal,Regular Play,Blocked,0.05357171,True,False,9/281
+3895309,53,95.4,26.0,Right Foot,Open Play,Normal,Regular Play,Off T,0.031657387,False,False,9/281
+3895309,54,101.2,57.9,Left Foot,Open Play,Normal,From Goal Kick,Blocked,0.022094969,False,False,9/281
+3895309,56,113.5,65.7,Left Foot,Free Kick,Normal,From Free Kick,Saved,0.008364713,False,False,9/281
+3895309,67,115.3,36.8,Left Foot,Open Play,Normal,From Corner,Saved,0.66548026,True,True,9/281
+3895309,74,93.1,40.5,Right Foot,Open Play,Half Volley,From Free Kick,Off T,0.014592174,True,False,9/281
+3895309,80,111.0,36.0,Right Foot,Open Play,Volley,From Throw In,Goal,0.16429694,True,False,9/281
+3895309,96,90.5,36.3,Left Foot,Free Kick,Normal,From Free Kick,Saved Off Target,0.035902303,False,False,9/281
+3895309,96,115.5,34.8,Head,Open Play,Normal,From Corner,Goal,0.11654504,False,True,9/281
+3895258,2,102.9,43.8,Right Foot,Open Play,Normal,Regular Play,Off T,0.09465459,True,False,9/281
+3895258,10,113.5,44.5,Head,Open Play,Normal,Regular Play,Off T,0.19827367,False,False,9/281
+3895258,21,93.0,32.7,Left Foot,Free Kick,Normal,From Free Kick,Off T,0.053792328,False,False,9/281
+3895258,24,104.4,50.2,Left Foot,Open Play,Normal,Regular Play,Blocked,0.04683825,True,False,9/281
+3895258,30,99.6,21.4,Left Foot,Free Kick,Normal,From Free Kick,Off T,0.012014611,False,False,9/281
+3895258,34,107.0,49.2,Right Foot,Open Play,Normal,From Goal Kick,Blocked,0.08320751,False,False,9/281
+3895258,36,115.3,26.2,Right Foot,Open Play,Normal,Regular Play,Saved,0.025314098,True,False,9/281
+3895258,36,113.1,34.2,Left Foot,Open Play,Volley,From Throw In,Blocked,0.06703878,True,True,9/281
+3895258,36,116.0,39.8,Right Foot,Open Play,Half Volley,From Throw In,Goal,0.589061,True,True,9/281
+3895258,40,113.0,24.7,Right Foot,Open Play,Normal,From Throw In,Saved,0.018504012,False,False,9/281
+3895258,43,108.8,42.6,Head,Open Play,Normal,From Counter,Blocked,0.05918359,False,True,9/281
+3895258,48,111.2,32.0,Head,Open Play,Normal,From Goal Kick,Off T,0.06454638,False,False,9/281
+3895258,48,107.6,35.8,Head,Open Play,Normal,From Free Kick,Wayward,0.03799639,False,False,9/281
+3895258,50,111.9,38.2,Right Foot,Open Play,Volley,Regular Play,Post,0.24320579,True,False,9/281
+3895258,51,94.7,30.2,Left Foot,Open Play,Normal,From Free Kick,Off T,0.025937038,False,False,9/281
+3895258,53,107.8,37.3,Head,Open Play,Normal,Regular Play,Wayward,0.0325437,False,True,9/281
+3895258,54,93.9,50.1,Left Foot,Open Play,Normal,From Free Kick,Blocked,0.022162419,False,False,9/281
+3895258,56,111.9,34.5,Head,Open Play,Normal,From Corner,Wayward,0.05361262,False,True,9/281
+3895258,72,114.0,30.3,Left Foot,Open Play,Normal,From Corner,Goal,0.07883965,True,False,9/281
+3895258,75,99.8,35.8,Right Foot,Open Play,Normal,From Throw In,Blocked,0.056193374,False,False,9/281
+3895258,76,95.6,27.6,Right Foot,Open Play,Normal,From Throw In,Saved,0.02803977,False,False,9/281
+3895258,81,107.5,50.8,Right Foot,Open Play,Normal,Regular Play,Blocked,0.048773732,False,False,9/281
+3895258,83,108.9,23.6,Left Foot,Open Play,Normal,From Throw In,Off T,0.040050685,True,False,9/281
+3895244,3,100.5,40.5,Right Foot,Open Play,Normal,Regular Play,Saved,0.09992166,True,False,9/281
+3895244,8,98.4,46.3,Left Foot,Open Play,Normal,Regular Play,Blocked,0.04071183,False,False,9/281
+3895244,14,93.8,45.3,Right Foot,Open Play,Half Volley,From Free Kick,Blocked,0.02349934,False,True,9/281
+3895244,18,112.7,33.9,Left Foot,Open Play,Normal,Regular Play,Off T,0.08212698,True,True,9/281
+3895244,21,110.3,43.7,Head,Open Play,Normal,From Free Kick,Wayward,0.05730636,False,True,9/281
+3895244,33,105.6,37.7,Head,Open Play,Normal,From Free Kick,Wayward,0.023191312,False,False,9/281
+3895244,35,103.3,34.5,Left Foot,Open Play,Half Volley,From Throw In,Off T,0.075381435,False,True,9/281
+3895244,45,117.8,48.1,Head,Open Play,Normal,From Corner,Blocked,0.04577166,False,False,9/281
+3895244,46,108.4,45.7,Left Foot,Open Play,Normal,From Corner,Goal,0.191014,True,False,9/281
+3895244,49,107.5,35.0,Left Foot,Open Play,Backheel,From Corner,Blocked,0.03818213,True,True,9/281
+3895244,49,104.6,29.6,Right Foot,Open Play,Normal,From Corner,Blocked,0.05416238,True,True,9/281
+3895244,50,94.0,38.7,Left Foot,Open Play,Normal,From Throw In,Off T,0.036521208,False,True,9/281
+3895244,52,91.7,55.9,Right Foot,Open Play,Normal,From Throw In,Off T,0.008326631,False,False,9/281
+3895244,55,104.4,49.1,Right Foot,Open Play,Normal,Regular Play,Off T,0.12802543,True,True,9/281
+3895244,57,98.2,35.5,Left Foot,Open Play,Normal,From Throw In,Saved,0.056982346,False,True,9/281
+3895244,60,112.4,54.3,Right Foot,Open Play,Normal,Regular Play,Off T,0.0645191,False,True,9/281
+3895244,67,100.2,29.2,Left Foot,Open Play,Normal,From Free Kick,Blocked,0.04768445,True,True,9/281
+3895244,69,104.4,32.3,Left Foot,Open Play,Normal,From Throw In,Saved,0.06789194,False,True,9/281
+3895244,74,111.1,48.0,Right Foot,Open Play,Half Volley,Regular Play,Off T,0.10000266,True,False,9/281
+3895244,76,111.8,52.2,Right Foot,Open Play,Normal,From Goal Kick,Post,0.14015244,False,False,9/281
+3895244,80,101.0,51.2,Right Foot,Open Play,Normal,Regular Play,Blocked,0.024886785,False,False,9/281
+3895244,80,108.9,36.4,Left Foot,Open Play,Normal,Regular Play,Goal,0.6213816,False,True,9/281
+3895244,83,91.7,29.0,Right Foot,Open Play,Normal,Regular Play,Blocked,0.025234042,False,True,9/281
+3895244,85,115.2,42.5,Head,Open Play,Normal,From Free Kick,Goal,0.22344579,False,False,9/281
+3895232,10,100.9,27.6,Left Foot,Open Play,Normal,Regular Play,Saved,0.067980394,False,False,9/281
+3895232,12,98.8,44.3,Right Foot,Open Play,Normal,Regular Play,Off T,0.093323134,True,False,9/281
+3895232,17,112.9,49.7,Right Foot,Open Play,Normal,From Throw In,Goal,0.32476836,True,False,9/281
+3895232,22,108.0,51.8,Right Foot,Open Play,Volley,Regular Play,Saved,0.08542998,True,True,9/281
+3895232,22,103.2,47.1,Right Foot,Open Play,Normal,Regular Play,Blocked,0.07725087,True,False,9/281
+3895232,22,111.4,34.7,Head,Open Play,Normal,From Corner,Saved,0.04810058,False,True,9/281
+3895232,23,114.0,31.3,Head,Open Play,Normal,From Corner,Blocked,0.049609818,False,False,9/281
+3895232,26,100.6,56.9,Left Foot,Open Play,Normal,From Free Kick,Saved,0.030153356,False,False,9/281
+3895232,36,93.8,43.8,Right Foot,Open Play,Half Volley,From Free Kick,Wayward,0.02057064,True,False,9/281
+3895232,36,109.2,41.8,Head,Open Play,Normal,From Free Kick,Saved,0.0526198,False,True,9/281
+3895232,40,94.6,27.8,Left Foot,Open Play,Normal,From Throw In,Off T,0.028523209,False,False,9/281
+3895232,42,110.8,51.5,Left Foot,Open Play,Half Volley,From Free Kick,Off T,0.08916859,True,True,9/281
+3895232,49,112.2,27.9,Left Foot,Open Play,Normal,Regular Play,Goal,0.15563484,True,False,9/281
+3895232,51,112.7,38.8,Left Foot,Open Play,Volley,From Throw In,Off T,0.22735669,True,False,9/281
+3895232,58,105.4,59.2,Right Foot,Open Play,Normal,Regular Play,Saved,0.01002003,False,False,9/281
+3895232,66,117.6,50.2,Head,Open Play,Normal,From Corner,Blocked,0.021585725,False,True,9/281
+3895232,69,98.7,35.0,Right Foot,Open Play,Normal,From Throw In,Blocked,0.046734728,False,False,9/281
+3895232,72,110.4,51.5,Right Foot,Open Play,Normal,From Free Kick,Off T,0.05841828,False,False,9/281
+3895232,78,98.3,33.3,Right Foot,Open Play,Normal,Regular Play,Blocked,0.03253544,False,False,9/281
+3895232,81,107.7,39.0,Head,Open Play,Normal,From Corner,Off T,0.039185528,False,True,9/281
+3895232,83,101.1,27.7,Right Foot,Open Play,Half Volley,From Corner,Wayward,0.038074218,False,False,9/281
+3895232,87,106.9,52.8,Right Foot,Open Play,Normal,From Counter,Saved to Post,0.045614313,False,False,9/281
+3895232,94,88.6,74.7,Right Foot,Open Play,Normal,From Counter,Goal,0.009305765,False,False,9/281
+3895210,4,102.6,60.2,Right Foot,Open Play,Normal,From Throw In,Saved,0.009047964,False,False,9/281
+3895210,7,99.9,48.0,Left Foot,Open Play,Normal,Regular Play,Blocked,0.051984634,False,False,9/281
+3895210,11,94.7,49.3,Right Foot,Open Play,Normal,Regular Play,Blocked,0.022191128,False,False,9/281
+3895210,17,106.2,29.5,Right Foot,Open Play,Normal,From Corner,Saved,0.06481088,True,False,9/281
+3895210,18,94.9,51.7,Right Foot,Open Play,Normal,From Counter,Off T,0.024915434,False,False,9/281
+3895210,21,109.7,28.7,Right Foot,Open Play,Normal,From Free Kick,Saved,0.06472163,False,False,9/281
+3895210,22,109.9,41.5,Right Foot,Open Play,Normal,Regular Play,Saved,0.44135413,True,True,9/281
+3895210,23,110.5,37.3,Head,Open Play,Normal,From Corner,Saved,0.08233791,False,False,9/281
+3895210,24,95.3,52.9,Right Foot,Open Play,Normal,Regular Play,Blocked,0.023665518,False,False,9/281
+3895210,24,102.7,38.6,Left Foot,Open Play,Normal,Regular Play,Off T,0.12889346,False,True,9/281
+3895210,26,101.4,28.3,Left Foot,Open Play,Normal,From Throw In,Saved,0.038628068,False,False,9/281
+3895210,28,106.4,38.7,Right Foot,Open Play,Normal,From Throw In,Blocked,0.062127307,False,True,9/281
+3895210,31,89.7,34.2,Right Foot,Open Play,Normal,Regular Play,Saved,0.018197801,False,False,9/281
+3895210,36,106.4,23.4,Right Foot,Open Play,Normal,Regular Play,Saved,0.034224097,False,False,9/281
+3895210,39,94.6,36.0,Left Foot,Open Play,Normal,Regular Play,Off T,0.040416725,True,False,9/281
+3895210,45,101.5,35.7,Right Foot,Open Play,Normal,From Throw In,Saved,0.056421287,False,True,9/281
+3895210,53,110.0,41.9,Left Foot,Open Play,Half Volley,From Free Kick,Wayward,0.12546636,True,False,9/281
+3895210,54,94.1,32.1,Right Foot,Open Play,Normal,From Free Kick,Saved,0.026898004,False,False,9/281
+3895210,56,106.2,31.8,Left Foot,Open Play,Normal,Regular Play,Off T,0.29035935,True,False,9/281
+3895210,57,100.5,31.1,Right Foot,Open Play,Normal,Regular Play,Blocked,0.036461674,False,False,9/281
+3895210,59,106.7,33.9,Left Foot,Open Play,Normal,Regular Play,Off T,0.15354185,False,False,9/281
+3895210,64,88.9,47.9,Left Foot,Open Play,Normal,From Throw In,Blocked,0.019440634,False,False,9/281
+3895210,68,108.3,48.9,Left Foot,Open Play,Normal,Regular Play,Blocked,0.05091942,False,False,9/281
+3895210,68,104.9,25.1,Right Foot,Open Play,Normal,Regular Play,Blocked,0.02932745,False,False,9/281
+3895210,71,94.0,27.0,Left Foot,Open Play,Normal,From Corner,Blocked,0.023267351,False,False,9/281
+3895210,78,96.7,52.3,Right Foot,Open Play,Normal,From Throw In,Off T,0.027891,False,False,9/281
+3895210,83,108.7,51.0,Right Foot,Open Play,Normal,From Throw In,Wayward,0.08202779,True,False,9/281
+3895210,88,114.0,41.4,Head,Open Play,Normal,From Corner,Off T,0.15246792,False,True,9/281
+3895210,91,107.8,44.7,Right Foot,Open Play,Overhead Kick,From Keeper,Blocked,0.04828327,False,True,9/281
+3895210,91,114.7,39.6,Right Foot,Open Play,Volley,From Keeper,Saved,0.41927636,True,True,9/281
+3895210,93,111.2,41.9,Head,Open Play,Normal,Regular Play,Saved,0.06949777,False,True,9/281
+3895210,94,97.5,48.7,Right Foot,Open Play,Volley,From Keeper,Off T,0.025872136,True,True,9/281
+3895202,4,102.5,54.5,Left Foot,Open Play,Normal,From Throw In,Saved,0.031237809,False,False,9/281
+3895202,5,93.8,46.1,Left Foot,Open Play,Normal,From Free Kick,Off T,0.029031394,False,False,9/281
+3895202,6,105.1,44.5,Left Foot,Open Play,Half Volley,From Goal Kick,Goal,0.069489375,False,False,9/281
+3895202,8,110.7,40.1,Right Foot,Open Play,Half Volley,From Counter,Off T,0.3180332,True,False,9/281
+3895202,9,100.3,28.1,Right Foot,Open Play,Normal,From Goal Kick,Blocked,0.047096375,False,False,9/281
+3895202,13,95.9,44.6,Right Foot,Open Play,Normal,Regular Play,Off T,0.03687667,False,False,9/281
+3895202,21,94.2,55.8,Right Foot,Open Play,Normal,From Goal Kick,Saved,0.019126728,False,False,9/281
+3895202,21,115.3,51.0,Right Foot,Open Play,Volley,From Goal Kick,Saved,0.0786111,True,False,9/281
+3895202,26,97.5,39.7,Right Foot,Open Play,Normal,From Keeper,Off T,0.045703232,True,False,9/281
+3895202,30,90.2,48.8,Right Foot,Open Play,Normal,From Free Kick,Off T,0.02334218,False,False,9/281
+3895202,36,110.6,41.8,Head,Open Play,Normal,From Free Kick,Blocked,0.073806174,False,True,9/281
+3895202,41,106.5,29.2,Left Foot,Open Play,Normal,From Counter,Blocked,0.041268345,True,True,9/281
+3895202,47,110.7,25.6,Left Foot,Open Play,Half Volley,Regular Play,Blocked,0.020508459,False,False,9/281
+3895202,46,116.0,44.1,Right Foot,Open Play,Normal,From Kick Off,Goal,0.7886074,True,True,9/281
+3895202,52,111.2,26.8,Left Foot,Open Play,Normal,From Free Kick,Off T,0.08268725,True,False,9/281
+3895202,54,110.2,30.7,Right Foot,Open Play,Normal,Regular Play,Saved,0.068974085,False,False,9/281
+3895202,55,107.8,33.0,Left Foot,Open Play,Normal,Regular Play,Goal,0.24252231,True,False,9/281
+3895202,58,104.9,54.2,Right Foot,Open Play,Normal,From Goal Kick,Saved,0.062448468,True,True,9/281
+3895202,62,116.6,43.5,Head,Open Play,Normal,From Corner,Goal,0.18319073,False,True,9/281
+3895202,67,100.8,32.0,Right Foot,Open Play,Normal,Regular Play,Off T,0.053576183,True,False,9/281
+3895202,68,93.2,34.5,Left Foot,Open Play,Normal,From Free Kick,Blocked,0.02492347,False,False,9/281
+3895202,72,103.8,27.5,Left Foot,Open Play,Lob,From Throw In,Off T,0.044024237,True,False,9/281
+3895202,79,114.5,31.4,Head,Open Play,Normal,From Corner,Wayward,0.05831537,False,False,9/281
+3895202,82,107.2,34.9,Left Foot,Open Play,Backheel,From Corner,Blocked,0.053494915,False,False,9/281
+3895202,82,105.9,25.3,Left Foot,Open Play,Normal,From Corner,Saved,0.03944763,True,False,9/281
+3895202,84,110.1,38.5,Head,Open Play,Normal,From Free Kick,Off T,0.062444646,False,True,9/281
+3895202,90,115.6,37.6,Left Foot,Open Play,Half Volley,From Corner,Goal,0.18142767,True,True,9/281
+3895202,93,113.4,40.4,Head,Open Play,Normal,From Free Kick,Off T,0.18715149,False,True,9/281
+3895194,11,91.4,50.5,Right Foot,Open Play,Volley,Regular Play,Off T,0.030362273,True,False,9/281
+3895194,17,96.2,31.7,Left Foot,Open Play,Normal,Regular Play,Saved,0.03629953,True,False,9/281
+3895194,17,109.8,44.4,Head,Open Play,Normal,Regular Play,Saved,0.06208315,False,False,9/281
+3895194,21,98.3,40.4,Right Foot,Open Play,Normal,Regular Play,Off T,0.057657912,False,False,9/281
+3895194,27,93.4,31.5,Left Foot,Open Play,Normal,Regular Play,Post,0.02559302,False,False,9/281
+3895194,31,105.4,39.2,Right Foot,Open Play,Half Volley,From Goal Kick,Blocked,0.12362787,False,True,9/281
+3895194,31,95.3,41.4,Left Foot,Open Play,Normal,From Goal Kick,Off T,0.033858515,True,False,9/281
+3895194,33,108.8,40.6,Head,Open Play,Normal,From Free Kick,Saved,0.11429135,False,False,9/281
+3895194,36,116.5,34.1,Head,Open Play,Normal,From Corner,Saved,0.13132846,False,False,9/281
+3895194,37,115.6,50.7,Right Foot,Open Play,Normal,Regular Play,Off T,0.12377237,True,False,9/281
+3895194,41,111.2,48.2,Head,Open Play,Normal,Regular Play,Blocked,0.032383747,False,True,9/281
+3895194,42,89.8,46.5,Right Foot,Open Play,Normal,From Corner,Off T,0.019969188,False,False,9/281
+3895194,47,113.8,50.8,Right Foot,Open Play,Normal,Regular Play,Off T,0.10407155,False,False,9/281
+3895194,47,94.0,44.9,Right Foot,Open Play,Normal,From Goal Kick,Off T,0.028836275,True,False,9/281
+3895194,49,95.3,26.7,Right Foot,Open Play,Normal,From Corner,Off T,0.020382116,False,True,9/281
+3895194,52,100.2,31.8,Left Foot,Open Play,Half Volley,From Corner,Blocked,0.033889998,False,False,9/281
+3895194,53,103.4,44.2,Head,Open Play,Normal,From Corner,Off T,0.037826136,False,False,9/281
+3895194,56,94.9,28.5,Left Foot,Open Play,Normal,From Throw In,Blocked,0.027110409,False,True,9/281
+3895194,58,110.4,41.8,Head,Open Play,Normal,From Throw In,Off T,0.16485377,False,False,9/281
+3895194,64,99.6,44.9,Left Foot,Open Play,Normal,Regular Play,Blocked,0.0394539,False,False,9/281
+3895194,64,110.4,51.1,Right Foot,Open Play,Half Volley,Regular Play,Off T,0.047103617,True,True,9/281
+3895194,66,111.0,41.2,Head,Open Play,Normal,From Corner,Off T,0.08122217,False,True,9/281
+3895194,68,113.3,29.1,Right Foot,Open Play,Normal,From Free Kick,Post,0.112848714,False,False,9/281
+3895194,70,107.5,37.2,Left Foot,Open Play,Normal,From Free Kick,Blocked,0.12957473,True,False,9/281
+3895194,75,111.8,36.7,Head,Open Play,Normal,From Free Kick,Blocked,0.06683657,False,True,9/281
+3895194,81,106.3,52.3,Right Foot,Open Play,Normal,From Free Kick,Off T,0.04399584,False,False,9/281
+3895194,87,96.9,31.4,Right Foot,Open Play,Normal,From Throw In,Saved,0.03425886,False,False,9/281
+3895194,88,95.6,49.5,Right Foot,Open Play,Normal,Regular Play,Blocked,0.030040901,False,False,9/281
+3895194,93,110.9,35.6,Left Foot,Open Play,Half Volley,From Free Kick,Goal,0.097868256,False,False,9/281
+3895182,9,102.5,47.0,Right Foot,Open Play,Normal,Regular Play,Blocked,0.06309424,False,True,9/281
+3895182,10,108.5,31.2,Right Foot,Open Play,Normal,Regular Play,Blocked,0.10643516,False,False,9/281
+3895182,13,106.9,39.0,Left Foot,Open Play,Half Volley,From Throw In,Blocked,0.05048838,False,True,9/281
+3895182,14,96.1,40.9,Left Foot,Open Play,Half Volley,From Throw In,Blocked,0.028390592,False,False,9/281
+3895182,23,111.4,33.4,Head,Open Play,Normal,From Throw In,Saved,0.045845725,False,True,9/281
+3895182,29,108.0,40.0,Left Foot,Penalty,Normal,Other,Goal,0.7835,False,False,9/281
+3895182,31,105.2,42.9,Left Foot,Open Play,Normal,Regular Play,Goal,0.30500692,True,False,9/281
+3895182,33,104.4,51.4,Right Foot,Open Play,Normal,Regular Play,Saved,0.10313727,True,False,9/281
+3895182,34,115.5,38.4,Head,Open Play,Normal,From Corner,Blocked,0.15088059,False,True,9/281
+3895182,40,105.2,39.9,Left Foot,Open Play,Normal,From Free Kick,Off T,0.13148005,False,False,9/281
+3895182,41,100.0,44.1,Right Foot,Open Play,Normal,Regular Play,Saved,0.077682205,False,False,9/281
+3895182,42,110.9,38.9,Right Foot,Open Play,Normal,Regular Play,Off T,0.4563931,True,False,9/281
+3895182,45,114.8,43.1,Head,Open Play,Normal,From Corner,Goal,0.14864361,False,True,9/281
+3895182,48,112.6,46.7,Head,Open Play,Normal,From Free Kick,Blocked,0.04213696,False,True,9/281
+3895182,59,103.8,44.1,Right Foot,Open Play,Normal,Regular Play,Blocked,0.056596298,True,True,9/281
+3895182,68,110.1,51.1,Right Foot,Open Play,Normal,From Throw In,Goal,0.34414628,False,False,9/281
+3895182,75,106.1,45.0,Right Foot,Open Play,Normal,From Throw In,Off T,0.09609863,False,False,9/281
+3895182,81,116.3,38.5,Head,Open Play,Normal,From Corner,Wayward,0.35560703,False,False,9/281
+3895182,81,109.9,37.9,Left Foot,Open Play,Normal,From Corner,Saved,0.12813282,True,False,9/281
+3895182,91,100.0,44.4,Right Foot,Open Play,Half Volley,From Throw In,Off T,0.05486425,True,False,9/281
+3895182,92,104.6,30.9,Left Foot,Open Play,Half Volley,From Goal Kick,Blocked,0.057716127,False,False,9/281
+3895182,93,104.8,47.8,Right Foot,Open Play,Lob,Regular Play,Saved,0.10220095,True,False,9/281
+3895167,2,106.9,24.1,Right Foot,Open Play,Normal,Regular Play,Saved,0.032454915,True,False,9/281
+3895167,6,89.6,30.2,Right Foot,Free Kick,Normal,From Free Kick,Saved,0.025981644,False,False,9/281
+3895167,6,116.4,34.4,Left Foot,Open Play,Volley,From Free Kick,Blocked,0.17756435,True,False,9/281
+3895167,6,110.5,41.1,Right Foot,Open Play,Normal,From Free Kick,Blocked,0.26228788,True,False,9/281
+3895167,6,113.0,43.8,Head,Open Play,Normal,From Corner,Wayward,0.07588608,False,False,9/281
+3895167,8,113.9,27.7,Left Foot,Open Play,Normal,From Throw In,Post,0.06469139,False,True,9/281
+3895167,13,109.4,47.5,Right Foot,Open Play,Volley,From Throw In,Wayward,0.048113093,True,False,9/281
+3895167,14,95.7,43.0,Right Foot,Open Play,Normal,From Counter,Blocked,0.03757173,False,False,9/281
+3895167,16,104.3,34.2,Left Foot,Open Play,Normal,From Counter,Saved,0.0976612,False,True,9/281
+3895167,18,73.7,77.9,Right Foot,Open Play,Normal,From Throw In,Saved,0.0033075176,True,False,9/281
+3895167,23,107.1,42.1,Right Foot,Open Play,Half Volley,Regular Play,Saved,0.17982207,False,True,9/281
+3895167,24,105.2,38.7,Right Foot,Open Play,Normal,From Free Kick,Saved,0.37329158,True,True,9/281
+3895167,24,116.1,30.7,Right Foot,Open Play,Normal,From Free Kick,Saved,0.09265975,False,True,9/281
+3895167,25,102.0,23.3,Right Foot,Open Play,Normal,From Counter,Blocked,0.026345698,False,False,9/281
+3895167,26,108.7,44.4,Head,Open Play,Normal,From Corner,Off T,0.033756446,False,True,9/281
+3895167,28,110.1,24.3,Left Foot,Open Play,Normal,From Throw In,Blocked,0.03831531,False,False,9/281
+3895167,29,111.3,38.8,Head,Open Play,Normal,From Corner,Off T,0.062382694,False,True,9/281
+3895167,32,104.2,24.5,Right Foot,Open Play,Normal,Regular Play,Off T,0.0374117,True,False,9/281
+3895167,34,108.2,30.5,Right Foot,Open Play,Normal,Regular Play,Blocked,0.12123736,False,False,9/281
+3895167,35,96.7,24.3,Left Foot,Open Play,Normal,Regular Play,Off T,0.023887914,False,False,9/281
+3895167,36,93.7,34.6,Right Foot,Open Play,Normal,Regular Play,Saved,0.031200977,False,False,9/281
+3895167,39,115.7,35.5,Right Foot,Open Play,Normal,Regular Play,Goal,0.7863085,True,False,9/281
+3895167,41,95.7,36.7,Right Foot,Open Play,Half Volley,From Free Kick,Blocked,0.031105785,True,True,9/281
+3895167,44,109.5,45.6,Head,Open Play,Normal,From Corner,Saved,0.0889399,False,False,9/281
+3895167,47,105.9,33.6,Right Foot,Open Play,Normal,Regular Play,Blocked,0.04863447,False,False,9/281
+3895167,48,90.6,38.2,Right Foot,Open Play,Normal,Regular Play,Off T,0.030403445,False,True,9/281
+3895167,46,112.9,44.4,Right Foot,Open Play,Half Volley,From Throw In,Goal,0.44466448,True,False,9/281
+3895167,48,93.6,39.5,Left Foot,Open Play,Normal,Regular Play,Post,0.04765752,False,False,9/281
+3895167,52,110.9,38.9,Head,Open Play,Normal,From Corner,Saved,0.093883015,False,True,9/281
+3895167,54,113.4,29.0,Left Foot,Open Play,Half Volley,From Throw In,Saved Off Target,0.07776846,True,True,9/281
+3895167,56,98.6,58.1,Right Foot,Open Play,Normal,Regular Play,Off T,0.01512756,False,False,9/281
+3895167,60,111.8,26.1,Right Foot,Open Play,Normal,From Corner,Blocked,0.051992577,False,False,9/281
+3895167,60,94.4,27.8,Left Foot,Open Play,Normal,From Corner,Blocked,0.021429176,False,False,9/281
+3895167,69,99.9,48.6,Left Foot,Open Play,Volley,From Corner,Saved Off Target,0.054769196,True,True,9/281
+3895167,72,103.7,51.3,Left Foot,Open Play,Normal,From Corner,Saved,0.044807762,True,True,9/281
+3895167,80,94.5,40.1,Left Foot,Open Play,Normal,Regular Play,Saved,0.040256012,True,False,9/281
+3895167,87,104.8,39.4,Right Foot,Open Play,Half Volley,From Corner,Off T,0.06837945,True,False,9/281
+3895167,88,111.4,47.3,Head,Open Play,Normal,Regular Play,Blocked,0.043944217,False,False,9/281
+3895167,89,113.8,31.9,Head,Open Play,Normal,From Corner,Saved,0.05857957,False,True,9/281
+3895167,92,97.8,48.8,Left Foot,Open Play,Half Volley,From Corner,Off T,0.026126096,True,False,9/281
+3895167,93,109.7,22.8,Left Foot,Open Play,Half Volley,From Goal Kick,Off T,0.015310748,True,False,9/281
+3895153,10,98.1,39.1,Left Foot,Open Play,Normal,Regular Play,Blocked,0.05523184,False,False,9/281
+3895153,16,109.5,38.7,Right Foot,Open Play,Normal,Regular Play,Blocked,0.27685362,False,False,9/281
+3895153,20,86.6,33.1,Left Foot,Open Play,Normal,From Free Kick,Off T,0.018820362,False,False,9/281
+3895153,27,110.2,39.7,Head,Open Play,Normal,From Corner,Saved,0.057764426,False,False,9/281
+3895153,30,104.2,54.9,Right Foot,Open Play,Normal,From Free Kick,Off T,0.042072985,True,False,9/281
+3895153,36,110.8,40.3,Head,Open Play,Normal,From Free Kick,Wayward,0.08324678,False,True,9/281
+3895153,42,109.1,47.5,Right Foot,Open Play,Normal,From Corner,Goal,0.15434064,True,False,9/281
+3895153,48,106.1,29.3,Left Foot,Open Play,Volley,From Throw In,Wayward,0.035866685,True,False,9/281
+3895153,55,103.3,47.2,Right Foot,Open Play,Normal,From Free Kick,Off T,0.109911814,True,False,9/281
+3895153,68,109.9,27.7,Left Foot,Open Play,Normal,Regular Play,Blocked,0.05372837,False,False,9/281
+3895153,75,113.8,28.9,Left Foot,Open Play,Normal,From Throw In,Goal,0.051634267,False,True,9/281
+3895153,81,98.1,33.6,Right Foot,Open Play,Normal,Regular Play,Blocked,0.05139328,False,False,9/281
+3895153,83,108.1,51.9,Right Foot,Open Play,Normal,Regular Play,Post,0.12818192,False,False,9/281
+3895153,86,105.5,23.8,Right Foot,Open Play,Normal,Regular Play,Saved,0.03164785,False,False,9/281
+3895153,86,105.9,52.6,Right Foot,Open Play,Normal,Regular Play,Saved,0.04950974,False,False,9/281
+3895153,91,108.3,30.8,Right Foot,Open Play,Normal,Regular Play,Blocked,0.07680104,False,False,9/281
+3895113,0,75.0,32.6,Left Foot,Open Play,Half Volley,From Kick Off,Off T,0.00993443,False,False,9/281
+3895113,8,110.1,30.8,Head,Open Play,Normal,From Corner,Saved,0.030106671,False,True,9/281
+3895113,12,118.8,44.7,Right Foot,Open Play,Volley,From Counter,Goal,0.40232337,True,False,9/281
+3895113,14,112.1,47.9,Right Foot,Open Play,Normal,Regular Play,Saved,0.19173636,True,False,9/281
+3895113,14,115.4,53.9,Right Foot,Open Play,Half Volley,From Throw In,Wayward,0.021464085,True,False,9/281
+3895113,14,103.5,18.2,Right Foot,Open Play,Normal,From Throw In,Saved,0.007823413,False,False,9/281
+3895113,16,106.6,56.2,Right Foot,Open Play,Normal,Regular Play,Off T,0.029662412,False,False,9/281
+3895113,26,102.7,27.7,Right Foot,Open Play,Normal,From Free Kick,Saved,0.04211412,False,False,9/281
+3895113,30,100.9,31.3,Right Foot,Open Play,Normal,Regular Play,Off T,0.04637706,False,False,9/281
+3895113,37,88.9,51.1,Right Foot,Open Play,Half Volley,From Free Kick,Saved,0.011923322,True,False,9/281
+3895113,37,94.9,41.4,Left Foot,Open Play,Normal,Regular Play,Blocked,0.03621631,False,False,9/281
+3895113,38,112.4,46.7,Right Foot,Open Play,Half Volley,From Counter,Blocked,0.06561052,True,False,9/281
+3895113,40,97.8,32.6,Left Foot,Open Play,Half Volley,From Corner,Wayward,0.034556426,True,False,9/281
+3895113,40,110.4,46.7,Right Foot,Open Play,Normal,From Corner,Goal,0.24649659,True,False,9/281
+3895113,43,108.0,54.2,Right Foot,Open Play,Normal,From Kick Off,Off T,0.084550664,True,True,9/281
+3895113,51,100.4,24.2,Right Foot,Open Play,Normal,From Throw In,Off T,0.028640669,True,False,9/281
+3895113,52,115.4,44.7,Left Foot,Open Play,Normal,From Goal Kick,Saved,0.19148658,True,True,9/281
+3895113,60,106.8,51.1,Left Foot,Open Play,Normal,Regular Play,Off T,0.13167426,False,False,9/281
+3895113,61,104.7,31.8,Left Foot,Open Play,Normal,Regular Play,Goal,0.12249167,True,False,9/281
+3895113,64,112.7,48.6,Head,Open Play,Normal,Regular Play,Blocked,0.04161831,False,False,9/281
+3895113,66,110.4,45.7,Right Foot,Open Play,Normal,From Free Kick,Saved,0.32977146,True,False,9/281
+3895113,67,94.6,30.8,Right Foot,Free Kick,Normal,From Free Kick,Off T,0.05850143,False,False,9/281
+3895113,69,101.2,35.8,Right Foot,Open Play,Normal,From Goal Kick,Off T,0.050510947,False,False,9/281
+3895113,72,99.1,24.8,Left Foot,Open Play,Normal,From Counter,Off T,0.028854862,False,False,9/281
+3895113,76,111.6,46.0,Right Foot,Open Play,Normal,From Corner,Saved,0.4450903,True,False,9/281
+3895113,77,98.6,45.6,Left Foot,Open Play,Half Volley,From Corner,Wayward,0.033928115,False,False,9/281
+3895113,80,104.7,49.2,Left Foot,Open Play,Normal,Regular Play,Saved,0.065609656,True,False,9/281
+3895113,82,95.3,51.5,Left Foot,Open Play,Normal,From Free Kick,Off T,0.026791453,False,False,9/281
+3895113,86,105.1,28.2,Right Foot,Open Play,Normal,Regular Play,Off T,0.0522467,False,False,9/281
+3895113,92,104.9,41.2,Left Foot,Open Play,Half Volley,From Throw In,Saved,0.09892501,False,False,9/281
+3895113,92,108.6,37.7,Right Foot,Open Play,Normal,From Throw In,Saved,0.19398408,False,False,9/281
+3895095,4,101.8,21.3,Right Foot,Free Kick,Normal,From Free Kick,Off T,0.011072776,False,False,9/281
+3895095,9,91.6,42.0,Left Foot,Free Kick,Normal,From Free Kick,Off T,0.046349965,False,False,9/281
+3895095,24,106.5,40.8,Head,Open Play,Normal,Regular Play,Saved,0.04084554,False,False,9/281
+3895095,29,97.5,54.0,Left Foot,Open Play,Normal,From Throw In,Saved,0.02572198,False,False,9/281
+3895095,30,113.6,28.7,Left Foot,Open Play,Volley,From Corner,Blocked,0.038837012,True,False,9/281
+3895095,33,101.5,30.5,Left Foot,Open Play,Volley,From Free Kick,Off T,0.054707997,True,False,9/281
+3895095,52,116.1,56.3,Right Foot,Open Play,Half Volley,From Free Kick,Blocked,0.010392251,False,True,9/281
+3895095,53,113.6,39.5,Head,Open Play,Normal,From Corner,Saved,0.112592064,False,True,9/281
+3895095,58,98.8,34.5,Left Foot,Free Kick,Normal,From Free Kick,Goal,0.08269043,False,False,9/281
+3895095,64,107.2,48.4,Right Foot,Open Play,Half Volley,Regular Play,Goal,0.12421208,True,False,9/281
+3895095,74,104.5,39.9,Right Foot,Open Play,Normal,From Counter,Saved,0.48862752,False,False,9/281
+3895095,80,95.7,40.6,Right Foot,Open Play,Normal,From Throw In,Off T,0.041664448,False,False,9/281
+3895095,81,95.7,48.1,Right Foot,Open Play,Normal,From Free Kick,Off T,0.045486383,False,False,9/281
+3895095,82,101.1,27.7,Right Foot,Open Play,Normal,From Goal Kick,Blocked,0.04024042,False,False,9/281
+3895095,82,107.0,58.0,Right Foot,Open Play,Half Volley,From Goal Kick,Off T,0.01154443,True,False,9/281
+3895095,87,101.4,43.7,Right Foot,Open Play,Normal,From Goal Kick,Blocked,0.053944573,True,False,9/281
+3895067,1,106.3,36.1,Head,Open Play,Normal,From Free Kick,Blocked,0.024206681,False,True,9/281
+3895067,8,108.0,35.3,Right Foot,Open Play,Volley,From Corner,Wayward,0.07206045,True,True,9/281
+3895067,13,95.0,32.9,Left Foot,Open Play,Normal,From Free Kick,Blocked,0.030667925,False,False,9/281
+3895067,15,105.6,37.2,Left Foot,Open Play,Normal,From Throw In,Blocked,0.17397805,False,False,9/281
+3895067,18,100.8,41.9,Left Foot,Open Play,Normal,Regular Play,Blocked,0.0518035,False,True,9/281
+3895067,18,99.3,46.4,Left Foot,Open Play,Normal,Regular Play,Saved,0.050490666,False,True,9/281
+3895067,19,102.8,43.1,Right Foot,Open Play,Normal,From Keeper,Blocked,0.07441936,False,True,9/281
+3895067,20,113.8,48.4,Right Foot,Open Play,Lob,From Counter,Goal,0.2702139,False,False,9/281
+3895067,23,117.7,42.5,Head,Open Play,Normal,From Free Kick,Goal,0.4378536,False,True,9/281
+3895067,31,103.3,43.0,Left Foot,Open Play,Normal,From Free Kick,Blocked,0.14783305,False,False,9/281
+3895067,31,97.1,34.6,Right Foot,Open Play,Normal,From Free Kick,Blocked,0.050477833,False,False,9/281
+3895067,32,110.6,52.9,Right Foot,Open Play,Normal,From Free Kick,Off T,0.11959914,True,False,9/281
+3895067,33,95.3,36.1,Right Foot,Open Play,Normal,Regular Play,Saved,0.04052658,True,False,9/281
+3895067,36,97.0,37.1,Right Foot,Open Play,Normal,Regular Play,Saved,0.043045048,False,False,9/281
+3895067,41,99.6,40.6,Left Foot,Free Kick,Normal,From Free Kick,Blocked,0.096232794,False,False,9/281
+3895067,42,103.2,26.4,Right Foot,Open Play,Normal,From Free Kick,Saved,0.03877827,False,False,9/281
+3895067,45,98.5,46.7,Right Foot,Open Play,Normal,Regular Play,Saved,0.060544346,False,False,9/281
+3895067,48,103.5,41.8,Right Foot,Open Play,Normal,From Free Kick,Goal,0.06972993,False,False,9/281
+3895067,58,113.2,53.8,Right Foot,Open Play,Normal,From Free Kick,Blocked,0.022333987,False,False,9/281
+3895067,60,112.3,32.6,Left Foot,Open Play,Normal,From Throw In,Goal,0.40243378,False,False,9/281
+3895067,63,116.4,28.7,Left Foot,Open Play,Normal,Regular Play,Off T,0.085164204,False,False,9/281
+3895067,66,99.7,49.3,Right Foot,Open Play,Normal,From Keeper,Goal,0.056515876,False,False,9/281
+3895067,71,112.4,35.1,Head,Open Play,Normal,From Throw In,Off T,0.07369121,False,True,9/281
+3895067,73,100.2,21.2,Left Foot,Open Play,Normal,Regular Play,Saved,0.009121279,False,False,9/281
+3895067,76,95.4,57.1,Left Foot,Open Play,Normal,From Keeper,Blocked,0.013927576,False,True,9/281
+3895067,81,95.8,41.0,Right Foot,Open Play,Normal,From Free Kick,Blocked,0.04667749,False,True,9/281
+3895067,82,115.7,40.2,Left Foot,Open Play,Normal,From Corner,Goal,0.58532554,True,False,9/281
+3895067,90,105.1,32.7,Right Foot,Open Play,Normal,From Throw In,Saved,0.06030186,False,False,9/281
+3895067,90,102.1,40.4,Left Foot,Open Play,Normal,Regular Play,Saved,0.26440224,True,True,9/281
+3895067,90,108.3,50.4,Right Foot,Open Play,Normal,Regular Play,Off T,0.41148746,True,False,9/281
+3895060,8,105.2,48.5,Right Foot,Open Play,Normal,From Throw In,Blocked,0.11212661,True,False,9/281
+3895060,17,113.2,35.7,Head,Open Play,Normal,Regular Play,Goal,0.21289383,False,False,9/281
+3895060,24,112.7,34.7,Left Foot,Open Play,Normal,From Throw In,Blocked,0.08163955,True,False,9/281
+3895060,27,113.0,52.6,Right Foot,Open Play,Half Volley,Regular Play,Off T,0.065554254,False,True,9/281
+3895060,28,93.5,54.9,Right Foot,Open Play,Normal,From Corner,Off T,0.01716496,False,False,9/281
+3895060,29,101.2,45.3,Left Foot,Open Play,Normal,Regular Play,Off T,0.10086409,True,False,9/281
+3895060,30,108.3,53.4,Right Foot,Open Play,Normal,Regular Play,Saved,0.03741663,False,False,9/281
+3895060,32,103.9,25.2,Right Foot,Open Play,Normal,From Corner,Saved,0.03490053,False,False,9/281
+3895060,34,102.7,35.3,Right Foot,Open Play,Normal,Regular Play,Blocked,0.065433435,False,True,9/281
+3895060,35,95.4,37.2,Right Foot,Open Play,Normal,Regular Play,Blocked,0.03576193,False,True,9/281
+3895060,38,103.2,39.9,Left Foot,Open Play,Normal,From Keeper,Off T,0.052070636,False,False,9/281
+3895060,40,101.1,49.8,Left Foot,Open Play,Normal,Regular Play,Blocked,0.044252444,True,False,9/281
+3895060,40,106.8,34.5,Left Foot,Open Play,Normal,Regular Play,Wayward,0.26135707,True,False,9/281
+3895060,42,109.4,43.0,Left Foot,Open Play,Normal,From Counter,Wayward,0.20104417,True,False,9/281
+3895060,45,103.8,36.1,Left Foot,Open Play,Normal,Regular Play,Off T,0.0903727,False,False,9/281
+3895060,46,109.2,29.0,Left Foot,Open Play,Normal,From Free Kick,Saved,0.12446163,True,False,9/281
+3895060,46,115.6,38.7,Left Foot,Open Play,Normal,From Free Kick,Saved,0.30162236,True,True,9/281
+3895060,50,110.9,43.9,Left Foot,Open Play,Volley,From Free Kick,Goal,0.16639715,True,False,9/281
+3895060,49,104.6,58.9,Right Foot,Open Play,Normal,Regular Play,Off T,0.008870227,False,False,9/281
+3895060,50,97.4,46.4,Left Foot,Open Play,Normal,Regular Play,Off T,0.04831321,False,True,9/281
+3895060,51,110.3,49.0,Left Foot,Open Play,Normal,From Goal Kick,Blocked,0.21587738,True,False,9/281
+3895060,52,107.4,44.9,Right Foot,Open Play,Normal,From Counter,Goal,0.23531614,True,True,9/281
+3895060,55,102.7,43.1,Right Foot,Open Play,Normal,From Goal Kick,Off T,0.067177616,True,False,9/281
+3895060,55,100.9,50.5,Right Foot,Open Play,Normal,Regular Play,Saved,0.056350455,False,False,9/281
+3895060,56,89.2,33.2,Right Foot,Open Play,Normal,From Corner,Blocked,0.018898277,False,False,9/281
+3895060,57,102.0,44.9,Right Foot,Open Play,Normal,From Goal Kick,Blocked,0.06228212,True,False,9/281
+3895060,60,89.8,30.3,Right Foot,Open Play,Normal,Regular Play,Off T,0.023374189,False,False,9/281
+3895060,63,109.0,46.7,Head,Open Play,Normal,From Throw In,Off T,0.061928656,False,True,9/281
+3895060,67,110.6,38.8,Head,Open Play,Normal,From Corner,Saved,0.092985675,False,False,9/281
+3895060,69,102.9,47.0,Left Foot,Open Play,Volley,From Throw In,Off T,0.06676363,False,False,9/281
+3895060,73,107.7,47.6,Right Foot,Open Play,Normal,Regular Play,Saved,0.101688564,False,True,9/281
+3895060,75,101.5,49.6,Right Foot,Open Play,Normal,Regular Play,Saved,0.070884824,True,False,9/281
+3895060,83,108.2,36.2,Right Foot,Open Play,Half Volley,Regular Play,Saved,0.31652135,True,True,9/281
+3895060,85,88.7,23.6,Right Foot,Open Play,Normal,Regular Play,Off T,0.0070148637,False,False,9/281
+3895060,86,117.0,28.7,Right Foot,Open Play,Normal,From Goal Kick,Saved,0.029618237,False,False,9/281
+3895060,91,96.4,48.9,Left Foot,Open Play,Normal,Regular Play,Blocked,0.029935844,False,False,9/281
+3895052,1,92.2,27.1,Left Foot,Open Play,Normal,Regular Play,Saved,0.020733545,False,False,9/281
+3895052,7,107.0,23.2,Left Foot,Open Play,Normal,Regular Play,Off T,0.042124372,False,True,9/281
+3895052,7,96.2,44.8,Left Foot,Open Play,Normal,From Goal Kick,Off T,0.03869969,True,False,9/281
+3895052,8,101.0,28.8,Right Foot,Open Play,Half Volley,From Goal Kick,Blocked,0.021303006,False,True,9/281
+3895052,9,98.1,29.8,Right Foot,Open Play,Normal,From Corner,Saved,0.04089652,False,False,9/281
+3895052,20,113.0,40.5,Head,Open Play,Normal,From Corner,Wayward,0.09094513,False,False,9/281
+3895052,21,93.3,52.7,Right Foot,Open Play,Half Volley,From Corner,Saved,0.015781673,True,False,9/281
+3895052,23,113.6,43.8,Right Foot,Open Play,Normal,Regular Play,Goal,0.49154305,True,False,9/281
+3895052,33,102.4,33.6,Right Foot,Open Play,Normal,From Throw In,Blocked,0.12706259,True,True,9/281
+3895052,34,112.9,40.4,Head,Open Play,Normal,From Corner,Goal,0.15772732,False,False,9/281
+3895052,36,111.6,37.4,Head,Open Play,Normal,Regular Play,Saved,0.13226183,False,True,9/281
+3895052,38,115.4,48.8,Head,Open Play,Normal,From Corner,Goal,0.092468806,False,False,9/281
+3895052,47,110.6,35.0,Left Foot,Open Play,Normal,Regular Play,Saved,0.30528295,True,False,9/281
+3895052,49,106.3,52.7,Right Foot,Open Play,Normal,From Throw In,Blocked,0.04921368,False,False,9/281
+3895052,56,93.9,43.9,Right Foot,Open Play,Normal,From Counter,Off T,0.042780038,False,False,9/281
+3895052,63,104.8,45.4,Right Foot,Open Play,Normal,From Throw In,Goal,0.14435048,True,False,9/281
+3895052,70,115.3,38.9,Head,Open Play,Normal,From Free Kick,Goal,0.46441185,False,False,9/281
+3895052,73,115.3,45.7,Right Foot,Open Play,Normal,Regular Play,Post,0.5078586,True,False,9/281
+3895052,73,91.1,47.6,Left Foot,Open Play,Normal,Regular Play,Blocked,0.021753032,False,False,9/281
+3895052,77,110.0,42.0,Head,Open Play,Normal,Regular Play,Saved,0.068488866,False,False,9/281
+3895052,85,114.6,35.6,Head,Open Play,Normal,Regular Play,Saved,0.24559478,False,False,9/281
+3895052,85,111.7,30.5,Head,Open Play,Normal,Regular Play,Wayward,0.050967824,False,True,9/281
+3895052,86,98.6,31.6,Right Foot,Open Play,Normal,Regular Play,Off T,0.038662,False,True,9/281
+3895052,90,99.0,59.6,Right Foot,Open Play,Normal,From Free Kick,Blocked,0.010301929,False,False,9/281
+3895052,95,94.6,54.9,Right Foot,Open Play,Normal,Regular Play,Saved,0.024260674,False,False,9/281
+3890563,7,98.0,58.6,Right Foot,Open Play,Half Volley,From Free Kick,Off T,0.008072011,True,False,9/27
+3890563,8,100.1,42.3,Right Foot,Open Play,Normal,From Counter,Blocked,0.04667507,False,False,9/27
+3890563,11,112.2,32.7,Head,Open Play,Normal,Regular Play,Off T,0.09706584,False,False,9/27
+3890563,15,114.2,34.2,Left Foot,Open Play,Normal,Regular Play,Goal,0.9772423,True,False,9/27
+3890563,22,113.4,36.2,Right Foot,Open Play,Volley,From Free Kick,Off T,0.26761976,True,False,9/27
+3890563,24,106.8,39.8,Head,Open Play,Normal,From Free Kick,Off T,0.029614346,False,False,9/27
+3890563,24,95.5,56.5,Right Foot,Open Play,Half Volley,Regular Play,Wayward,0.018916301,False,False,9/27
+3890563,30,110.9,32.3,Right Foot,Open Play,Normal,From Throw In,Goal,0.36501995,False,True,9/27
+3890563,36,106.7,48.3,Right Foot,Open Play,Normal,From Free Kick,Goal,0.43984666,False,False,9/27
+3890563,40,109.6,61.4,Right Foot,Open Play,Half Volley,From Free Kick,Saved,0.006356935,True,True,9/27
+3890563,44,98.3,20.2,Left Foot,Open Play,Volley,From Free Kick,Off T,0.0112751005,True,False,9/27
+3890563,45,109.5,49.6,Right Foot,Open Play,Normal,From Counter,Wayward,0.7756208,True,False,9/27
+3890563,52,109.4,37.8,Right Foot,Open Play,Half Volley,From Free Kick,Blocked,0.123468906,True,False,9/27
+3890563,60,112.6,42.4,Left Foot,Open Play,Normal,Regular Play,Goal,0.93672997,True,False,9/27
+3890563,68,108.0,40.0,Right Foot,Penalty,Normal,Other,Goal,0.7835,False,False,9/27
+3890563,69,93.6,33.8,Right Foot,Open Play,Half Volley,Regular Play,Post,0.025635876,True,False,9/27
+3890563,70,113.3,52.3,Right Foot,Open Play,Half Volley,From Throw In,Saved,0.093112126,True,False,9/27
+3890563,70,112.2,36.0,Right Foot,Open Play,Normal,From Throw In,Off T,0.3559521,True,False,9/27
+3890563,72,105.3,42.3,Head,Open Play,Normal,From Free Kick,Wayward,0.025735471,False,True,9/27
+3890563,72,110.1,36.9,Right Foot,Open Play,Half Volley,From Free Kick,Blocked,0.11904603,False,False,9/27
+3890563,73,95.8,42.6,Right Foot,Open Play,Normal,Regular Play,Off T,0.0463752,True,False,9/27
+3890563,78,114.6,32.6,Left Foot,Open Play,Normal,From Goal Kick,Blocked,0.6025046,False,False,9/27
+3890563,78,117.1,31.2,Right Foot,Open Play,Normal,From Goal Kick,Blocked,0.046221104,True,True,9/27
+3890563,80,91.2,17.6,Right Foot,Free Kick,Normal,From Free Kick,Off T,0.0066802558,False,False,9/27
+3890563,81,112.1,49.4,Right Foot,Open Play,Half Volley,Regular Play,Saved,0.1275387,True,False,9/27
+3890563,82,109.3,44.2,Head,Open Play,Normal,From Corner,Wayward,0.070582055,False,False,9/27
+3890563,82,113.4,32.7,Head,Open Play,Normal,From Corner,Saved,0.12583247,False,False,9/27
+3890563,83,94.0,32.5,Left Foot,Open Play,Volley,From Corner,Off T,0.01599013,True,False,9/27
+3890563,85,110.2,51.5,Right Foot,Open Play,Volley,From Free Kick,Off T,0.08864303,True,False,9/27
+3890563,90,97.8,41.2,Right Foot,Open Play,Volley,From Throw In,Wayward,0.04093406,True,False,9/27
+3890563,91,92.8,43.2,Left Foot,Free Kick,Normal,From Free Kick,Off T,0.060580388,False,False,9/27
+3890550,0,108.5,29.3,Right Foot,Open Play,Normal,From Throw In,Post,0.08317012,False,False,9/27
+3890550,1,113.5,31.2,Head,Open Play,Normal,From Corner,Wayward,0.04528919,False,True,9/27
+3890550,9,105.7,51.0,Left Foot,Open Play,Normal,Regular Play,Off T,0.14967002,False,False,9/27
+3890550,10,111.6,52.1,Right Foot,Open Play,Normal,From Goal Kick,Saved to Post,0.12796181,False,True,9/27
+3890550,10,111.7,37.6,Left Foot,Open Play,Normal,From Goal Kick,Saved,0.59139746,True,False,9/27
+3890550,12,92.1,19.8,Right Foot,Open Play,Normal,Regular Play,Off T,0.0067346855,False,False,9/27
+3890550,19,113.6,34.5,Right Foot,Open Play,Normal,Regular Play,Goal,0.46950373,False,False,9/27
+3890550,31,102.6,28.1,Left Foot,Open Play,Normal,Regular Play,Blocked,0.027489569,False,False,9/27
+3890550,39,98.8,60.2,Left Foot,Open Play,Normal,Regular Play,Saved,0.010253038,False,False,9/27
+3890550,42,106.6,55.5,Left Foot,Open Play,Normal,From Free Kick,Saved,0.041339334,False,False,9/27
+3890550,42,109.2,44.1,Right Foot,Open Play,Half Volley,From Free Kick,Goal,0.115912355,True,False,9/27
+3890550,44,103.0,52.7,Right Foot,Open Play,Normal,From Counter,Off T,0.088640854,False,True,9/27
+3890550,47,95.0,41.0,Right Foot,Open Play,Half Volley,From Free Kick,Blocked,0.024479222,False,False,9/27
+3890550,53,102.0,47.8,Left Foot,Open Play,Normal,From Throw In,Saved,0.058911953,False,False,9/27
+3890550,54,98.6,52.8,Right Foot,Open Play,Normal,From Corner,Saved,0.032227285,False,False,9/27
+3890550,55,98.1,27.2,Right Foot,Open Play,Normal,Regular Play,Saved,0.038042907,False,True,9/27
+3890550,57,87.8,45.6,Right Foot,Open Play,Normal,From Free Kick,Off T,0.021670703,False,False,9/27
+3890550,58,107.2,34.7,Right Foot,Open Play,Volley,Regular Play,Blocked,0.07741595,True,False,9/27
+3890550,58,108.4,34.1,Right Foot,Open Play,Normal,Regular Play,Saved,0.30477938,False,False,9/27
+3890550,60,108.2,38.9,Head,Open Play,Normal,From Throw In,Saved,0.061911967,False,True,9/27
+3890550,61,99.4,30.8,Right Foot,Open Play,Normal,From Keeper,Off T,0.04029255,False,False,9/27
+3890550,62,102.6,38.9,Left Foot,Open Play,Normal,From Goal Kick,Wayward,0.12278761,True,False,9/27
+3890550,67,109.8,59.3,Right Foot,Open Play,Normal,Regular Play,Blocked,0.007884759,False,False,9/27
+3890550,69,90.0,44.0,Right Foot,Open Play,Normal,From Throw In,Blocked,0.022272138,False,False,9/27
+3890550,71,106.1,3.4,Right Foot,Free Kick,Normal,From Free Kick,Saved,0.0063515822,False,False,9/27
+3890550,71,95.7,35.1,Left Foot,Open Play,Volley,From Free Kick,Blocked,0.027835492,False,True,9/27
+3890550,75,111.3,37.6,Head,Open Play,Normal,From Free Kick,Off T,0.07890414,False,True,9/27
+3890550,78,107.3,37.7,Left Foot,Open Play,Normal,Regular Play,Blocked,0.07948895,True,False,9/27
+3890550,78,106.7,51.2,Right Foot,Open Play,Normal,Regular Play,Goal,0.093350954,True,False,9/27
+3890550,83,98.1,26.4,Right Foot,Open Play,Normal,From Throw In,Saved,0.028051943,False,False,9/27
+3890540,1,107.8,34.2,Left Foot,Open Play,Half Volley,From Throw In,Goal,0.119708106,True,False,9/27
+3890540,15,116.3,41.1,Right Foot,Open Play,Half Volley,From Free Kick,Goal,0.3568211,True,False,9/27
+3890540,19,113.6,48.9,Head,Open Play,Normal,From Corner,Wayward,0.059954572,False,True,9/27
+3890540,20,111.1,40.1,Head,Open Play,Normal,Regular Play,Goal,0.09865049,False,True,9/27
+3890540,29,91.3,35.2,Right Foot,Open Play,Normal,From Free Kick,Saved,0.024921529,True,False,9/27
+3890540,36,77.2,59.9,Right Foot,Open Play,Volley,From Throw In,Wayward,0.006311526,True,False,9/27
+3890540,38,93.3,24.4,Right Foot,Free Kick,Normal,From Free Kick,Saved,0.022650449,False,False,9/27
+3890540,41,107.2,34.5,Head,Open Play,Normal,From Corner,Blocked,0.023435622,False,False,9/27
+3890540,41,111.8,47.6,Head,Open Play,Normal,From Corner,Blocked,0.038243253,False,True,9/27
+3890540,41,108.4,48.7,Right Foot,Open Play,Half Volley,From Corner,Wayward,0.0575242,True,False,9/27
+3890540,41,85.4,33.5,Right Foot,Open Play,Normal,From Corner,Wayward,0.013255426,True,False,9/27
+3890540,46,89.9,37.9,Right Foot,Free Kick,Normal,From Free Kick,Saved,0.03883299,False,False,9/27
+3890540,51,114.5,52.5,Right Foot,Open Play,Normal,From Counter,Saved to Post,0.07796062,False,False,9/27
+3890540,54,105.6,43.8,Right Foot,Open Play,Half Volley,From Corner,Off T,0.10852914,True,True,9/27
+3890540,57,102.8,33.7,Left Foot,Open Play,Half Volley,From Throw In,Off T,0.11882395,True,True,9/27
+3890540,60,101.1,36.7,Right Foot,Open Play,Volley,From Free Kick,Off T,0.09193049,True,False,9/27
+3890540,61,96.2,22.9,Right Foot,Open Play,Normal,Regular Play,Saved,0.017408554,False,False,9/27
+3890540,62,94.6,37.1,Right Foot,Open Play,Half Volley,Regular Play,Saved,0.04474245,False,False,9/27
+3890540,65,105.5,47.2,Head,Open Play,Normal,Regular Play,Saved,0.08161283,False,False,9/27
+3890540,67,95.6,31.1,Right Foot,Open Play,Volley,From Corner,Off T,0.021188585,True,False,9/27
+3890540,68,102.2,31.3,Left Foot,Open Play,Normal,Regular Play,Off T,0.11595944,True,False,9/27
+3890540,75,92.9,47.7,Right Foot,Open Play,Half Volley,Regular Play,Off T,0.022879258,False,False,9/27
+3890540,79,106.9,44.2,Right Foot,Open Play,Normal,From Counter,Saved,0.4343309,False,True,9/27
+3890540,80,110.8,41.5,Head,Open Play,Normal,From Corner,Blocked,0.055822704,False,True,9/27
+3890540,84,90.7,51.8,Right Foot,Open Play,Half Volley,From Free Kick,Blocked,0.012251848,True,False,9/27
+3890540,86,99.4,28.9,Right Foot,Open Play,Normal,From Free Kick,Off T,0.03757947,False,False,9/27
+3890540,88,109.6,41.8,Head,Open Play,Normal,From Free Kick,Off T,0.10719758,False,False,9/27
+3890534,3,98.0,40.1,Right Foot,Open Play,Normal,From Free Kick,Off T,0.04630008,False,True,9/27
+3890534,4,108.1,40.1,Right Foot,Penalty,Normal,Other,Saved,0.7835,False,False,9/27
+3890534,8,94.1,43.1,Left Foot,Open Play,Normal,From Free Kick,Saved,0.034235008,False,False,9/27
+3890534,9,96.9,51.8,Right Foot,Open Play,Lob,From Counter,Off T,0.11432198,True,False,9/27
+3890534,10,103.6,46.6,Left Foot,Open Play,Half Volley,Regular Play,Off T,0.13133173,True,False,9/27
+3890534,11,112.8,30.6,Right Foot,Open Play,Normal,From Free Kick,Saved,0.09137828,False,False,9/27
+3890534,13,100.2,51.3,Right Foot,Open Play,Normal,From Counter,Goal,0.059349496,False,False,9/27
+3890534,14,103.8,24.3,Left Foot,Open Play,Normal,From Kick Off,Blocked,0.03053983,False,False,9/27
+3890534,17,107.7,42.0,Right Foot,Open Play,Normal,From Counter,Blocked,0.115452945,True,True,9/27
+3890534,25,110.7,27.7,Right Foot,Open Play,Normal,Regular Play,Blocked,0.11007081,False,False,9/27
+3890534,28,104.2,43.5,Left Foot,Open Play,Normal,From Free Kick,Goal,0.44719824,False,False,9/27
+3890534,38,95.7,24.8,Right Foot,Free Kick,Normal,From Free Kick,Blocked,0.04248924,False,False,9/27
+3890534,39,96.1,29.6,Left Foot,Open Play,Volley,From Corner,Wayward,0.02401088,True,False,9/27
+3890534,42,112.5,32.8,Head,Open Play,Normal,From Throw In,Saved,0.044115417,False,True,9/27
+3890534,50,101.3,24.6,Right Foot,Open Play,Normal,From Counter,Saved to Post,0.023513049,False,False,9/27
+3890534,53,109.7,25.3,Right Foot,Open Play,Normal,From Counter,Goal,0.10671029,True,False,9/27
+3890534,54,114.2,32.6,Right Foot,Open Play,Lob,Regular Play,Post,0.289687,True,False,9/27
+3890534,55,113.7,21.7,Right Foot,Open Play,Volley,From Throw In,Goal,0.016041374,True,False,9/27
+3890534,59,113.0,52.0,Right Foot,Open Play,Normal,From Counter,Goal,0.16481107,False,False,9/27
+3890534,63,101.2,55.3,Left Foot,Open Play,Normal,From Free Kick,Blocked,0.022359757,False,False,9/27
+3890534,65,102.4,13.2,Right Foot,Free Kick,Normal,From Free Kick,Post,0.008009963,False,False,9/27
+3890534,66,100.9,48.3,Left Foot,Open Play,Normal,From Free Kick,Off T,0.058772437,False,False,9/27
+3890534,67,104.4,39.6,Left Foot,Open Play,Normal,From Goal Kick,Saved,0.2499456,False,True,9/27
+3890534,69,108.0,72.8,Right Foot,Free Kick,Normal,From Free Kick,Wayward,0.006589216,False,False,9/27
+3890534,70,104.0,40.1,Head,Open Play,Normal,From Throw In,Off T,0.03220223,False,True,9/27
+3890534,73,102.4,25.2,Right Foot,Open Play,Normal,From Counter,Saved,0.040501945,False,True,9/27
+3890534,73,112.4,26.6,Right Foot,Open Play,Normal,Regular Play,Saved,0.09692322,False,False,9/27
+3890534,75,103.4,42.7,Right Foot,Open Play,Half Volley,Regular Play,Saved,0.078929946,True,False,9/27
+3890534,76,111.5,38.2,Head,Open Play,Normal,From Corner,Wayward,0.06495442,False,True,9/27
+3890534,76,107.7,49.7,Right Foot,Open Play,Normal,Regular Play,Blocked,0.12305205,False,True,9/27
+3890534,76,111.6,43.3,Left Foot,Open Play,Volley,Regular Play,Wayward,0.37039182,True,False,9/27
+3890534,80,110.5,55.2,Right Foot,Open Play,Normal,From Throw In,Blocked,0.029499762,False,False,9/27
+3890534,80,106.7,51.0,Right Foot,Open Play,Normal,From Throw In,Off T,0.09163687,False,False,9/27
+3890534,84,100.2,43.2,Right Foot,Open Play,Normal,Regular Play,Off T,0.102063596,False,True,9/27
+3890534,85,111.4,44.7,Head,Open Play,Normal,From Free Kick,Wayward,0.124507524,False,False,9/27
+3890534,87,101.2,37.2,Right Foot,Open Play,Half Volley,Regular Play,Off T,0.052380383,False,False,9/27
+3890534,93,104.7,26.7,Right Foot,Open Play,Half Volley,From Goal Kick,Blocked,0.03829814,True,False,9/27
+3890521,4,94.1,49.0,Left Foot,Open Play,Normal,From Corner,Saved,0.023304516,False,True,9/27
+3890521,9,102.0,33.5,Head,Open Play,Normal,Regular Play,Saved,0.03305453,False,True,9/27
+3890521,11,86.9,42.7,Left Foot,Open Play,Half Volley,From Throw In,Blocked,0.013468776,False,True,9/27
+3890521,28,86.4,40.0,Right Foot,Open Play,Normal,From Corner,Saved,0.01676987,False,True,9/27
+3890521,37,86.5,41.1,Right Foot,Open Play,Half Volley,Regular Play,Off T,0.01708101,False,False,9/27
+3890521,39,105.6,31.1,Head,Open Play,Normal,From Free Kick,Saved,0.04061961,False,False,9/27
+3890521,40,93.8,32.3,Right Foot,Open Play,Normal,From Throw In,Saved,0.047743145,False,False,9/27
+3890521,42,111.0,31.9,Head,Open Play,Normal,From Free Kick,Off T,0.064249754,False,True,9/27
+3890521,47,92.3,35.0,Left Foot,Free Kick,Normal,From Free Kick,Blocked,0.055833194,False,False,9/27
+3890521,55,107.7,30.0,Head,Open Play,Normal,From Throw In,Wayward,0.05102482,False,False,9/27
+3890521,55,107.5,43.9,Right Foot,Open Play,Half Volley,From Throw In,Off T,0.25101134,True,False,9/27
+3890521,56,109.2,37.4,Head,Open Play,Normal,From Corner,Blocked,0.08198217,False,False,9/27
+3890521,59,111.2,30.1,Left Foot,Open Play,Normal,From Throw In,Saved,0.34499714,False,False,9/27
+3890521,66,93.7,29.7,Right Foot,Open Play,Normal,Regular Play,Off T,0.021787984,False,False,9/27
+3890521,69,98.3,34.7,Right Foot,Open Play,Volley,From Free Kick,Goal,0.03039027,True,False,9/27
+3890521,70,108.0,36.2,Head,Open Play,Normal,From Kick Off,Saved,0.0798341,False,False,9/27
+3890521,71,103.7,35.6,Right Foot,Open Play,Normal,Regular Play,Blocked,0.15730713,True,True,9/27
+3890521,73,114.9,51.9,Left Foot,Open Play,Normal,From Throw In,Saved,0.12829727,True,False,9/27
+3890521,74,104.4,40.1,Head,Open Play,Normal,From Free Kick,Saved,0.038707618,False,True,9/27
+3890521,75,110.7,39.1,Right Foot,Open Play,Normal,Regular Play,Goal,0.55521077,True,False,9/27
+3890521,89,100.7,32.7,Right Foot,Open Play,Normal,Regular Play,Goal,0.050296627,False,True,9/27
+3890521,92,102.6,26.4,Right Foot,Open Play,Normal,From Counter,Blocked,0.022749677,False,False,9/27
+3890519,2,90.0,59.6,Right Foot,Open Play,Normal,From Goal Kick,Saved,0.0064292937,False,False,9/27
+3890519,7,102.9,60.1,Right Foot,Open Play,Normal,Regular Play,Wayward,0.013161938,False,False,9/27
+3890519,13,107.3,15.0,Right Foot,Free Kick,Normal,From Free Kick,Saved,0.0073518753,False,False,9/27
+3890519,16,107.7,37.0,Head,Open Play,Normal,From Corner,Saved,0.038362026,False,False,9/27
+3890519,18,113.6,47.5,Head,Open Play,Normal,From Free Kick,Off T,0.06750796,False,False,9/27
+3890519,20,112.3,33.5,Head,Open Play,Normal,From Free Kick,Off T,0.05252802,False,False,9/27
+3890519,23,102.7,60.4,Right Foot,Open Play,Normal,Regular Play,Blocked,0.009473271,False,False,9/27
+3890519,33,95.1,27.6,Right Foot,Open Play,Normal,Regular Play,Saved,0.026783554,False,False,9/27
+3890519,38,109.3,45.3,Right Foot,Open Play,Volley,From Free Kick,Goal,0.23112574,True,False,9/27
+3890519,43,114.9,31.4,Right Foot,Open Play,Normal,Regular Play,Goal,0.28569803,False,False,9/27
+3890519,46,109.2,34.1,Right Foot,Open Play,Half Volley,From Corner,Saved,0.060620565,True,False,9/27
+3890519,46,114.9,31.0,Head,Open Play,Normal,From Corner,Wayward,0.047954794,False,True,9/27
+3890519,46,106.2,35.1,Right Foot,Open Play,Half Volley,From Corner,Blocked,0.04342419,False,False,9/27
+3890519,50,90.6,47.6,Right Foot,Open Play,Half Volley,From Free Kick,Off T,0.02586698,False,False,9/27
+3890519,52,111.9,47.9,Head,Open Play,Normal,From Corner,Off T,0.037912782,False,True,9/27
+3890519,54,106.2,55.5,Right Foot,Open Play,Normal,Regular Play,Saved,0.034049544,False,False,9/27
+3890519,58,112.5,30.4,Head,Open Play,Normal,From Throw In,Saved to Post,0.073788166,False,False,9/27
+3890519,58,117.5,32.2,Left Foot,Open Play,Half Volley,From Throw In,Saved,0.09228134,True,True,9/27
+3890519,67,111.1,29.2,Left Foot,Open Play,Normal,From Throw In,Saved,0.07911465,False,True,9/27
+3890519,68,106.7,45.9,Right Foot,Open Play,Volley,From Throw In,Off T,0.08164376,True,False,9/27
+3890519,69,107.5,42.7,Head,Open Play,Normal,From Free Kick,Blocked,0.03329158,False,True,9/27
+3890519,80,111.3,50.3,Right Foot,Open Play,Normal,Regular Play,Saved,0.21342061,True,True,9/27
+3890519,81,96.4,21.4,Right Foot,Open Play,Normal,From Corner,Blocked,0.007743946,False,True,9/27
+3890519,82,94.5,33.3,Right Foot,Open Play,Half Volley,From Corner,Off T,0.026051005,True,False,9/27
+3890519,85,106.2,24.2,Right Foot,Open Play,Half Volley,Regular Play,Saved,0.03774565,True,False,9/27
+3890519,86,101.9,27.8,Right Foot,Open Play,Normal,From Corner,Saved,0.05362877,False,False,9/27
+3890519,89,94.8,50.3,Left Foot,Open Play,Normal,From Corner,Off T,0.015390223,False,True,9/27
+3890519,93,92.8,37.5,Right Foot,Free Kick,Normal,From Free Kick,Post,0.05459086,False,False,9/27
+3890519,97,95.6,22.4,Right Foot,Free Kick,Normal,From Free Kick,Off T,0.010588342,False,False,9/27
+3890502,2,105.8,56.5,Right Foot,Open Play,Normal,Regular Play,Wayward,0.04006506,False,True,9/27
+3890502,5,82.2,45.1,Right Foot,Open Play,Normal,From Throw In,Off T,0.006230113,False,True,9/27
+3890502,6,104.3,24.7,Left Foot,Open Play,Normal,From Throw In,Blocked,0.03595853,True,False,9/27
+3890502,9,107.3,56.5,Right Foot,Open Play,Normal,Regular Play,Blocked,0.02940964,False,False,9/27
+3890502,21,103.1,45.2,Left Foot,Open Play,Normal,Regular Play,Blocked,0.086467795,True,False,9/27
+3890502,25,111.2,27.6,Left Foot,Open Play,Normal,Regular Play,Saved,0.0372326,True,False,9/27
+3890502,26,106.1,41.5,Right Foot,Open Play,Normal,From Keeper,Goal,0.28015772,True,True,9/27
+3890502,30,111.2,26.6,Left Foot,Open Play,Normal,Regular Play,Off T,0.08506384,False,False,9/27
+3890502,36,102.3,21.5,Right Foot,Open Play,Normal,From Throw In,Saved,0.013115505,False,True,9/27
+3890502,42,103.0,25.5,Right Foot,Open Play,Normal,Regular Play,Blocked,0.031450793,False,True,9/27
+3890502,48,98.4,32.3,Right Foot,Open Play,Normal,From Throw In,Off T,0.05113512,False,True,9/27
+3890502,52,79.0,41.9,Right Foot,Open Play,Normal,Regular Play,Saved,0.007168148,True,True,9/27
+3890502,54,111.3,40.3,Head,Open Play,Normal,Regular Play,Saved,0.12483862,False,True,9/27
+3890502,56,108.4,36.9,Head,Open Play,Normal,From Corner,Off T,0.03680891,False,True,9/27
+3890502,65,112.9,28.2,Left Foot,Open Play,Normal,From Corner,Saved,0.11969144,False,False,9/27
+3890502,69,104.2,29.3,Left Foot,Open Play,Normal,Regular Play,Saved,0.10068429,False,True,9/27
+3890502,71,108.4,27.0,Left Foot,Open Play,Half Volley,Regular Play,Wayward,0.0646687,True,False,9/27
+3890502,72,100.7,20.7,Right Foot,Open Play,Normal,Regular Play,Goal,0.010899114,False,False,9/27
+3890502,75,97.5,49.2,Right Foot,Open Play,Normal,Regular Play,Blocked,0.043077912,False,False,9/27
+3890502,86,98.2,42.8,Right Foot,Open Play,Normal,From Free Kick,Goal,0.065737024,True,True,9/27
+3890502,88,110.9,44.2,Right Foot,Open Play,Volley,From Kick Off,Off T,0.12349863,True,True,9/27
+3890502,91,113.7,49.9,Right Foot,Open Play,Normal,From Free Kick,Saved,0.24565226,True,True,9/27
+3890500,3,97.3,52.0,Right Foot,Open Play,Normal,Regular Play,Off T,0.031149881,True,False,9/27
+3890500,8,112.2,41.8,Head,Open Play,Normal,From Free Kick,Off T,0.1785038,False,False,9/27
+3890500,8,99.7,57.4,Right Foot,Open Play,Normal,From Counter,Saved,0.029385021,False,False,9/27
+3890500,10,105.3,34.9,Right Foot,Open Play,Normal,Regular Play,Goal,0.10795968,False,True,9/27
+3890500,21,105.9,38.9,Head,Open Play,Normal,From Free Kick,Saved,0.034621723,False,True,9/27
+3890500,28,103.0,25.6,Left Foot,Open Play,Normal,From Free Kick,Saved,0.035256423,False,False,9/27
+3890500,29,116.6,38.8,Head,Open Play,Normal,From Corner,Saved,0.48306286,False,False,9/27
+3890500,29,115.7,34.6,Head,Open Play,Normal,From Corner,Saved,0.09947743,False,True,9/27
+3890500,39,105.1,45.4,Left Foot,Open Play,Normal,From Throw In,Saved,0.083250135,False,False,9/27
+3890500,40,114.5,49.2,Head,Open Play,Normal,From Corner,Off T,0.07389028,False,False,9/27
+3890500,45,107.9,34.4,Head,Open Play,Normal,From Throw In,Off T,0.060648307,False,False,9/27
+3890500,48,107.4,53.2,Right Foot,Open Play,Normal,From Counter,Goal,0.12807426,False,False,9/27
+3890500,52,110.7,39.6,Head,Open Play,Normal,From Corner,Off T,0.068307064,False,True,9/27
+3890500,56,104.3,44.1,Right Foot,Open Play,Normal,From Throw In,Saved to Post,0.4955338,False,False,9/27
+3890500,61,106.9,23.2,Left Foot,Open Play,Normal,Regular Play,Off T,0.033529006,False,False,9/27
+3890500,64,109.3,53.0,Right Foot,Open Play,Normal,Regular Play,Blocked,0.035570506,False,False,9/27
+3890500,64,105.9,35.9,Right Foot,Open Play,Half Volley,Regular Play,Post,0.10015636,True,False,9/27
+3890500,64,102.3,26.9,Right Foot,Open Play,Normal,Regular Play,Saved,0.06371949,True,False,9/27
+3890500,65,94.9,45.2,Right Foot,Open Play,Half Volley,From Corner,Off T,0.037309073,True,False,9/27
+3890500,68,93.9,48.0,Right Foot,Open Play,Half Volley,From Throw In,Saved,0.023511965,False,True,9/27
+3890500,68,112.4,31.1,Left Foot,Open Play,Volley,From Throw In,Off T,0.25160068,True,False,9/27
+3890500,70,97.9,36.8,Right Foot,Open Play,Normal,Regular Play,Saved,0.05844096,False,False,9/27
+3890500,71,108.9,51.3,Right Foot,Open Play,Volley,Regular Play,Wayward,0.0659974,True,False,9/27
+3890500,71,107.3,44.6,Right Foot,Open Play,Half Volley,Regular Play,Saved,0.07099831,True,True,9/27
+3890500,72,95.1,40.0,Right Foot,Open Play,Normal,Regular Play,Blocked,0.049361236,False,False,9/27
+3890500,74,94.6,18.8,Right Foot,Open Play,Normal,Regular Play,Off T,0.008208159,False,True,9/27
+3890500,76,103.6,38.4,Left Foot,Open Play,Normal,Regular Play,Saved,0.21541561,True,False,9/27
+3890500,78,105.4,29.1,Right Foot,Open Play,Normal,Regular Play,Off T,0.10542839,True,False,9/27
+3890492,0,113.9,44.9,Head,Open Play,Normal,From Throw In,Off T,0.15704611,False,False,9/27
+3890492,2,102.0,25.9,Left Foot,Open Play,Half Volley,From Goal Kick,Off T,0.022277497,True,False,9/27
+3890492,3,104.0,46.4,Right Foot,Open Play,Normal,From Counter,Saved,0.3555373,False,True,9/27
+3890492,9,108.6,45.4,Head,Open Play,Normal,From Corner,Saved,0.06792297,False,True,9/27
+3890492,12,117.8,8.8,Right Foot,Free Kick,Normal,From Free Kick,Blocked,0.0077169784,False,False,9/27
+3890492,16,118.1,50.0,Left Foot,Open Play,Normal,From Throw In,Saved,0.018923936,False,False,9/27
+3890492,23,110.5,47.8,Right Foot,Open Play,Normal,Regular Play,Off T,0.19154167,False,True,9/27
+3890492,31,113.9,35.9,Head,Open Play,Normal,From Free Kick,Saved,0.1225042,False,True,9/27
+3890492,34,92.3,31.0,Right Foot,Open Play,Normal,From Corner,Off T,0.019218555,False,True,9/27
+3890492,43,105.9,51.8,Right Foot,Open Play,Half Volley,From Corner,Wayward,0.038743548,True,False,9/27
+3890492,43,112.6,42.9,Head,Open Play,Normal,From Corner,Post,0.15193753,False,True,9/27
+3890492,50,101.1,44.5,Left Foot,Open Play,Half Volley,From Throw In,Off T,0.0480848,False,False,9/27
+3890492,56,105.0,36.2,Right Foot,Open Play,Normal,Regular Play,Saved,0.26985183,True,True,9/27
+3890492,56,106.1,38.1,Left Foot,Open Play,Volley,Regular Play,Blocked,0.102025785,True,False,9/27
+3890492,67,97.9,43.6,Left Foot,Open Play,Normal,From Throw In,Off T,0.0679781,False,False,9/27
+3890492,69,104.2,40.5,Right Foot,Open Play,Half Volley,From Throw In,Saved,0.08482735,True,False,9/27
+3890492,72,91.6,53.3,Right Foot,Open Play,Normal,From Free Kick,Blocked,0.01735399,True,False,9/27
+3890492,74,93.2,31.0,Right Foot,Free Kick,Normal,From Free Kick,Blocked,0.050754745,False,False,9/27
+3890492,74,108.5,31.3,Left Foot,Open Play,Normal,From Free Kick,Saved,0.22589982,False,False,9/27
+3890492,80,112.3,33.5,Left Foot,Open Play,Volley,From Free Kick,Saved,0.12033043,True,False,9/27
+3890492,90,103.0,33.2,Left Foot,Open Play,Normal,From Counter,Off T,0.13819697,False,True,9/27
+3890492,92,102.2,24.3,Right Foot,Open Play,Normal,Regular Play,Blocked,0.030848343,False,False,9/27
+3890492,97,114.8,48.2,Right Foot,Open Play,Volley,From Free Kick,Wayward,0.09085709,True,True,9/27
+3890477,3,103.9,27.8,Right Foot,Open Play,Normal,From Free Kick,Saved,0.090873845,False,False,9/27
+3890477,4,108.1,52.4,Left Foot,Open Play,Normal,From Goal Kick,Post,0.060314316,False,False,9/27
+3890477,4,114.7,31.8,Right Foot,Open Play,Half Volley,From Goal Kick,Goal,0.16563594,True,False,9/27
+3890477,8,95.4,65.7,Left Foot,Open Play,Normal,From Throw In,Blocked,0.005802763,False,False,9/27
+3890477,8,93.8,50.9,Right Foot,Open Play,Normal,Regular Play,Off T,0.02225856,True,False,9/27
+3890477,10,101.1,41.3,Head,Open Play,Normal,From Corner,Saved,0.017120747,False,False,9/27
+3890477,20,96.4,35.2,Right Foot,Open Play,Normal,Regular Play,Post,0.047789752,True,False,9/27
+3890477,21,100.2,56.6,Right Foot,Open Play,Normal,Regular Play,Blocked,0.023779813,True,False,9/27
+3890477,21,96.6,35.8,Right Foot,Open Play,Normal,Regular Play,Blocked,0.04744213,False,False,9/27
+3890477,26,98.4,58.3,Left Foot,Free Kick,Normal,From Free Kick,Off T,0.011445688,False,False,9/27
+3890477,34,99.5,40.9,Left Foot,Open Play,Half Volley,From Free Kick,Saved,0.023724101,True,False,9/27
+3890477,34,111.5,25.4,Left Foot,Open Play,Half Volley,From Corner,Off T,0.019958142,False,False,9/27
+3890477,39,111.4,40.5,Head,Open Play,Normal,From Free Kick,Saved,0.1436647,False,False,9/27
+3890477,41,95.4,23.6,Left Foot,Open Play,Normal,From Throw In,Blocked,0.017736847,False,False,9/27
+3890477,43,118.4,52.0,Left Foot,Open Play,Normal,Regular Play,Post,0.029631877,False,False,9/27
+3890477,43,110.3,41.9,Right Foot,Open Play,Normal,Regular Play,Goal,0.36588323,True,False,9/27
+3890477,49,98.9,55.6,Right Foot,Open Play,Half Volley,Regular Play,Off T,0.019665614,False,False,9/27
+3890477,56,108.9,38.1,Right Foot,Open Play,Half Volley,From Free Kick,Goal,0.142533,True,True,9/27
+3890477,59,112.4,55.3,Right Foot,Open Play,Normal,Regular Play,Goal,0.016877433,False,False,9/27
+3890477,62,99.3,39.6,Left Foot,Open Play,Normal,Regular Play,Blocked,0.054918762,False,False,9/27
+3890477,65,101.0,58.5,Left Foot,Open Play,Normal,Regular Play,Blocked,0.0135066165,False,False,9/27
+3890477,65,93.9,45.5,Left Foot,Open Play,Half Volley,Regular Play,Off T,0.021618096,False,True,9/27
+3890477,71,107.4,56.5,Right Foot,Open Play,Normal,Regular Play,Off T,0.046966948,False,False,9/27
+3890477,75,103.7,47.6,Right Foot,Open Play,Normal,Regular Play,Blocked,0.06324356,True,False,9/27
+3890477,82,102.0,52.7,Left Foot,Open Play,Normal,Regular Play,Wayward,0.052858002,False,True,9/27
+3890477,83,103.2,19.0,Right Foot,Open Play,Normal,Regular Play,Saved,0.008680901,False,False,9/27
+3890477,87,94.2,46.2,Right Foot,Open Play,Normal,Regular Play,Blocked,0.030308727,False,False,9/27
+3890477,91,109.9,34.1,Left Foot,Open Play,Half Volley,From Throw In,Blocked,0.13722506,True,False,9/27
+3890477,91,111.5,44.2,Right Foot,Open Play,Half Volley,From Throw In,Blocked,0.17309609,True,False,9/27
+3890477,92,108.0,40.0,Right Foot,Penalty,Normal,Other,Goal,0.7835,False,False,9/27
+3890472,4,107.3,34.7,Right Foot,Open Play,Half Volley,From Free Kick,Goal,0.07245834,True,False,9/27
+3890472,17,99.7,39.6,Right Foot,Open Play,Normal,Regular Play,Blocked,0.046175424,False,False,9/27
+3890472,18,110.3,36.6,Right Foot,Open Play,Normal,From Corner,Blocked,0.116062805,False,True,9/27
+3890472,18,110.5,40.4,Left Foot,Open Play,Volley,From Corner,Blocked,0.11600963,True,False,9/27
+3890472,18,107.7,41.2,Right Foot,Open Play,Half Volley,From Corner,Wayward,0.043550164,True,False,9/27
+3890472,23,113.4,54.4,Right Foot,Open Play,Normal,From Throw In,Off T,0.0503054,False,False,9/27
+3890472,30,93.4,38.0,Right Foot,Open Play,Volley,From Corner,Wayward,0.016353821,True,False,9/27
+3890472,30,94.6,34.0,Right Foot,Open Play,Normal,From Corner,Off T,0.033324894,False,True,9/27
+3890472,39,96.6,45.2,Left Foot,Open Play,Normal,From Free Kick,Off T,0.045625743,False,False,9/27
+3890472,43,94.9,34.8,Right Foot,Free Kick,Normal,From Free Kick,Blocked,0.06691707,False,False,9/27
+3890472,43,99.3,18.1,Right Foot,Open Play,Normal,From Corner,Blocked,0.009387019,True,False,9/27
+3890472,48,111.1,37.0,Head,Open Play,Normal,From Corner,Off T,0.07520951,False,False,9/27
+3890472,48,94.9,28.7,Left Foot,Open Play,Normal,Regular Play,Saved,0.02936827,False,False,9/27
+3890472,51,108.9,31.7,Left Foot,Open Play,Half Volley,From Throw In,Saved,0.06509573,True,False,9/27
+3890472,52,107.7,53.0,Right Foot,Open Play,Normal,From Counter,Saved,0.19667996,False,False,9/27
+3890472,53,107.1,54.8,Right Foot,Open Play,Normal,Regular Play,Blocked,0.037937894,True,False,9/27
+3890472,54,104.5,30.2,Left Foot,Open Play,Lob,Regular Play,Goal,0.29574457,False,False,9/27
+3890472,55,114.2,55.9,Right Foot,Open Play,Normal,Regular Play,Saved,0.011784144,False,False,9/27
+3890472,55,107.9,47.6,Right Foot,Open Play,Half Volley,Regular Play,Blocked,0.07734731,False,False,9/27
+3890472,57,88.9,27.9,Right Foot,Open Play,Normal,From Throw In,Blocked,0.01410436,False,False,9/27
+3890472,64,108.0,40.0,Right Foot,Penalty,Normal,Other,Goal,0.7835,False,False,9/27
+3890472,82,113.7,34.1,Head,Open Play,Normal,From Corner,Goal,0.09461931,False,True,9/27
+3890472,85,89.6,15.5,Right Foot,Open Play,Normal,From Throw In,Saved,0.004894947,False,False,9/27
+3890472,86,111.1,53.9,Right Foot,Open Play,Lob,From Counter,Blocked,0.1601649,False,False,9/27
+3890472,87,109.6,29.3,Left Foot,Open Play,Normal,From Corner,Blocked,0.074534886,False,False,9/27
+3890472,88,91.7,23.9,Right Foot,Open Play,Half Volley,From Corner,Wayward,0.0067600785,True,False,9/27
+3890472,90,103.7,50.7,Left Foot,Open Play,Normal,From Throw In,Saved,0.04971,False,False,9/27
+3890463,5,109.0,28.5,Right Foot,Open Play,Normal,From Throw In,Blocked,0.10332642,False,False,9/27
+3890463,6,110.3,44.9,Head,Open Play,Normal,From Free Kick,Off T,0.06638101,False,False,9/27
+3890463,11,102.8,43.8,Right Foot,Open Play,Half Volley,Regular Play,Saved,0.22738677,True,False,9/27
+3890463,12,102.9,37.3,Right Foot,Open Play,Normal,Regular Play,Blocked,0.2965217,False,True,9/27
+3890463,13,96.1,19.2,Right Foot,Open Play,Normal,From Free Kick,Off T,0.008325875,True,False,9/27
+3890463,13,103.7,55.1,Right Foot,Open Play,Lob,From Goal Kick,Goal,0.073021725,True,False,9/27
+3890463,18,86.9,35.7,Right Foot,Open Play,Normal,From Free Kick,Off T,0.023106296,False,False,9/27
+3890463,20,93.7,37.3,Right Foot,Open Play,Normal,From Throw In,Blocked,0.027615549,False,False,9/27
+3890463,21,99.9,30.7,Left Foot,Open Play,Normal,Regular Play,Blocked,0.04506865,True,False,9/27
+3890463,22,114.7,3.9,Right Foot,Open Play,Normal,From Corner,Saved,0.0062341946,True,False,9/27
+3890463,26,95.1,51.5,Right Foot,Open Play,Normal,Regular Play,Blocked,0.01931781,False,True,9/27
+3890463,31,100.4,49.0,Right Foot,Open Play,Half Volley,From Free Kick,Goal,0.03629557,False,True,9/27
+3890463,33,112.6,46.6,Right Foot,Open Play,Normal,Regular Play,Blocked,0.23235123,False,False,9/27
+3890463,33,110.2,45.4,Right Foot,Open Play,Normal,Regular Play,Blocked,0.1934696,False,True,9/27
+3890463,41,108.4,36.6,Right Foot,Open Play,Normal,From Throw In,Off T,0.11136811,True,False,9/27
+3890463,56,108.3,33.9,Right Foot,Open Play,Normal,Regular Play,Saved,0.08943625,False,True,9/27
+3890463,56,99.7,41.6,Right Foot,Open Play,Half Volley,From Corner,Blocked,0.039364923,False,False,9/27
+3890463,57,108.0,40.0,Right Foot,Penalty,Normal,Other,Goal,0.7835,False,False,9/27
+3890463,64,117.3,39.6,Head,Open Play,Normal,From Free Kick,Goal,0.618619,False,True,9/27
+3890463,71,97.8,23.7,Right Foot,Open Play,Normal,Regular Play,Off T,0.025043054,False,False,9/27
+3890463,75,94.7,42.2,Right Foot,Open Play,Volley,From Corner,Blocked,0.025484372,False,False,9/27
+3890463,75,118.6,1.6,Right Foot,Corner,Normal,From Corner,Saved,0.00018,False,False,9/27
+3890463,77,118.6,53.1,Right Foot,Open Play,Half Volley,From Throw In,Saved,0.011333463,False,True,9/27
+3890463,78,92.0,38.8,Right Foot,Open Play,Normal,From Keeper,Blocked,0.015119803,False,True,9/27
+3890463,82,104.3,55.0,Right Foot,Open Play,Normal,From Free Kick,Saved,0.035354175,False,True,9/27
+3890463,91,91.5,40.4,Right Foot,Free Kick,Normal,From Free Kick,Off T,0.05047349,False,False,9/27
+3890456,13,90.1,34.1,Right Foot,Free Kick,Normal,From Free Kick,Blocked,0.04337757,False,False,9/27
+3890456,14,112.5,42.3,Head,Open Play,Normal,From Corner,Saved,0.08920832,False,True,9/27
+3890456,15,109.3,25.0,Right Foot,Open Play,Normal,From Throw In,Blocked,0.038154624,False,True,9/27
+3890456,33,107.3,36.5,Right Foot,Open Play,Half Volley,From Corner,Saved,0.06312154,True,False,9/27
+3890456,46,101.2,54.0,Right Foot,Open Play,Normal,Regular Play,Wayward,0.030112157,True,False,9/27
+3890456,46,107.6,32.2,Right Foot,Open Play,Normal,Regular Play,Off T,0.3191964,False,False,9/27
+3890456,50,102.8,30.5,Right Foot,Open Play,Normal,Regular Play,Saved,0.052400436,False,True,9/27
+3890456,63,109.7,44.2,Right Foot,Open Play,Normal,From Free Kick,Goal,0.84787583,True,False,9/27
+3890456,78,114.7,46.8,Head,Open Play,Normal,Regular Play,Blocked,0.091701224,False,True,9/27
+3890456,79,113.9,42.1,Head,Open Play,Normal,From Corner,Off T,0.11839348,False,True,9/27
+3890456,86,113.6,24.1,Left Foot,Open Play,Normal,From Corner,Blocked,0.0142328255,False,False,9/27
+3890456,95,105.7,35.7,Left Foot,Open Play,Normal,From Counter,Saved,0.32636663,True,False,9/27
+3890456,98,97.5,46.4,Right Foot,Free Kick,Normal,From Free Kick,Blocked,0.077885,False,False,9/27
+3890456,99,107.8,43.9,Right Foot,Open Play,Normal,Regular Play,Off T,0.1013207,False,True,9/27
+3890456,102,110.9,32.4,Head,Open Play,Normal,From Throw In,Wayward,0.054687224,False,False,9/27
+3890444,2,111.1,34.5,Right Foot,Open Play,Normal,Regular Play,Blocked,0.20737112,True,False,9/27
+3890444,3,112.0,29.8,Head,Open Play,Normal,From Corner,Off T,0.037947875,False,True,9/27
+3890444,4,98.7,52.6,Left Foot,Open Play,Normal,From Counter,Off T,0.024565676,False,False,9/27
+3890444,18,110.5,43.7,Head,Open Play,Normal,Regular Play,Wayward,0.07704414,False,True,9/27
+3890444,21,111.5,30.7,Head,Open Play,Normal,Regular Play,Saved,0.039300237,False,True,9/27
+3890444,24,88.1,40.3,Right Foot,Free Kick,Normal,From Free Kick,Saved,0.024194898,False,False,9/27
+3890444,27,107.3,47.8,Left Foot,Open Play,Volley,From Throw In,Wayward,0.05049257,True,False,9/27
+3890444,27,110.3,39.9,Left Foot,Open Play,Half Volley,From Throw In,Saved,0.07607964,True,True,9/27
+3890444,27,116.6,38.8,Head,Open Play,Normal,From Throw In,Goal,0.48097378,False,False,9/27
+3890444,30,93.0,32.3,Right Foot,Open Play,Normal,From Free Kick,Off T,0.023616705,True,True,9/27
+3890444,33,108.1,39.0,Head,Open Play,Normal,From Free Kick,Blocked,0.03665467,False,True,9/27
+3890444,35,112.8,31.5,Right Foot,Open Play,Volley,From Free Kick,Off T,0.10589076,True,True,9/27
+3890444,38,103.2,50.3,Right Foot,Open Play,Half Volley,From Corner,Off T,0.038691204,True,True,9/27
+3890444,44,109.0,30.2,Right Foot,Open Play,Normal,Regular Play,Blocked,0.07578474,False,False,9/27
+3890444,46,84.2,40.9,Right Foot,Open Play,Normal,From Throw In,Blocked,0.013583357,False,False,9/27
+3890444,46,107.3,28.6,Left Foot,Open Play,Half Volley,From Corner,Off T,0.0487763,True,False,9/27
+3890444,57,104.0,56.3,Right Foot,Open Play,Volley,Regular Play,Blocked,0.023182256,True,True,9/27
+3890444,57,114.7,46.2,Right Foot,Open Play,Half Volley,Regular Play,Saved,0.30386227,True,False,9/27
+3890444,59,86.9,31.6,Left Foot,Open Play,Normal,From Throw In,Off T,0.014964865,False,False,9/27
+3890444,63,94.5,28.2,Right Foot,Open Play,Normal,From Throw In,Blocked,0.02214998,True,True,9/27
+3890444,65,104.1,23.3,Left Foot,Open Play,Normal,From Throw In,Saved,0.0322151,False,False,9/27
+3890444,70,113.6,54.5,Right Foot,Open Play,Normal,Regular Play,Off T,0.018104061,False,False,9/27
+3890444,76,115.1,40.9,Right Foot,Open Play,Normal,Regular Play,Goal,0.74151444,False,False,9/27
+3890444,79,110.4,29.6,Right Foot,Open Play,Half Volley,From Throw In,Off T,0.075753786,True,True,9/27
+3890444,82,105.3,42.3,Right Foot,Open Play,Volley,From Free Kick,Off T,0.06936174,False,True,9/27
+3890444,88,111.6,32.8,Head,Open Play,Normal,From Free Kick,Off T,0.09018961,False,False,9/27
+3890444,92,85.7,34.0,Right Foot,Free Kick,Normal,From Free Kick,Saved,0.018327279,False,False,9/27
+3890431,10,110.0,39.3,Head,Open Play,Normal,From Corner,Saved,0.045307864,False,True,9/27
+3890431,20,99.1,45.5,Right Foot,Open Play,Volley,From Corner,Off T,0.047412183,True,False,9/27
+3890431,52,92.1,49.8,Right Foot,Open Play,Half Volley,From Counter,Off T,0.01600688,False,False,9/27
+3890431,53,108.5,29.4,Left Foot,Open Play,Normal,Regular Play,Blocked,0.072779864,True,False,9/27
+3890431,54,108.5,53.6,Right Foot,Open Play,Half Volley,Regular Play,Blocked,0.0511988,False,False,9/27
+3890431,61,106.3,48.7,Left Foot,Open Play,Normal,From Throw In,Blocked,0.10203516,False,False,9/27
+3890431,62,103.5,17.9,Right Foot,Open Play,Volley,Regular Play,Saved,0.009031296,True,False,9/27
+3890431,63,108.3,45.6,Left Foot,Open Play,Volley,Regular Play,Off T,0.16015011,True,False,9/27
+3890431,64,106.5,36.9,Left Foot,Open Play,Normal,Regular Play,Off T,0.18779819,True,False,9/27
+3890431,69,103.6,44.4,Right Foot,Open Play,Normal,From Keeper,Blocked,0.12271783,True,False,9/27
+3890431,71,105.3,34.9,Right Foot,Open Play,Normal,From Throw In,Blocked,0.17067212,False,False,9/27
+3890431,82,108.0,34.6,Right Foot,Open Play,Half Volley,From Throw In,Blocked,0.06297438,False,True,9/27
+3890431,82,107.2,35.2,Head,Open Play,Normal,From Corner,Saved,0.028964411,False,True,9/27
+3890431,85,111.5,54.4,Right Foot,Open Play,Half Volley,From Corner,Off T,0.041681718,True,False,9/27
+3890431,87,100.4,28.0,Right Foot,Open Play,Normal,From Free Kick,Off T,0.028516978,True,True,9/27
+3890427,1,99.0,32.4,Left Foot,Open Play,Volley,From Free Kick,Wayward,0.032103106,True,True,9/27
+3890427,1,95.6,48.7,Right Foot,Open Play,Half Volley,From Free Kick,Wayward,0.027287157,False,False,9/27
+3890427,9,100.7,40.9,Right Foot,Open Play,Volley,Regular Play,Off T,0.04035852,True,True,9/27
+3890427,11,115.7,36.5,Head,Open Play,Normal,From Corner,Post,0.16127089,False,True,9/27
+3890427,13,95.9,36.1,Right Foot,Open Play,Normal,Regular Play,Saved,0.0463858,False,True,9/27
+3890427,14,92.7,49.5,Right Foot,Open Play,Volley,From Throw In,Wayward,0.017386993,True,False,9/27
+3890427,18,105.9,23.2,Left Foot,Open Play,Normal,Regular Play,Off T,0.066805564,True,False,9/27
+3890427,20,99.1,50.6,Left Foot,Open Play,Half Volley,From Free Kick,Blocked,0.02822775,True,True,9/27
+3890427,21,120.2,79.5,Left Foot,Corner,Normal,From Corner,Saved,0.00018,False,False,9/27
+3890427,25,84.4,45.3,Right Foot,Free Kick,Normal,From Free Kick,Saved,0.01291981,False,False,9/27
+3890427,32,85.3,35.3,Right Foot,Free Kick,Normal,From Free Kick,Off T,0.019530375,False,False,9/27
+3890427,36,100.9,21.1,Right Foot,Open Play,Normal,From Free Kick,Blocked,0.010565492,True,True,9/27
+3890427,43,116.2,35.1,Head,Open Play,Normal,From Corner,Goal,0.19455323,False,True,9/27
+3890427,50,105.2,54.0,Left Foot,Open Play,Normal,Regular Play,Saved,0.04396669,False,False,9/27
+3890427,51,103.8,29.0,Left Foot,Open Play,Half Volley,From Corner,Wayward,0.036187746,True,True,9/27
+3890427,53,99.0,47.8,Right Foot,Open Play,Half Volley,From Free Kick,Off T,0.028674742,True,False,9/27
+3890427,56,113.6,28.5,Left Foot,Open Play,Normal,Regular Play,Post,0.1365126,False,True,9/27
+3890427,62,108.1,40.1,Right Foot,Penalty,Normal,Other,Goal,0.7835,False,False,9/27
+3890427,66,91.5,39.2,Right Foot,Open Play,Normal,Regular Play,Saved,0.027910216,True,False,9/27
+3890427,80,105.6,23.7,Left Foot,Open Play,Normal,Regular Play,Blocked,0.029118354,False,False,9/27
+3890427,86,110.5,30.7,Left Foot,Open Play,Normal,Regular Play,Goal,0.36676598,False,True,9/27
+3890415,3,115.1,35.7,Head,Open Play,Normal,From Corner,Off T,0.19840348,False,True,9/27
+3890415,10,112.0,21.8,Right Foot,Open Play,Normal,From Corner,Saved,0.008886819,False,True,9/27
+3890415,19,110.7,36.8,Head,Open Play,Normal,From Corner,Off T,0.07086947,False,False,9/27
+3890415,22,96.4,26.9,Right Foot,Open Play,Normal,Regular Play,Off T,0.028632876,False,False,9/27
+3890415,25,107.3,35.4,Head,Open Play,Normal,Regular Play,Saved,0.038249943,False,True,9/27
+3890415,39,104.9,30.8,Right Foot,Open Play,Volley,From Corner,Goal,0.047952782,True,True,9/27
+3890415,40,107.4,31.9,Left Foot,Open Play,Normal,From Kick Off,Saved,0.1930011,False,True,9/27
+3890415,48,109.3,45.3,Right Foot,Open Play,Normal,Regular Play,Off T,0.27135578,True,False,9/27
+3890415,50,108.6,25.5,Left Foot,Open Play,Normal,Regular Play,Saved,0.07689157,False,False,9/27
+3890415,53,100.1,57.4,Right Foot,Open Play,Normal,Regular Play,Off T,0.033787046,True,False,9/27
+3890415,58,107.3,42.5,Right Foot,Open Play,Half Volley,Regular Play,Post,0.068733,True,True,9/27
+3890415,58,118.0,38.5,Left Foot,Open Play,Normal,Regular Play,Saved,0.7581218,True,False,9/27
+3890415,64,97.6,54.4,Left Foot,Open Play,Normal,From Throw In,Off T,0.020404112,False,False,9/27
+3890415,74,100.2,49.2,Right Foot,Open Play,Half Volley,From Corner,Wayward,0.035715304,True,False,9/27
+3890415,74,113.2,38.0,Left Foot,Open Play,Half Volley,From Corner,Saved to Post,0.48335698,True,False,9/27
+3890415,74,108.0,37.6,Right Foot,Open Play,Normal,From Corner,Blocked,0.121185616,True,False,9/27
+3890415,74,114.7,38.4,Head,Open Play,Normal,From Corner,Goal,0.22120756,False,False,9/27
+3890415,79,102.9,39.1,Right Foot,Open Play,Normal,Regular Play,Saved,0.096244596,True,False,9/27
+3890415,83,106.4,39.4,Head,Open Play,Normal,From Free Kick,Off T,0.023397772,False,False,9/27
+3890415,84,100.9,42.9,Right Foot,Open Play,Normal,From Counter,Saved,0.16904834,False,False,9/27
+3890415,87,107.3,38.4,Left Foot,Open Play,Volley,From Throw In,Blocked,0.083089665,False,False,9/27
+3890415,87,110.4,34.1,Head,Open Play,Normal,From Throw In,Saved,0.11931052,False,False,9/27
+3890409,6,102.4,45.0,Right Foot,Open Play,Half Volley,From Free Kick,Off T,0.08369181,True,False,9/27
+3890409,14,106.7,46.7,Right Foot,Open Play,Volley,Regular Play,Saved,0.0783937,True,False,9/27
+3890409,23,86.7,39.0,Right Foot,Open Play,Normal,Regular Play,Off T,0.021845924,False,False,9/27
+3890409,24,110.5,24.3,Right Foot,Open Play,Backheel,From Free Kick,Off T,0.015516092,True,False,9/27
+3890409,25,112.5,50.8,Right Foot,Open Play,Backheel,From Corner,Blocked,0.03498814,True,False,9/27
+3890409,29,103.7,35.2,Left Foot,Open Play,Normal,From Free Kick,Off T,0.070381336,False,True,9/27
+3890409,38,98.2,36.6,Right Foot,Open Play,Half Volley,From Free Kick,Off T,0.054053403,True,False,9/27
+3890409,41,105.1,26.0,Left Foot,Open Play,Normal,From Corner,Blocked,0.048340842,False,False,9/27
+3890409,44,104.3,51.0,Right Foot,Open Play,Volley,Regular Play,Saved,0.04732443,True,True,9/27
+3890409,55,113.9,36.9,Head,Open Play,Normal,Regular Play,Wayward,0.16256753,False,True,9/27
+3890409,56,117.3,44.4,Head,Open Play,Normal,From Corner,Off T,0.20836492,False,False,9/27
+3890409,59,100.9,53.5,Right Foot,Free Kick,Normal,From Free Kick,Blocked,0.05931547,False,False,9/27
+3890409,60,98.9,60.2,Right Foot,Open Play,Normal,From Throw In,Saved,0.009306078,False,False,9/27
+3890409,64,98.7,52.9,Right Foot,Open Play,Half Volley,From Free Kick,Wayward,0.017182102,False,True,9/27
+3890409,72,107.8,50.4,Right Foot,Open Play,Normal,From Counter,Goal,0.12704092,True,True,9/27
+3890409,74,113.8,36.4,Head,Open Play,Normal,From Corner,Wayward,0.105833076,False,True,9/27
+3890409,74,114.8,43.7,Right Foot,Open Play,Half Volley,From Corner,Off T,0.2034456,True,False,9/27
+3890409,76,99.3,39.9,Right Foot,Free Kick,Normal,From Free Kick,Off T,0.09257951,False,False,9/27
+3890409,79,110.9,31.4,Head,Open Play,Normal,From Free Kick,Saved,0.025150282,False,True,9/27
+3890409,86,93.4,48.7,Right Foot,Open Play,Half Volley,From Free Kick,Off T,0.02136637,True,False,9/27
+3890409,89,97.4,23.8,Left Foot,Open Play,Half Volley,From Free Kick,Wayward,0.016210642,True,False,9/27
+3890395,10,105.4,48.6,Right Foot,Open Play,Half Volley,Regular Play,Blocked,0.06595142,True,True,9/27
+3890395,13,94.1,36.3,Left Foot,Open Play,Normal,Regular Play,Saved,0.044697408,False,False,9/27
+3890395,18,87.2,23.5,Right Foot,Free Kick,Normal,From Free Kick,Off T,0.00870333,False,False,9/27
+3890395,25,110.4,33.5,Right Foot,Open Play,Half Volley,From Free Kick,Saved,0.0804625,True,False,9/27
+3890395,29,114.1,37.0,Head,Open Play,Normal,From Free Kick,Goal,0.27561885,False,True,9/27
+3890395,32,103.0,48.9,Right Foot,Open Play,Half Volley,From Free Kick,Saved,0.040308144,True,True,9/27
+3890395,37,112.6,52.0,Right Foot,Open Play,Normal,From Throw In,Off T,0.16180372,False,True,9/27
+3890395,39,110.6,43.5,Head,Open Play,Normal,From Corner,Wayward,0.06955264,False,False,9/27
+3890395,40,110.7,11.6,Right Foot,Free Kick,Normal,From Free Kick,Post,0.0077027874,False,False,9/27
+3890395,46,97.0,33.7,Right Foot,Open Play,Half Volley,Regular Play,Off T,0.033087585,False,False,9/27
+3890395,54,99.3,24.8,Right Foot,Free Kick,Normal,From Free Kick,Post,0.05220355,False,False,9/27
+3890395,55,112.9,55.3,Right Foot,Open Play,Normal,From Counter,Off T,0.016587133,False,True,9/27
+3890395,57,109.8,37.2,Head,Open Play,Normal,From Free Kick,Off T,0.102452815,False,False,9/27
+3890395,58,101.5,27.2,Right Foot,Open Play,Half Volley,From Free Kick,Wayward,0.031420704,True,False,9/27
+3890395,62,112.0,42.0,Right Foot,Open Play,Normal,Regular Play,Goal,0.5915699,False,False,9/27
+3890395,65,111.6,43.7,Head,Open Play,Normal,From Corner,Goal,0.0681263,False,True,9/27
+3890395,74,99.2,37.2,Right Foot,Open Play,Normal,Regular Play,Goal,0.048282623,False,True,9/27
+3890395,75,114.6,42.1,Right Foot,Open Play,Normal,From Keeper,Goal,0.9036652,True,True,9/27
+3890395,87,100.3,46.7,Right Foot,Open Play,Normal,Regular Play,Off T,0.116558954,False,True,9/27
+3890395,90,97.6,46.4,Right Foot,Open Play,Normal,Regular Play,Blocked,0.041816045,False,False,9/27
+3890390,2,104.9,45.1,Left Foot,Open Play,Half Volley,Regular Play,Blocked,0.07355023,False,False,9/27
+3890390,6,107.5,47.6,Right Foot,Open Play,Normal,From Throw In,Goal,0.3479533,True,True,9/27
+3890390,8,113.7,44.3,Left Foot,Open Play,Volley,From Corner,Saved,0.14870441,True,False,9/27
+3890390,8,112.2,42.5,Right Foot,Open Play,Overhead Kick,From Corner,Off T,0.12183844,True,False,9/27
+3890390,14,112.5,31.0,Left Foot,Open Play,Normal,From Throw In,Blocked,0.050217275,True,True,9/27
+3890390,24,106.5,23.1,Left Foot,Open Play,Normal,Regular Play,Blocked,0.024078913,False,False,9/27
+3890390,28,109.3,29.6,Left Foot,Open Play,Normal,Regular Play,Goal,0.31337112,True,False,9/27
+3890390,30,107.2,45.3,Head,Open Play,Normal,From Free Kick,Post,0.0618549,False,False,9/27
+3890390,36,116.0,44.3,Right Foot,Open Play,Backheel,From Free Kick,Blocked,0.14535828,True,True,9/27
+3890390,44,100.0,44.4,Right Foot,Open Play,Normal,Regular Play,Blocked,0.06732282,False,False,9/27
+3890390,45,76.5,37.9,Right Foot,Open Play,Normal,From Corner,Off T,0.0058174827,False,True,9/27
+3890390,59,111.6,43.8,Head,Open Play,Normal,From Corner,Goal,0.061813366,False,False,9/27
+3890390,61,108.8,43.2,Right Foot,Open Play,Half Volley,From Kick Off,Blocked,0.14180064,False,True,9/27
+3890390,81,110.7,42.2,Right Foot,Open Play,Half Volley,From Free Kick,Saved,0.11047861,True,False,9/27
+3890390,86,107.4,36.3,Head,Open Play,Normal,From Corner,Wayward,0.025237907,False,False,9/27
+3890390,91,107.3,31.6,Head,Open Play,Normal,From Free Kick,Blocked,0.026640542,False,True,9/27
+3890390,91,112.0,36.2,Other,Open Play,Normal,From Free Kick,Off T,0.25447452,False,False,9/27
+3890382,3,88.1,38.1,Right Foot,Free Kick,Normal,From Free Kick,Blocked,0.025982577,False,False,9/27
+3890382,9,106.6,40.6,Head,Open Play,Normal,From Corner,Saved,0.03233813,False,True,9/27
+3890382,11,116.9,27.6,Left Foot,Open Play,Half Volley,From Throw In,Saved,0.01903387,False,False,9/27
+3890382,13,108.8,31.8,Left Foot,Open Play,Normal,Regular Play,Blocked,0.09284162,True,False,9/27
+3890382,13,113.3,39.6,Head,Open Play,Normal,From Corner,Saved,0.09907652,False,True,9/27
+3890382,16,98.6,36.0,Left Foot,Open Play,Normal,Regular Play,Saved,0.078985274,False,True,9/27
+3890382,17,90.8,26.1,Right Foot,Open Play,Normal,Regular Play,Blocked,0.014592352,False,False,9/27
+3890382,20,108.0,40.1,Head,Open Play,Normal,From Free Kick,Off T,0.04564445,False,True,9/27
+3890382,23,113.4,33.8,Head,Open Play,Normal,From Throw In,Saved,0.10477314,False,True,9/27
+3890382,31,117.0,50.3,Right Foot,Open Play,Normal,From Counter,Post,0.06639453,False,True,9/27
+3890382,33,115.6,49.6,Right Foot,Open Play,Normal,From Throw In,Blocked,0.0708208,True,False,9/27
+3890382,34,109.1,48.0,Right Foot,Open Play,Half Volley,From Corner,Saved,0.068132356,True,False,9/27
+3890382,38,107.0,62.5,Right Foot,Free Kick,Normal,From Free Kick,Blocked,0.008580698,False,False,9/27
+3890382,42,116.2,51.3,Right Foot,Open Play,Normal,From Throw In,Saved,0.09087308,False,True,9/27
+3890382,42,115.5,43.2,Right Foot,Open Play,Volley,From Throw In,Off T,0.41549852,True,False,9/27
+3890382,49,109.8,33.7,Left Foot,Open Play,Half Volley,From Throw In,Goal,0.28256288,False,True,9/27
+3890382,54,99.8,32.7,Right Foot,Open Play,Normal,Regular Play,Blocked,0.06414034,False,False,9/27
+3890382,55,116.1,48.8,Right Foot,Open Play,Volley,From Corner,Wayward,0.13019906,True,False,9/27
+3890382,56,109.1,23.2,Right Foot,Open Play,Normal,Regular Play,Blocked,0.027743999,False,False,9/27
+3890382,57,113.5,38.0,Head,Open Play,Normal,From Corner,Wayward,0.11071476,False,True,9/27
+3890382,58,115.3,30.9,Head,Open Play,Normal,Regular Play,Off T,0.054866675,False,True,9/27
+3890382,63,98.0,50.6,Right Foot,Open Play,Normal,Regular Play,Blocked,0.036871973,False,False,9/27
+3890382,64,105.7,38.4,Left Foot,Open Play,Half Volley,From Throw In,Blocked,0.059386402,False,True,9/27
+3890382,67,110.8,26.3,Right Foot,Open Play,Normal,Regular Play,Blocked,0.033470146,False,False,9/27
+3890382,72,106.6,34.6,Left Foot,Open Play,Half Volley,From Throw In,Off T,0.0689038,True,False,9/27
+3890382,73,94.3,37.8,Left Foot,Open Play,Normal,Regular Play,Saved,0.032423433,False,False,9/27
+3890382,76,114.5,42.1,Head,Open Play,Normal,From Corner,Saved,0.39006433,False,False,9/27
+3890370,1,92.3,37.1,Right Foot,Open Play,Half Volley,From Free Kick,Saved,0.02013389,True,False,9/27
+3890370,5,111.4,51.4,Right Foot,Open Play,Normal,From Throw In,Saved,0.18980916,True,False,9/27
+3890370,10,93.8,56.1,Right Foot,Open Play,Normal,From Throw In,Blocked,0.01370499,False,False,9/27
+3890370,16,97.6,24.7,Right Foot,Open Play,Normal,From Throw In,Saved,0.024741,False,False,9/27
+3890370,22,114.0,39.6,Right Foot,Open Play,Normal,Regular Play,Goal,0.92671907,True,False,9/27
+3890370,24,108.8,43.0,Right Foot,Open Play,Volley,From Throw In,Blocked,0.052837487,False,True,9/27
+3890370,28,98.7,31.7,Right Foot,Open Play,Normal,Regular Play,Saved,0.05456891,False,False,9/27
+3890370,33,112.6,42.2,Head,Open Play,Normal,From Corner,Wayward,0.10473782,False,True,9/27
+3890370,38,107.2,29.0,Left Foot,Open Play,Normal,Regular Play,Goal,0.27849498,False,False,9/27
+3890370,42,114.5,35.1,Head,Open Play,Normal,From Corner,Off T,0.11563285,False,True,9/27
+3890370,44,114.5,42.7,Head,Open Play,Normal,From Free Kick,Goal,0.15441605,False,True,9/27
+3890370,50,96.8,54.8,Right Foot,Open Play,Normal,From Counter,Off T,0.01667424,False,True,9/27
+3890370,58,104.4,50.2,Right Foot,Open Play,Normal,Regular Play,Off T,0.17665288,False,False,9/27
+3890370,59,105.6,52.8,Right Foot,Open Play,Normal,Regular Play,Blocked,0.03649743,False,False,9/27
+3890370,63,110.2,40.1,Head,Open Play,Normal,From Free Kick,Saved,0.09617881,False,True,9/27
+3890370,63,106.0,55.0,Right Foot,Open Play,Half Volley,Regular Play,Saved,0.043818757,False,False,9/27
+3890370,64,98.5,41.0,Right Foot,Open Play,Volley,From Throw In,Off T,0.050066058,True,False,9/27
+3890370,71,100.2,28.3,Right Foot,Open Play,Normal,From Throw In,Goal,0.050128944,False,True,9/27
+3890370,73,96.3,54.8,Right Foot,Open Play,Half Volley,From Free Kick,Blocked,0.015044529,True,False,9/27
+3890370,77,108.7,33.3,Right Foot,Open Play,Normal,From Free Kick,Blocked,0.062651336,False,False,9/27
+3890370,78,107.2,48.0,Left Foot,Open Play,Normal,From Free Kick,Blocked,0.10529689,True,False,9/27
+3890370,79,110.8,46.7,Head,Open Play,Normal,From Corner,Wayward,0.048214864,False,True,9/27
+3890370,81,109.6,43.9,Head,Open Play,Diving Header,Regular Play,Saved,0.09246232,False,False,9/27
+3890370,89,105.9,44.1,Left Foot,Open Play,Normal,Regular Play,Off T,0.17966765,True,False,9/27
+3890370,92,103.2,25.7,Left Foot,Open Play,Normal,Regular Play,Off T,0.035746112,False,True,9/27
+3890359,3,105.7,40.7,Right Foot,Open Play,Half Volley,From Throw In,Blocked,0.098345235,True,True,9/27
+3890359,3,108.4,38.5,Left Foot,Open Play,Normal,From Throw In,Saved,0.52230054,True,False,9/27
+3890359,3,108.5,39.2,Head,Open Play,Normal,From Corner,Saved,0.039377246,False,True,9/27
+3890359,4,97.4,48.8,Right Foot,Open Play,Normal,From Keeper,Blocked,0.02975913,True,False,9/27
+3890359,12,98.8,30.7,Right Foot,Open Play,Normal,Regular Play,Saved,0.04341235,False,False,9/27
+3890359,15,106.5,56.2,Right Foot,Open Play,Half Volley,From Free Kick,Off T,0.025145005,False,False,9/27
+3890359,16,113.6,43.6,Right Foot,Open Play,Volley,From Free Kick,Goal,0.41717523,True,False,9/27
+3890359,20,107.1,39.3,Left Foot,Open Play,Half Volley,From Free Kick,Wayward,0.07058254,True,False,9/27
+3890359,21,114.7,51.0,Right Foot,Open Play,Normal,From Free Kick,Saved,0.06573196,False,True,9/27
+3890359,22,89.0,37.6,Right Foot,Open Play,Normal,From Corner,Blocked,0.019207355,False,False,9/27
+3890359,22,102.3,50.3,Right Foot,Open Play,Normal,From Corner,Saved,0.13505788,False,False,9/27
+3890359,29,106.2,36.8,Right Foot,Open Play,Overhead Kick,From Corner,Wayward,0.044788897,True,True,9/27
+3890359,30,111.9,42.1,Head,Open Play,Normal,From Corner,Wayward,0.09812881,False,True,9/27
+3890359,32,112.3,38.8,Head,Open Play,Normal,Regular Play,Goal,0.17230676,False,True,9/27
+3890359,48,105.7,41.9,Right Foot,Open Play,Backheel,From Throw In,Off T,0.06349291,True,False,9/27
+3890359,49,93.4,43.2,Right Foot,Open Play,Normal,Regular Play,Blocked,0.03062551,False,False,9/27
+3890359,53,95.0,31.6,Right Foot,Free Kick,Normal,From Free Kick,Blocked,0.05987145,False,False,9/27
+3890359,55,113.8,29.1,Left Foot,Open Play,Normal,Regular Play,Blocked,0.06130205,False,True,9/27
+3890359,61,114.5,53.8,Head,Open Play,Normal,From Throw In,Saved,0.019265795,False,False,9/27
+3890359,70,109.6,41.5,Head,Open Play,Normal,From Corner,Off T,0.048058756,False,True,9/27
+3890359,71,109.8,40.9,Head,Open Play,Normal,From Corner,Goal,0.048235603,False,False,9/27
+3890359,76,102.8,52.3,Left Foot,Open Play,Normal,Regular Play,Saved Off Target,0.06213129,False,False,9/27
+3890359,81,111.4,42.3,Head,Open Play,Normal,From Corner,Off T,0.07651629,False,False,9/27
+3890359,83,100.4,52.7,Left Foot,Open Play,Normal,From Free Kick,Off T,0.043756556,False,True,9/27
+3890359,84,104.4,29.0,Right Foot,Open Play,Normal,Regular Play,Saved,0.12443442,False,False,9/27
+3890359,87,94.1,24.8,Right Foot,Free Kick,Normal,From Free Kick,Blocked,0.03649645,False,False,9/27
+3890359,88,93.4,27.3,Right Foot,Open Play,Normal,From Free Kick,Off T,0.020679066,False,True,9/27
+3890359,91,90.1,30.2,Left Foot,Open Play,Volley,From Throw In,Wayward,0.012646301,True,False,9/27
+3890350,4,110.9,50.4,Right Foot,Open Play,Half Volley,From Free Kick,Off T,0.08833377,True,False,9/27
+3890350,11,102.6,43.5,Right Foot,Open Play,Normal,From Throw In,Saved,0.11575911,True,False,9/27
+3890350,19,88.5,24.8,Left Foot,Open Play,Normal,From Throw In,Blocked,0.0075364304,False,False,9/27
+3890350,24,102.9,43.0,Right Foot,Open Play,Overhead Kick,From Free Kick,Blocked,0.027740056,False,True,9/27
+3890350,28,92.6,41.8,Left Foot,Open Play,Half Volley,From Corner,Wayward,0.029802794,False,True,9/27
+3890350,28,107.3,58.1,Right Foot,Open Play,Normal,From Counter,Off T,0.014653592,False,False,9/27
+3890350,33,111.6,38.8,Right Foot,Open Play,Normal,Regular Play,Goal,0.5090747,False,False,9/27
+3890350,38,102.5,47.3,Right Foot,Open Play,Normal,Regular Play,Saved,0.10882663,False,True,9/27
+3890350,39,114.0,38.9,Head,Open Play,Normal,From Throw In,Goal,0.3118091,False,True,9/27
+3890350,44,100.6,57.9,Left Foot,Free Kick,Normal,From Free Kick,Blocked,0.03181474,False,False,9/27
+3890350,45,106.7,49.6,Head,Open Play,Normal,From Corner,Saved,0.03132833,False,False,9/27
+3890350,45,102.1,34.2,Left Foot,Open Play,Normal,From Keeper,Saved,0.1707477,True,False,9/27
+3890350,53,109.8,61.1,Right Foot,Open Play,Normal,From Corner,Saved,0.0072926497,False,False,9/27
+3890350,55,107.1,40.0,Head,Open Play,Normal,From Free Kick,Off T,0.03791051,False,True,9/27
+3890350,56,104.0,34.4,Left Foot,Open Play,Normal,From Throw In,Blocked,0.10168782,False,False,9/27
+3890350,60,89.2,54.3,Left Foot,Open Play,Half Volley,From Free Kick,Blocked,0.0057626013,True,False,9/27
+3890350,61,98.9,41.2,Left Foot,Open Play,Half Volley,From Corner,Blocked,0.050755527,True,False,9/27
+3890350,67,90.6,45.0,Right Foot,Open Play,Normal,Regular Play,Off T,0.019059455,False,False,9/27
+3890350,68,104.0,31.8,Right Foot,Open Play,Normal,From Throw In,Off T,0.22844514,True,False,9/27
+3890350,75,88.3,23.1,Left Foot,Open Play,Normal,From Free Kick,Saved,0.0062391683,False,False,9/27
+3890350,76,114.4,39.1,Left Foot,Open Play,Normal,From Free Kick,Goal,0.908152,True,False,9/27
+3890350,79,110.0,55.1,Left Foot,Open Play,Half Volley,Regular Play,Off T,0.052163105,False,False,9/27
+3890350,83,93.4,52.6,Left Foot,Free Kick,Normal,From Free Kick,Post,0.04195478,False,False,9/27
+3890350,86,112.8,56.7,Right Foot,Open Play,Normal,Regular Play,Saved,0.016631223,False,False,9/27
+3890350,87,115.2,53.7,Right Foot,Open Play,Normal,From Keeper,Saved,0.019699117,False,False,9/27
+3890350,90,87.3,26.2,Right Foot,Open Play,Normal,From Free Kick,Off T,0.0066471896,False,False,9/27
+3890350,92,109.8,37.1,Head,Open Play,Normal,From Corner,Off T,0.05191938,False,True,9/27
+3890346,4,112.1,51.3,Left Foot,Open Play,Volley,From Throw In,Off T,0.10379242,True,False,9/27
+3890346,17,103.1,30.2,Right Foot,Open Play,Normal,From Throw In,Saved,0.055233404,False,False,9/27
+3890346,19,110.6,46.7,Head,Open Play,Normal,From Keeper,Wayward,0.06544317,False,False,9/27
+3890346,23,111.6,39.1,Head,Open Play,Normal,From Free Kick,Off T,0.15496974,False,False,9/27
+3890346,30,96.0,23.0,Right Foot,Open Play,Normal,Regular Play,Off T,0.024111811,False,False,9/27
+3890346,34,89.7,38.3,Left Foot,Free Kick,Normal,From Free Kick,Saved,0.033371378,False,False,9/27
+3890346,37,113.6,42.4,Head,Open Play,Normal,From Corner,Off T,0.10708104,False,False,9/27
+3890346,39,100.8,40.8,Right Foot,Open Play,Normal,From Free Kick,Off T,0.10093861,False,False,9/27
+3890346,45,112.1,39.9,Left Foot,Open Play,Normal,From Free Kick,Off T,0.48713392,True,False,9/27
+3890346,49,109.7,41.9,Right Foot,Open Play,Half Volley,From Free Kick,Blocked,0.10214983,True,True,9/27
+3890346,49,114.7,35.7,Left Foot,Open Play,Normal,From Free Kick,Goal,0.28904742,False,False,9/27
+3890346,53,99.7,43.6,Left Foot,Open Play,Normal,From Throw In,Goal,0.08512958,False,True,9/27
+3890346,55,111.9,34.3,Head,Open Play,Normal,Regular Play,Saved,0.08350845,False,True,9/27
+3890346,56,111.0,53.2,Right Foot,Open Play,Normal,From Free Kick,Goal,0.054186106,False,True,9/27
+3890346,59,116.5,36.2,Right Foot,Open Play,Normal,Regular Play,Goal,0.5257668,True,False,9/27
+3890346,60,94.6,28.1,Right Foot,Open Play,Normal,From Kick Off,Saved,0.033533733,False,False,9/27
+3890346,61,112.4,34.9,Left Foot,Open Play,Normal,From Throw In,Wayward,0.5034182,True,False,9/27
+3890346,61,111.5,47.8,Left Foot,Open Play,Half Volley,From Throw In,Off T,0.11558337,True,False,9/27
+3890346,63,105.8,49.9,Right Foot,Open Play,Normal,From Counter,Saved,0.25123695,False,True,9/27
+3890346,68,104.1,53.4,Right Foot,Open Play,Normal,From Counter,Off T,0.084542595,False,True,9/27
+3890346,69,107.2,46.9,Right Foot,Open Play,Normal,From Free Kick,Blocked,0.07490856,False,True,9/27
+3890346,69,94.4,44.0,Right Foot,Open Play,Normal,From Free Kick,Blocked,0.032794207,True,False,9/27
+3890346,69,112.3,44.4,Right Foot,Open Play,Half Volley,From Corner,Goal,0.112663396,True,True,9/27
+3890346,70,115.4,26.4,Right Foot,Open Play,Half Volley,Regular Play,Blocked,0.018084638,True,False,9/27
+3890346,70,117.9,43.2,Right Foot,Open Play,Half Volley,Regular Play,Goal,0.82341665,True,False,9/27
+3890346,72,109.7,23.5,Left Foot,Open Play,Normal,From Throw In,Wayward,0.04189378,True,False,9/27
+3890346,77,108.4,32.4,Left Foot,Open Play,Normal,From Counter,Blocked,0.14571619,False,True,9/27
+3890346,80,96.6,41.1,Right Foot,Free Kick,Normal,From Free Kick,Off T,0.075872555,False,False,9/27
+3890346,84,107.1,38.8,Head,Open Play,Normal,From Free Kick,Off T,0.057032187,False,False,9/27
+3890346,87,97.5,25.4,Left Foot,Open Play,Half Volley,From Free Kick,Blocked,0.020293234,True,True,9/27
+3890346,88,108.6,29.9,Right Foot,Open Play,Normal,Regular Play,Goal,0.09127827,False,True,9/27
+3890337,3,110.6,41.8,Head,Open Play,Normal,From Free Kick,Saved,0.06231152,False,True,9/27
+3890337,8,115.9,43.3,Head,Open Play,Normal,From Throw In,Wayward,0.20506752,False,True,9/27
+3890337,16,109.1,57.5,Right Foot,Open Play,Half Volley,From Goal Kick,Off T,0.01314908,True,False,9/27
+3890337,17,105.0,54.1,Right Foot,Open Play,Normal,From Goal Kick,Blocked,0.029613616,False,False,9/27
+3890337,23,112.0,39.5,Head,Open Play,Normal,From Free Kick,Saved,0.19860697,False,False,9/27
+3890337,24,117.7,25.9,Head,Open Play,Normal,From Corner,Off T,0.009951525,False,True,9/27
+3890337,26,103.9,55.0,Left Foot,Open Play,Normal,From Free Kick,Blocked,0.03724842,False,True,9/27
+3890337,26,93.8,36.6,Left Foot,Open Play,Normal,From Free Kick,Saved,0.031295255,True,False,9/27
+3890337,27,100.9,27.2,Right Foot,Open Play,Half Volley,From Corner,Blocked,0.028578365,True,False,9/27
+3890337,29,109.0,53.8,Head,Open Play,Normal,From Corner,Wayward,0.026466848,False,False,9/27
+3890337,37,89.6,37.1,Right Foot,Open Play,Normal,From Throw In,Blocked,0.025027871,False,False,9/27
+3890337,40,107.3,41.1,Right Foot,Open Play,Half Volley,From Free Kick,Saved,0.13512956,False,False,9/27
+3890337,44,103.3,51.7,Left Foot,Open Play,Normal,From Throw In,Off T,0.07225702,False,False,9/27
+3890337,49,104.6,43.8,Left Foot,Open Play,Half Volley,From Free Kick,Saved,0.189418,True,False,9/27
+3890337,49,102.7,27.1,Right Foot,Open Play,Half Volley,From Free Kick,Saved,0.027637094,False,False,9/27
+3890337,49,110.4,24.4,Left Foot,Open Play,Half Volley,From Free Kick,Off T,0.029573653,True,False,9/27
+3890337,74,95.1,36.4,Right Foot,Open Play,Normal,From Free Kick,Blocked,0.041741237,False,True,9/27
+3890337,77,81.8,38.2,Right Foot,Free Kick,Normal,From Free Kick,Blocked,0.007371807,False,False,9/27
+3890330,1,103.5,45.0,Right Foot,Open Play,Volley,From Throw In,Off T,0.039853428,True,True,9/27
+3890330,3,92.8,29.1,Left Foot,Open Play,Half Volley,Regular Play,Off T,0.015645558,False,False,9/27
+3890330,17,101.8,41.8,Right Foot,Open Play,Normal,Regular Play,Off T,0.12635015,False,False,9/27
+3890330,19,104.7,56.1,Left Foot,Open Play,Half Volley,Regular Play,Blocked,0.021712659,False,False,9/27
+3890330,30,93.6,28.7,Right Foot,Free Kick,Normal,From Free Kick,Blocked,0.044373438,False,False,9/27
+3890330,38,96.4,42.4,Right Foot,Open Play,Normal,From Free Kick,Post,0.030942742,False,False,9/27
+3890330,38,110.7,43.1,Right Foot,Open Play,Volley,From Free Kick,Goal,0.40388784,True,False,9/27
+3890330,40,109.0,40.2,Head,Open Play,Normal,From Free Kick,Saved,0.04521587,False,True,9/27
+3890330,43,97.2,37.7,Right Foot,Open Play,Normal,From Free Kick,Saved,0.041754264,False,False,9/27
+3890330,44,97.4,35.1,Left Foot,Open Play,Half Volley,From Corner,Blocked,0.031993505,True,False,9/27
+3890330,46,93.2,31.1,Right Foot,Open Play,Normal,Regular Play,Off T,0.02637596,False,False,9/27
+3890330,48,109.7,32.5,Right Foot,Open Play,Normal,Regular Play,Off T,0.18243167,False,False,9/27
+3890330,49,104.6,52.9,Left Foot,Open Play,Normal,Regular Play,Saved to Post,0.0817165,False,False,9/27
+3890330,53,108.6,35.5,Head,Open Play,Normal,From Free Kick,Saved,0.060054332,False,False,9/27
+3890330,53,95.8,40.7,Right Foot,Open Play,Normal,Regular Play,Off T,0.06078433,True,False,9/27
+3890330,56,98.7,45.1,Right Foot,Open Play,Half Volley,From Corner,Saved,0.028103642,False,False,9/27
+3890330,70,108.1,40.1,Right Foot,Penalty,Normal,Other,Off T,0.7835,False,False,9/27
+3890330,72,90.1,47.0,Right Foot,Free Kick,Normal,From Free Kick,Saved,0.03255293,False,False,9/27
+3890330,73,98.9,56.4,Left Foot,Open Play,Normal,From Corner,Blocked,0.024542361,False,False,9/27
+3890330,87,106.1,30.5,Left Foot,Open Play,Normal,From Throw In,Off T,0.14652488,True,False,9/27
+3890330,90,101.1,51.4,Left Foot,Open Play,Normal,From Corner,Blocked,0.044632006,False,False,9/27
+3890330,90,105.3,34.9,Right Foot,Open Play,Half Volley,From Corner,Off T,0.0742137,True,True,9/27
+3890330,94,114.1,49.5,Head,Open Play,Normal,From Corner,Saved,0.050899778,False,False,9/27
+3890330,94,114.2,38.6,Head,Open Play,Normal,From Corner,Wayward,0.20916879,False,False,9/27
+3890315,7,114.9,28.8,Left Foot,Open Play,Normal,From Throw In,Off T,0.11198446,False,False,9/27
+3890315,20,111.2,28.9,Right Foot,Open Play,Normal,From Throw In,Wayward,0.07453987,True,True,9/27
+3890315,21,102.4,38.1,Left Foot,Open Play,Half Volley,From Corner,Blocked,0.05003799,True,False,9/27
+3890315,23,113.9,33.8,Head,Open Play,Normal,From Corner,Blocked,0.091748595,False,True,9/27
+3890315,24,114.0,45.3,Head,Open Play,Normal,From Corner,Off T,0.12015532,False,True,9/27
+3890315,24,87.1,36.8,Right Foot,Open Play,Normal,From Free Kick,Off T,0.02516407,True,False,9/27
+3890315,25,109.7,27.3,Left Foot,Open Play,Normal,Regular Play,Post,0.104520254,False,True,9/27
+3890315,30,103.0,31.9,Right Foot,Open Play,Normal,From Keeper,Goal,0.06655295,False,True,9/27
+3890315,34,90.1,43.8,Left Foot,Open Play,Normal,From Free Kick,Off T,0.019504339,False,False,9/27
+3890315,39,96.7,47.3,Right Foot,Open Play,Half Volley,From Free Kick,Post,0.0274564,True,True,9/27
+3890315,43,102.9,38.0,Right Foot,Open Play,Normal,From Throw In,Blocked,0.040131427,False,False,9/27
+3890315,49,108.0,56.2,Left Foot,Open Play,Normal,From Throw In,Saved,0.060470395,False,False,9/27
+3890315,57,100.3,35.0,Right Foot,Free Kick,Normal,From Free Kick,Goal,0.085670725,False,False,9/27
+3890315,62,94.4,44.5,Right Foot,Open Play,Normal,From Throw In,Blocked,0.027594468,False,False,9/27
+3890315,64,95.1,34.5,Right Foot,Open Play,Normal,From Throw In,Goal,0.06741354,False,True,9/27
+3890315,71,108.6,44.0,Head,Open Play,Normal,From Free Kick,Off T,0.052922502,False,True,9/27
+3890315,72,108.6,47.1,Right Foot,Open Play,Normal,From Goal Kick,Blocked,0.19198994,False,False,9/27
+3890315,72,113.0,43.2,Head,Open Play,Normal,From Corner,Wayward,0.0850875,False,True,9/27
+3890315,75,111.6,46.4,Right Foot,Open Play,Volley,From Throw In,Post,0.062059946,True,True,9/27
+3890315,77,89.7,50.4,Right Foot,Open Play,Normal,From Throw In,Off T,0.020836186,False,False,9/27
+3890315,78,78.2,38.5,Right Foot,Free Kick,Normal,From Free Kick,Off T,0.0067439578,False,False,9/27
+3890315,81,98.9,49.0,Right Foot,Open Play,Normal,From Throw In,Blocked,0.026157476,False,False,9/27
+3890315,82,95.3,53.6,Left Foot,Open Play,Normal,From Throw In,Off T,0.024742525,False,False,9/27
+3890315,86,106.9,44.0,Right Foot,Open Play,Normal,Regular Play,Blocked,0.07138923,True,True,9/27
+3890315,86,102.9,25.1,Right Foot,Open Play,Normal,Regular Play,Saved,0.03396038,False,False,9/27
+3890312,2,119.0,50.5,Right Foot,Open Play,Half Volley,From Goal Kick,Off T,0.02090474,True,False,9/27
+3890312,5,90.1,31.6,Left Foot,Open Play,Normal,From Corner,Blocked,0.02149505,False,False,9/27
+3890312,7,108.0,21.9,Left Foot,Open Play,Normal,Regular Play,Saved,0.011563315,False,False,9/27
+3890312,14,106.5,28.9,Left Foot,Open Play,Volley,From Throw In,Blocked,0.04665491,True,False,9/27
+3890312,15,103.6,46.2,Left Foot,Open Play,Volley,From Throw In,Wayward,0.06670536,True,False,9/27
+3890312,17,106.0,38.9,Head,Open Play,Normal,From Corner,Wayward,0.038633663,False,False,9/27
+3890312,17,108.7,53.6,Right Foot,Open Play,Overhead Kick,From Corner,Off T,0.026072137,False,False,9/27
+3890312,22,102.0,29.6,Left Foot,Open Play,Half Volley,Regular Play,Off T,0.04657965,True,False,9/27
+3890312,23,80.3,26.9,Right Foot,Free Kick,Normal,From Free Kick,Off T,0.0064825886,False,False,9/27
+3890312,34,102.9,36.4,Left Foot,Open Play,Normal,Regular Play,Blocked,0.08145928,True,True,9/27
+3890312,35,114.2,42.6,Head,Open Play,Normal,From Corner,Wayward,0.19217592,False,True,9/27
+3890312,37,108.2,55.3,Right Foot,Open Play,Normal,Regular Play,Saved,0.05863923,False,False,9/27
+3890312,44,96.2,29.4,Left Foot,Open Play,Half Volley,From Corner,Saved,0.019726424,True,True,9/27
+3890312,48,109.3,56.4,Right Foot,Open Play,Normal,From Free Kick,Off T,0.048131265,True,True,9/27
+3890312,52,119.5,49.6,Left Foot,Open Play,Half Volley,Regular Play,Wayward,0.01753572,True,False,9/27
+3890312,56,98.3,38.7,Left Foot,Open Play,Normal,From Throw In,Saved,0.068108164,False,False,9/27
+3890312,61,105.5,50.0,Right Foot,Open Play,Normal,Regular Play,Saved,0.2726762,True,False,9/27
+3890312,68,100.3,52.9,Right Foot,Open Play,Normal,From Goal Kick,Goal,0.025911229,False,False,9/27
+3890312,73,114.3,44.2,Right Foot,Open Play,Normal,From Free Kick,Post,0.42574263,True,False,9/27
+3890312,76,100.1,44.7,Right Foot,Free Kick,Normal,From Free Kick,Saved,0.087049335,False,False,9/27
+3890312,78,115.1,46.2,Head,Open Play,Normal,From Free Kick,Off T,0.20847084,False,False,9/27
+3890312,82,108.0,36.9,Head,Open Play,Normal,From Throw In,Blocked,0.031077199,False,True,9/27
+3890312,88,100.0,32.5,Right Foot,Open Play,Normal,From Throw In,Saved to Post,0.08038753,False,False,9/27
+3890301,6,101.8,31.4,Right Foot,Open Play,Volley,From Free Kick,Off T,0.089987196,True,False,9/27
+3890301,13,102.1,50.0,Right Foot,Open Play,Normal,From Throw In,Saved,0.10764512,False,False,9/27
+3890301,13,106.2,36.1,Head,Open Play,Normal,From Corner,Blocked,0.024046374,False,False,9/27
+3890301,14,101.3,47.5,Right Foot,Open Play,Normal,From Goal Kick,Off T,0.07402934,True,False,9/27
+3890301,17,109.1,52.5,Right Foot,Open Play,Normal,From Throw In,Blocked,0.08117922,True,False,9/27
+3890301,17,108.1,53.9,Left Foot,Open Play,Normal,From Throw In,Saved,0.05809354,True,False,9/27
+3890301,18,110.9,51.4,Right Foot,Open Play,Half Volley,From Counter,Goal,0.30292648,True,False,9/27
+3890301,19,103.3,29.1,Right Foot,Open Play,Normal,From Counter,Off T,0.26682267,False,False,9/27
+3890301,32,101.9,35.7,Right Foot,Open Play,Normal,Regular Play,Saved,0.14114325,True,False,9/27
+3890301,37,102.7,46.9,Right Foot,Open Play,Normal,Regular Play,Saved,0.120722994,True,False,9/27
+3890301,38,82.7,44.8,Right Foot,Open Play,Normal,From Throw In,Off T,0.0059168744,False,False,9/27
+3890301,43,108.7,21.0,Left Foot,Open Play,Half Volley,Regular Play,Off T,0.010707912,False,False,9/27
+3890301,50,104.1,46.2,Right Foot,Open Play,Normal,From Counter,Saved,0.3759045,False,False,9/27
+3890301,51,108.0,37.3,Right Foot,Open Play,Lob,From Counter,Saved,0.21491538,False,False,9/27
+3890301,53,95.8,25.2,Right Foot,Free Kick,Normal,From Free Kick,Blocked,0.040339436,False,False,9/27
+3890301,57,108.2,47.8,Right Foot,Open Play,Normal,Regular Play,Goal,0.24824396,False,False,9/27
+3890301,61,100.1,54.3,Right Foot,Free Kick,Normal,From Free Kick,Saved,0.06040305,False,False,9/27
+3890301,67,96.6,46.1,Right Foot,Open Play,Normal,From Counter,Off T,0.06298089,False,False,9/27
+3890301,69,105.0,43.4,Head,Open Play,Normal,From Free Kick,Off T,0.022408972,False,False,9/27
+3890301,72,95.4,30.1,Right Foot,Open Play,Normal,Regular Play,Blocked,0.02551563,False,False,9/27
+3890301,73,108.1,40.1,Right Foot,Penalty,Normal,Other,Goal,0.7835,False,False,9/27
+3890301,75,108.3,44.1,Left Foot,Open Play,Normal,Regular Play,Off T,0.32101563,True,False,9/27
+3890301,77,108.6,39.4,Right Foot,Open Play,Normal,From Free Kick,Saved,0.12213769,True,False,9/27
+3890301,83,96.0,39.3,Right Foot,Open Play,Normal,From Throw In,Blocked,0.044224925,False,False,9/27
+3890301,83,97.3,31.1,Left Foot,Open Play,Normal,Regular Play,Off T,0.04623692,False,False,9/27
+3890301,85,105.2,52.8,Left Foot,Open Play,Normal,From Free Kick,Saved,0.04903221,False,False,9/27
+3890301,85,108.7,26.0,Left Foot,Open Play,Normal,From Free Kick,Saved,0.064744435,True,False,9/27
+3890301,85,95.0,38.3,Left Foot,Open Play,Half Volley,From Corner,Off T,0.025963524,False,False,9/27
+3890301,89,107.4,38.5,Right Foot,Open Play,Half Volley,Regular Play,Post,0.12111033,True,False,9/27
+3890301,91,100.4,49.0,Right Foot,Open Play,Volley,From Free Kick,Off T,0.030443912,True,False,9/27
+3890288,1,96.6,58.4,Right Foot,Open Play,Normal,From Free Kick,Saved,0.009254988,True,False,9/27
+3890288,7,114.8,47.7,Head,Open Play,Normal,From Free Kick,Goal,0.054613724,False,False,9/27
+3890288,9,116.0,75.6,Left Foot,Free Kick,Normal,From Free Kick,Saved,0.0070200004,False,False,9/27
+3890288,30,105.6,38.4,Right Foot,Open Play,Normal,Regular Play,Wayward,0.117935754,True,False,9/27
+3890288,30,110.4,54.2,Right Foot,Open Play,Normal,Regular Play,Off T,0.049239736,False,True,9/27
+3890288,32,108.0,34.9,Right Foot,Open Play,Half Volley,From Free Kick,Saved,0.12872018,False,True,9/27
+3890288,37,113.1,50.1,Right Foot,Open Play,Half Volley,From Throw In,Off T,0.110104345,False,False,9/27
+3890288,38,99.3,36.6,Right Foot,Open Play,Normal,From Goal Kick,Blocked,0.05038965,False,False,9/27
+3890288,38,108.7,44.8,Right Foot,Open Play,Overhead Kick,From Goal Kick,Wayward,0.06487039,True,True,9/27
+3890288,47,100.6,20.6,Right Foot,Open Play,Normal,From Throw In,Saved,0.009982043,False,False,9/27
+3890288,49,100.7,17.3,Right Foot,Open Play,Normal,From Corner,Off T,0.008092211,False,False,9/27
+3890288,54,98.0,32.0,Right Foot,Free Kick,Normal,From Free Kick,Off T,0.0725494,False,False,9/27
+3890288,69,93.0,40.5,Left Foot,Open Play,Half Volley,From Throw In,Blocked,0.02263153,True,True,9/27
+3890288,69,103.8,32.4,Right Foot,Open Play,Half Volley,From Throw In,Blocked,0.075054824,True,False,9/27
+3890288,69,113.5,39.9,Head,Open Play,Normal,From Corner,Off T,0.2342234,False,False,9/27
+3890288,76,112.4,37.6,Head,Open Play,Normal,From Throw In,Saved,0.09255643,False,False,9/27
+3890288,76,115.7,32.8,Left Foot,Open Play,Half Volley,From Throw In,Off T,0.089861445,True,True,9/27
+3890288,82,100.5,45.4,Right Foot,Open Play,Normal,From Goal Kick,Saved,0.0851227,False,True,9/27
+3890288,86,115.7,43.6,Other,Open Play,Normal,From Throw In,Off T,0.29209226,False,False,9/27
+3890288,87,115.2,35.5,Head,Open Play,Normal,From Goal Kick,Blocked,0.15351494,False,True,9/27
+3890288,90,98.2,29.1,Right Foot,Open Play,Normal,Regular Play,Off T,0.039920453,False,True,9/27
+3890278,11,99.8,44.1,Right Foot,Open Play,Normal,From Free Kick,Off T,0.051628817,True,False,9/27
+3890278,24,108.0,37.0,Head,Open Play,Normal,From Keeper,Off T,0.0738927,False,False,9/27
+3890278,25,113.7,37.4,Right Foot,Open Play,Volley,Regular Play,Goal,0.32928625,True,True,9/27
+3890278,29,111.3,32.6,Left Foot,Open Play,Half Volley,Regular Play,Post,0.15168086,True,False,9/27
+3890278,36,90.8,22.6,Right Foot,Free Kick,Normal,From Free Kick,Saved to Post,0.00824703,False,False,9/27
+3890278,37,95.1,21.3,Left Foot,Open Play,Half Volley,From Corner,Off T,0.007429551,False,False,9/27
+3890278,38,111.3,38.5,Head,Open Play,Normal,From Corner,Saved,0.07404113,False,True,9/27
+3890278,41,90.9,48.0,Right Foot,Open Play,Normal,Regular Play,Blocked,0.015670722,False,False,9/27
+3890278,49,109.6,29.4,Left Foot,Open Play,Normal,Regular Play,Saved,0.124230884,False,False,9/27
+3890278,49,114.1,29.5,Head,Open Play,Normal,Regular Play,Blocked,0.049132396,False,False,9/27
+3890278,49,100.7,42.4,Right Foot,Open Play,Normal,From Corner,Off T,0.062237654,False,True,9/27
+3890278,52,104.9,22.7,Right Foot,Open Play,Normal,Regular Play,Saved,0.02102481,False,False,9/27
+3890278,53,106.8,51.2,Left Foot,Open Play,Normal,Regular Play,Blocked,0.0722044,False,False,9/27
+3890278,53,107.2,35.6,Left Foot,Open Play,Half Volley,Regular Play,Wayward,0.12560211,True,False,9/27
+3890278,53,107.6,26.2,Left Foot,Open Play,Half Volley,Regular Play,Off T,0.037616465,True,True,9/27
+3890278,59,108.0,40.0,Right Foot,Penalty,Normal,Other,Goal,0.7835,False,False,9/27
+3890278,64,94.1,34.5,Right Foot,Open Play,Half Volley,Regular Play,Off T,0.026957916,True,False,9/27
+3890278,70,108.0,40.0,Left Foot,Penalty,Normal,Other,Goal,0.7835,False,False,9/27
+3890278,73,94.8,35.6,Right Foot,Open Play,Normal,From Corner,Off T,0.03845989,True,False,9/27
+3890278,74,107.5,28.1,Left Foot,Open Play,Normal,From Counter,Saved,0.08356888,False,False,9/27
+3890278,78,116.7,44.3,Left Foot,Open Play,Volley,From Free Kick,Off T,0.27036208,True,True,9/27
+3890278,86,102.6,46.1,Right Foot,Open Play,Normal,From Counter,Blocked,0.06623405,False,False,9/27
+3890278,86,112.3,39.2,Head,Open Play,Normal,From Corner,Wayward,0.123875,False,True,9/27
+3890278,89,103.5,45.3,Right Foot,Open Play,Normal,Regular Play,Saved,0.09472183,True,False,9/27
+3890273,9,104.4,38.6,Right Foot,Open Play,Volley,Regular Play,Off T,0.18353468,True,False,9/27
+3890273,13,105.0,58.7,Right Foot,Open Play,Normal,From Counter,Off T,0.013125718,True,True,9/27
+3890273,14,97.4,49.2,Right Foot,Open Play,Half Volley,From Goal Kick,Saved,0.03421112,True,False,9/27
+3890273,17,92.3,35.5,Right Foot,Free Kick,Normal,From Free Kick,Goal,0.057670437,False,False,9/27
+3890273,27,103.4,46.8,Right Foot,Open Play,Normal,From Counter,Saved,0.12571001,True,True,9/27
+3890273,29,92.9,33.5,Right Foot,Open Play,Half Volley,From Free Kick,Blocked,0.02940702,True,False,9/27
+3890273,33,92.3,33.5,Right Foot,Open Play,Normal,Regular Play,Saved,0.023696372,False,False,9/27
+3890273,41,92.2,32.8,Right Foot,Open Play,Normal,Regular Play,Blocked,0.024249196,False,False,9/27
+3890273,42,98.7,26.2,Right Foot,Open Play,Normal,From Corner,Saved,0.028048763,False,False,9/27
+3890273,46,90.2,46.0,Right Foot,Free Kick,Normal,From Free Kick,Post,0.0375986,False,False,9/27
+3890273,51,114.8,44.6,Right Foot,Open Play,Volley,From Free Kick,Off T,0.2779947,True,False,9/27
+3890273,52,110.2,66.0,Right Foot,Open Play,Normal,From Goal Kick,Saved,0.00833456,True,True,9/27
+3890273,68,94.0,43.5,Left Foot,Open Play,Normal,From Free Kick,Off T,0.031669833,False,False,9/27
+3890273,76,108.8,32.1,Right Foot,Open Play,Normal,From Throw In,Blocked,0.099087544,False,True,9/27
+3890273,76,105.7,53.6,Right Foot,Open Play,Volley,From Throw In,Saved,0.042761102,True,False,9/27
+3890273,87,92.4,47.1,Left Foot,Open Play,Normal,From Counter,Blocked,0.033038873,False,True,9/27
+3890260,4,108.4,53.2,Left Foot,Open Play,Normal,Regular Play,Goal,0.21104921,False,False,9/27
+3890260,15,89.7,26.5,Right Foot,Free Kick,Normal,From Free Kick,Blocked,0.014244123,False,False,9/27
+3890260,17,96.9,34.0,Right Foot,Open Play,Half Volley,From Corner,Off T,0.02694474,False,True,9/27
+3890260,20,109.3,44.4,Right Foot,Open Play,Normal,From Throw In,Blocked,0.24670026,True,False,9/27
+3890260,21,109.5,40.1,Right Foot,Open Play,Half Volley,From Corner,Saved,0.07711359,True,False,9/27
+3890260,24,112.4,41.8,Head,Open Play,Normal,From Free Kick,Off T,0.1829719,False,True,9/27
+3890260,30,108.4,33.0,Head,Open Play,Normal,From Free Kick,Wayward,0.07173679,False,False,9/27
+3890260,37,102.5,19.8,Right Foot,Open Play,Normal,Regular Play,Saved,0.008933643,False,False,9/27
+3890260,37,112.9,35.2,Head,Open Play,Normal,From Keeper,Off T,0.103168435,False,True,9/27
+3890260,38,114.3,49.4,Right Foot,Open Play,Normal,From Goal Kick,Saved,0.24330766,True,False,9/27
+3890260,39,111.3,38.9,Head,Open Play,Normal,From Corner,Wayward,0.09561165,False,True,9/27
+3890260,41,89.4,49.8,Right Foot,Free Kick,Normal,From Free Kick,Off T,0.032337997,False,False,9/27
+3890260,43,96.3,44.5,Left Foot,Open Play,Normal,From Free Kick,Saved,0.04716898,True,False,9/27
+3890260,44,101.8,29.0,Left Foot,Open Play,Normal,From Keeper,Saved,0.062072188,True,False,9/27
+3890260,44,112.0,35.6,Left Foot,Open Play,Normal,From Keeper,Goal,0.31023526,True,False,9/27
+3890260,45,106.2,29.9,Right Foot,Open Play,Half Volley,Regular Play,Off T,0.07443392,True,False,9/27
+3890260,46,110.9,45.4,Right Foot,Open Play,Half Volley,Regular Play,Off T,0.11939884,True,False,9/27
+3890260,49,113.6,27.5,Left Foot,Open Play,Normal,From Corner,Off T,0.06909123,False,False,9/27
+3890260,58,113.6,54.6,Right Foot,Open Play,Half Volley,From Throw In,Saved,0.014812021,False,False,9/27
+3890260,58,113.8,49.7,Head,Open Play,Normal,From Corner,Wayward,0.048212063,False,True,9/27
+3890260,58,117.0,35.4,Head,Open Play,Normal,From Corner,Off T,0.3499296,False,False,9/27
+3890260,61,113.3,38.1,Head,Open Play,Normal,From Corner,Off T,0.12714502,False,False,9/27
+3890260,62,114.7,36.1,Left Foot,Open Play,Half Volley,Regular Play,Off T,0.52278334,True,False,9/27
+3890260,66,91.2,28.1,Right Foot,Open Play,Normal,From Free Kick,Blocked,0.01640408,False,False,9/27
+3890260,70,108.5,27.9,Left Foot,Open Play,Normal,From Counter,Goal,0.11149212,True,False,9/27
+3890260,77,110.1,37.1,Head,Open Play,Normal,From Corner,Off T,0.05866001,False,True,9/27
+3890260,77,114.0,41.7,Head,Open Play,Normal,Regular Play,Saved,0.20278592,False,True,9/27
+3890260,79,110.3,28.4,Right Foot,Open Play,Normal,Regular Play,Blocked,0.10874053,False,False,9/27
+3890260,85,103.2,49.0,Right Foot,Open Play,Normal,From Counter,Saved,0.2413738,False,False,9/27
+3890260,90,99.6,32.8,Left Foot,Open Play,Normal,From Throw In,Blocked,0.06138661,False,False,9/27
+3890260,92,106.9,29.4,Left Foot,Open Play,Normal,From Counter,Blocked,0.10303661,False,False,9/27
