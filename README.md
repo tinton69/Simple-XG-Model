@@ -49,11 +49,11 @@ Findings:
 
 ## Limitations
 
-- Only Leverkusen matches, so the shots reflect one team and its opponents.
+- Only Leverkusen matches
 - Only 184 goals, so the estimates are noisy.
 - No defender or goalkeeper positions.
 - Header is a yes/no flag; left and right foot are not separated.
 
 ## Credit
 
-Data: [StatsBomb open data](https://github.com/statsbomb/open-data). Please follow StatsBomb's licence and attribution terms if you reuse it.
+Data: [StatsBomb open data](https://github.com/statsbomb/open-data). 
